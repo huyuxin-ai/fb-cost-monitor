@@ -1,5 +1,43 @@
 [
  {
+  "id": "news_45ad2e013a64f4daeab6",
+  "date": "2026-11-30",
+  "published_at": "2026-11-30T05:46+08:00",
+  "fetched_at": "2026-11-30T06:33+08:00",
+  "title": "11月30日猪价:4连跌!猪价陷入“泥潭”,新一轮上涨在即?",
+  "summary": "",
+  "source": "Sohu",
+  "type": "价格行情",
+  "url": "https://m.sohu.com/a/1108005542_120238851",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "猪价"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_ea5fc60b42da60be147c",
+  "date": "2026-11-30",
+  "published_at": "2026-11-30T00:25+08:00",
+  "fetched_at": "2026-11-30T06:33+08:00",
+  "title": "玉米价格持续承压 美国农民推动E15汽油全年销售",
+  "summary": "在玉米丰收导致农产品价格承压之际,种植户与炼油企业围绕美国燃料市场的争夺日趋激烈。 种植户呼吁立法者在年底前批准全年销售E15汽油。这种燃料含有15%的乙醇。 种植户认为,提高这种以玉米为原料的生物燃料消费量,或能为难以覆盖生产成本的农民提供一线生机。",
+  "source": "财联社",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/a/202611303942536062.html",
+  "company": "",
+  "material_ids": [
+   "C"
+  ],
+  "matched_keywords": [
+   "玉米"
+  ],
+  "relevance_score": 12
+ },
+ {
   "id": "news_1e3d63515cd55208766d",
   "date": "2026-11-29",
   "published_at": "2026-11-29T22:58+08:00",
@@ -55,6 +93,25 @@
    "玉米"
   ],
   "relevance_score": 11
+ },
+ {
+  "id": "news_b463a16fc071ba974685",
+  "date": "2026-11-29",
+  "published_at": "2026-11-29T11:25+08:00",
+  "fetched_at": "2026-11-30T06:33+08:00",
+  "title": "行业追踪|农业生猪养殖市场(11月22日-11月28日):猪粮比价格环比略有下跌",
+  "summary": "",
+  "source": "同花顺",
+  "type": "价格行情",
+  "url": "https://m.10jqka.com.cn/20261128/c682326338.shtml",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "生猪"
+  ],
+  "relevance_score": 8
  },
  {
   "id": "news_08025c15de74622ed23a",
@@ -9623,64 +9680,5 @@
    "生猪"
   ],
   "relevance_score": 12
- },
- {
-  "id": "news_8fa576eedd7fa3c1d4c8",
-  "date": "2026-10-28",
-  "published_at": "2026-10-28T15:44+08:00",
-  "fetched_at": "2026-10-28T21:23+08:00",
-  "title": "玉米主力合约收涨0.72%",
-  "summary": "南财智讯10月28日电,盘后期货数据显示,大连商品交易所的玉米主力合约收涨0.72%,收盘报2224.0元/吨,日内资金流入6534.68万元。其他相关指标见下表:",
-  "source": "南方财经网",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202610283911881730.html",
-  "company": "",
-  "material_ids": [
-   "C"
-  ],
-  "matched_keywords": [
-   "玉米"
-  ],
-  "relevance_score": 11
- },
- {
-  "id": "news_8b90affd77b06d1e90ab",
-  "date": "2026-10-28",
-  "published_at": "2026-10-28T15:41+08:00",
-  "fetched_at": "2026-10-28T21:23+08:00",
-  "title": "生猪主力合约收涨0.36%",
-  "summary": "南财智讯10月28日电,盘后期货数据显示,大连商品交易所的生猪主力合约收涨0.36%,收盘报9840.0元/吨,日内资金流入6.77亿元。其他相关指标见下表:",
-  "source": "南方财经网",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202610283911881531.html",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪"
-  ],
-  "relevance_score": 11
- },
- {
-  "id": "news_6874d3e59285040406f6",
-  "date": "2026-10-28",
-  "published_at": "2026-10-28T13:37+08:00",
-  "fetched_at": "2026-10-28T21:23+08:00",
-  "title": "2026年10月全球小麦、玉米、稻米、大豆和油菜籽供需形势分析",
-  "summary": "",
-  "source": "手机新浪网",
-  "type": "供需动态",
-  "url": "https://k.sina.com.cn/article_5953190046_162d6789e06703usy8.html",
-  "company": "",
-  "material_ids": [
-   "C",
-   "A"
-  ],
-  "matched_keywords": [
-   "玉米",
-   "大豆"
-  ],
-  "relevance_score": 8
  }
 ]

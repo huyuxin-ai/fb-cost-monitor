@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29T23:47+08:00",
+ "updated_at": "2026-11-30T06:33+08:00",
  "refresh_minutes": 30,
  "item_count": 200,
  "source_counts": {
@@ -9,7 +9,7 @@
   "Dairynews.today": 3,
   "IndexBox": 7,
   "Shangbao Indonesia": 1,
-  "Sohu": 15,
+  "Sohu": 16,
   "ThePaper.cn": 1,
   "Vietnam.vn": 1,
   "Vinetur": 1,
@@ -26,9 +26,8 @@
   "农业农村部": 2,
   "凤凰网": 3,
   "创元期货": 1,
-  "南华期货": 1,
   "南方财经网": 16,
-  "同花顺": 17,
+  "同花顺": 18,
   "同花顺财经": 7,
   "国信期货": 1,
   "国家粮食和物资储备局": 6,
@@ -39,7 +38,7 @@
   "广发期货": 1,
   "广州期货": 1,
   "新华财经": 1,
-  "新浪财经": 29,
+  "新浪财经": 27,
   "新浪财经_金融信息服务商": 7,
   "时代周报": 1,
   "期货日报": 1,
@@ -60,10 +59,48 @@
   "证券日报": 1,
   "证券时报": 1,
   "证券时报网": 1,
-  "财联社": 5,
+  "财联社": 6,
   "财闻": 1
  },
  "items": [
+  {
+   "id": "news_45ad2e013a64f4daeab6",
+   "date": "2026-11-30",
+   "published_at": "2026-11-30T05:46+08:00",
+   "fetched_at": "2026-11-30T06:33+08:00",
+   "title": "11月30日猪价:4连跌!猪价陷入“泥潭”,新一轮上涨在即?",
+   "summary": "",
+   "source": "Sohu",
+   "type": "价格行情",
+   "url": "https://m.sohu.com/a/1108005542_120238851",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "猪价"
+   ],
+   "relevance_score": 8
+  },
+  {
+   "id": "news_ea5fc60b42da60be147c",
+   "date": "2026-11-30",
+   "published_at": "2026-11-30T00:25+08:00",
+   "fetched_at": "2026-11-30T06:33+08:00",
+   "title": "玉米价格持续承压 美国农民推动E15汽油全年销售",
+   "summary": "在玉米丰收导致农产品价格承压之际,种植户与炼油企业围绕美国燃料市场的争夺日趋激烈。 种植户呼吁立法者在年底前批准全年销售E15汽油。这种燃料含有15%的乙醇。 种植户认为,提高这种以玉米为原料的生物燃料消费量,或能为难以覆盖生产成本的农民提供一线生机。",
+   "source": "财联社",
+   "type": "价格行情",
+   "url": "https://finance.eastmoney.com/a/202611303942536062.html",
+   "company": "",
+   "material_ids": [
+    "C"
+   ],
+   "matched_keywords": [
+    "玉米"
+   ],
+   "relevance_score": 12
+  },
   {
    "id": "news_1e3d63515cd55208766d",
    "date": "2026-11-29",
@@ -120,6 +157,25 @@
     "玉米"
    ],
    "relevance_score": 11
+  },
+  {
+   "id": "news_b463a16fc071ba974685",
+   "date": "2026-11-29",
+   "published_at": "2026-11-29T11:25+08:00",
+   "fetched_at": "2026-11-30T06:33+08:00",
+   "title": "行业追踪|农业生猪养殖市场(11月22日-11月28日):猪粮比价格环比略有下跌",
+   "summary": "",
+   "source": "同花顺",
+   "type": "价格行情",
+   "url": "https://m.10jqka.com.cn/20261128/c682326338.shtml",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "生猪"
+   ],
+   "relevance_score": 8
   },
   {
    "id": "news_08025c15de74622ed23a",
@@ -3876,64 +3932,6 @@
    "matched_keywords": [
     "豆粕",
     "大豆"
-   ],
-   "relevance_score": 12
-  },
-  {
-   "id": "news_25a2c073d917aa2e8afe",
-   "date": "2026-11-18",
-   "published_at": "2026-11-18T09:48+08:00",
-   "fetched_at": "2026-11-18T10:12+08:00",
-   "title": "新湖农产(玉米)专题:2025-26年度我国进口玉米及替代品情况分析",
-   "summary": "来源:湖畔新言 2025年10月到2026年9月,据海关数据统计,我国总计进口玉米382万吨,进口高粱733万吨,大麦1404万吨,DDGS 31万吨,木薯干263万吨,合计2814万吨...",
-   "source": "新浪财经",
-   "type": "供需动态",
-   "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-18/doc-inizcmff1144053.shtml",
-   "company": "",
-   "material_ids": [
-    "C"
-   ],
-   "matched_keywords": [
-    "玉米"
-   ],
-   "relevance_score": 12
-  },
-  {
-   "id": "news_3fcd1f8c4818bf6a5be5",
-   "date": "2026-11-18",
-   "published_at": "2026-11-18T09:34+08:00",
-   "fetched_at": "2026-11-18T10:12+08:00",
-   "title": "华泰期货:终端走货乏力,生猪偏弱震荡",
-   "summary": "来源:华泰期货 作者: 薛钧元 生猪观点 市场要闻与重要数据 期货方面,昨日收盘生猪 2701 合约9685元/吨,较前交易日变动-245.00元/吨,幅度-2.47%。",
-   "source": "新浪财经",
-   "type": "价格行情",
-   "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-18/doc-inizcmfm1645265.shtml",
-   "company": "",
-   "material_ids": [
-    "LH"
-   ],
-   "matched_keywords": [
-    "生猪"
-   ],
-   "relevance_score": 12
-  },
-  {
-   "id": "news_272f917d33848477e09e",
-   "date": "2026-11-18",
-   "published_at": "2026-11-18T08:45+08:00",
-   "fetched_at": "2026-11-18T10:12+08:00",
-   "title": "农产品 | 生猪:期货高位回调、现货延续普涨 猪价期现背离博弈加剧",
-   "summary": "生猪:期货高位回调、现货延续普涨,猪价期现背离博弈加剧 【期货盘面】 上一交易日(11月17日) ,生猪主力合约 LH2701 收于 9685 元/吨,较前一交易日下跌265 元/吨,跌幅 2.66%,终结此前的七连涨、高位明显回调;近月合约 LH2611收于 7900 元/吨",
-   "source": "南华期货",
-   "type": "价格行情",
-   "url": "https://finance.eastmoney.com/a/202611183933577525.html",
-   "company": "",
-   "material_ids": [
-    "LH"
-   ],
-   "matched_keywords": [
-    "生猪",
-    "猪价"
    ],
    "relevance_score": 12
   }
