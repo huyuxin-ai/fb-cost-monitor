@@ -1,5 +1,62 @@
 [
  {
+  "id": "news_1e3d63515cd55208766d",
+  "date": "2026-11-29",
+  "published_at": "2026-11-29T22:58+08:00",
+  "fetched_at": "2026-11-29T23:47+08:00",
+  "title": "生意社:基本面支撑不足 11月涤纶短纤价格跌超7%",
+  "summary": "",
+  "source": "新浪财经",
+  "type": "价格行情",
+  "url": "https://finance.sina.com.cn/money/future/nyzx/2026-11-29/doc-inkamkxy8451749.shtml",
+  "company": "",
+  "material_ids": [
+   "PF"
+  ],
+  "matched_keywords": [
+   "涤纶短纤"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_1183a2c91ba93f989b83",
+  "date": "2026-11-29",
+  "published_at": "2026-11-29T21:33+08:00",
+  "fetched_at": "2026-11-29T23:47+08:00",
+  "title": "生意社:成本波动主导叠加供需偏弱 11月PTA价格跌幅超6%",
+  "summary": "",
+  "source": "新浪财经",
+  "type": "价格行情",
+  "url": "https://finance.sina.com.cn/money/future/nyzx/2026-11-29/doc-inkamkxy3968724.shtml",
+  "company": "",
+  "material_ids": [
+   "TA"
+  ],
+  "matched_keywords": [
+   "pta"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_c71fd9a45e94da482876",
+  "date": "2026-11-29",
+  "published_at": "2026-11-29T18:01+08:00",
+  "fetched_at": "2026-11-29T23:47+08:00",
+  "title": "子公司拟将759.79万公斤玉米种子卖给控股股东,增值18.46%!万向德农称不影响合并当期营业收入及净利润",
+  "summary": "对于本次交易的目的,万向德农给出的理由是:近年来土地流转加速、规模化种植大户普及,叠加极端天气频发的影响,国内玉米种植产业模式发生结构性变革。市场对耐密植、抗高温、抗干旱、高结实率的玉米种子需求大幅提升,行业品种迭代周期显著缩短。",
+  "source": "深圳商报·读创",
+  "type": "政策与供应",
+  "url": "https://finance.eastmoney.com/a/202611293942498311.html",
+  "company": "",
+  "material_ids": [
+   "C"
+  ],
+  "matched_keywords": [
+   "玉米"
+  ],
+  "relevance_score": 11
+ },
+ {
   "id": "news_08025c15de74622ed23a",
   "date": "2026-11-29",
   "published_at": "2026-11-29T10:57+08:00",
@@ -93,6 +150,26 @@
   ],
   "matched_keywords": [
    "生猪"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_efbfac337553078f7cfc",
+  "date": "2026-11-28",
+  "published_at": "2026-11-28T20:59+08:00",
+  "fetched_at": "2026-11-28T09:48+08:00",
+  "title": "2026年11月28日国内生猪价格",
+  "summary": "",
+  "source": "新浪财经",
+  "type": "价格行情",
+  "url": "https://finance.sina.cn/2026-11-28/detail-inkahvme9291751.d.html",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "生猪",
+   "猪价"
   ],
   "relevance_score": 8
  },
@@ -251,26 +328,6 @@
   "relevance_score": 7
  },
  {
-  "id": "news_e5fdc32777fd64f7c256",
-  "date": "2026-11-28",
-  "published_at": "2026-11-28T00:50+08:00",
-  "fetched_at": "2026-11-28T09:48+08:00",
-  "title": "USDA生猪屠宰报告:2026年11月25日生猪价格与交货安排 - 新闻和统计",
-  "summary": "",
-  "source": "IndexBox",
-  "type": "价格行情",
-  "url": "https://www.indexbox.io/zh-hans/blog/usda-national-daily-direct-prior-day-slaughtered-swine-report-for-november-25-2026/",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪",
-   "猪价"
-  ],
-  "relevance_score": 8
- },
- {
   "id": "news_b3849d3b6c9df03a760a",
   "date": "2026-11-27",
   "published_at": "2026-11-27T16:28+08:00",
@@ -286,6 +343,25 @@
   ],
   "matched_keywords": [
    "郑糖"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_24340a44deeb9266eb0a",
+  "date": "2026-11-27",
+  "published_at": "2026-11-27T16:00+08:00",
+  "fetched_at": "2026-11-27T08:23+08:00",
+  "title": "行业追踪|农业生猪养殖市场(11月21日-11月27日):猪粮比价格环比略有下跌",
+  "summary": "",
+  "source": "同花顺",
+  "type": "价格行情",
+  "url": "https://m.10jqka.com.cn/20261127/c682307071.shtml",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "生猪"
   ],
   "relevance_score": 8
  },
@@ -364,25 +440,6 @@
   ],
   "matched_keywords": [
    "棕榈油"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_0089b2d4169561bbfacb",
-  "date": "2026-11-27",
-  "published_at": "2026-11-27T13:03+08:00",
-  "fetched_at": "2026-11-27T08:23+08:00",
-  "title": "猪价“跌猛了”?11月27日猪价 上涨后劲不足",
-  "summary": "",
-  "source": "中华网",
-  "type": "价格行情",
-  "url": "https://news.china.com/socialgd/10000169/20261127/49913245.html",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "猪价"
   ],
   "relevance_score": 8
  },
@@ -639,6 +696,25 @@
   "relevance_score": 8
  },
  {
+  "id": "news_497ac1e29099285abac0",
+  "date": "2026-11-26",
+  "published_at": "2026-11-26T15:50+08:00",
+  "fetched_at": "2026-11-29T23:47+08:00",
+  "title": "【收评】生猪日内下跌0.58% 机构称生猪期现背离带动基差走强,维持谨慎看多观点",
+  "summary": "",
+  "source": "同花顺",
+  "type": "价格行情",
+  "url": "https://m.10jqka.com.cn/20261126/c682245026.shtml",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "生猪"
+  ],
+  "relevance_score": 8
+ },
+ {
   "id": "news_fc5f3d949f0ca33e71a0",
   "date": "2026-11-26",
   "published_at": "2026-11-26T15:43+08:00",
@@ -869,6 +945,25 @@
    "大豆"
   ],
   "relevance_score": 11
+ },
+ {
+  "id": "news_c98ad31ecf2812739174",
+  "date": "2026-11-26",
+  "published_at": "2026-11-26T05:04+08:00",
+  "fetched_at": "2026-11-29T23:47+08:00",
+  "title": "生猪商品报价动态(2026-11-25)",
+  "summary": "",
+  "source": "新浪财经_金融信息服务商",
+  "type": "价格行情",
+  "url": "https://finance.sina.cn/futuremarket/ncpzx/2026-11-25/detail-inizxtsf1842401.d.html",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "生猪"
+  ],
+  "relevance_score": 8
  },
  {
   "id": "news_d7ee62b146f5a7566c3f",
@@ -9587,101 +9682,5 @@
    "大豆"
   ],
   "relevance_score": 8
- },
- {
-  "id": "news_37df05938d273ef79252",
-  "date": "2026-10-28",
-  "published_at": "2026-10-28T12:39+08:00",
-  "fetched_at": "2026-10-28T14:05+08:00",
-  "title": "三季度猪价低位磨底 四季度价格依旧难涨?",
-  "summary": "",
-  "source": "手机新浪网",
-  "type": "价格行情",
-  "url": "https://k.sina.com.cn/article_5952915705_162d248f906703rthm.html",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "猪价"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_d8e3593713bad94b1564",
-  "date": "2026-10-28",
-  "published_at": "2026-10-28T11:41+08:00",
-  "fetched_at": "2026-10-28T14:05+08:00",
-  "title": "【现货】10月28日马来西亚棕榈油现货价格汇总",
-  "summary": "",
-  "source": "同花顺财经",
-  "type": "价格行情",
-  "url": "https://news.10jqka.com.cn/20261028/c681177124.shtml",
-  "company": "",
-  "material_ids": [
-   "P"
-  ],
-  "matched_keywords": [
-   "棕榈油"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_e60dc784de4b07fd2f6b",
-  "date": "2026-10-28",
-  "published_at": "2026-10-28T11:06+08:00",
-  "fetched_at": "2026-10-28T21:23+08:00",
-  "title": "生猪:PSY提升对冲产能去化,年末猪价或涨幅受限",
-  "summary": "",
-  "source": "七禾网",
-  "type": "供需动态",
-  "url": "https://www.7hcn.com/article/485972-1.html",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪",
-   "猪价"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_b8f511d41e7db4563d39",
-  "date": "2026-10-28",
-  "published_at": "2026-10-28T10:04+08:00",
-  "fetched_at": "2026-10-28T14:05+08:00",
-  "title": "农产品 | 巴西雷亚尔雷亚尔趋软 打击市场对美国大豆出口需求",
-  "summary": "国内方面,10月大豆到港量仍处季节性偏高水平,油厂压榨节奏难以显著放缓,豆粕产出端压力具有持续性。需求端饲料企业采购以按需随采、刚需为主,物理库存天数虽有小幅回升,但终端追高动力不足。预计短期内豆粕现货价格随盘继续偏弱震荡。",
-  "source": "东海期货",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202610283911349456.html",
-  "company": "",
-  "material_ids": [
-   "A"
-  ],
-  "matched_keywords": [
-   "大豆"
-  ],
-  "relevance_score": 12
- },
- {
-  "id": "news_83fe5b1dd912766b2127",
-  "date": "2026-10-28",
-  "published_at": "2026-10-28T09:43+08:00",
-  "fetched_at": "2026-10-28T14:05+08:00",
-  "title": "农产品 | 空头止盈离场 生猪期货反弹",
-  "summary": "生猪 空头止盈离场,期货强势反弹 周二,生猪期货反弹,主力LH2701涨幅2.52%,暂报9975元。现货方面,根据我的农产品网数据,全国外三元生猪出栏均价为9.23元/公斤,较昨日下跌0.05元/公斤。",
-  "source": "国信期货",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202610283911232351.html",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪"
-  ],
-  "relevance_score": 12
  }
 ]
