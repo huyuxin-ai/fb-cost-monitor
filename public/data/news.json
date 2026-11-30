@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-30T11:59+08:00",
+ "updated_at": "2026-11-30T23:12+08:00",
  "refresh_minutes": 30,
  "item_count": 200,
  "source_counts": {
@@ -10,10 +10,10 @@
   "IndexBox": 6,
   "Shangbao Indonesia": 1,
   "Sohu": 16,
-  "ThePaper.cn": 1,
   "Vietnam.vn": 1,
   "Vinetur": 1,
   "news.qq.com": 1,
+  "七禾网": 1,
   "上海中期期货": 2,
   "东方财富": 2,
   "东方财富网": 3,
@@ -24,30 +24,29 @@
   "中国证券报·中证金牛座": 1,
   "中州期货": 1,
   "五矿期货": 2,
-  "农业农村部": 2,
+  "农业农村部": 3,
   "凤凰网": 3,
   "创元期货": 1,
-  "南方财经网": 14,
-  "同花顺": 17,
+  "南方财经网": 16,
+  "同花顺": 18,
   "同花顺财经": 6,
   "国信期货": 1,
   "国家粮食和物资储备局": 4,
   "国际果蔬报道": 1,
-  "大众网": 1,
   "央视网": 5,
   "央视财经": 2,
   "广发期货": 1,
   "广州期货": 1,
   "新京报": 1,
   "新华财经": 1,
-  "新浪财经": 31,
+  "新浪财经": 29,
   "新浪财经_金融信息服务商": 8,
   "时代周报": 1,
   "期货日报": 1,
   "正信期货": 1,
   "每日经济新闻": 8,
   "汇通财经": 1,
-  "深圳商报·读创": 2,
+  "深圳商报·读创": 1,
   "澎湃新闻": 2,
   "瑞达期货": 2,
   "生物通": 1,
@@ -64,6 +63,142 @@
   "财闻": 1
  },
  "items": [
+  {
+   "id": "news_98ae14d5bdba261956b1",
+   "date": "2026-11-30",
+   "published_at": "2026-11-30T21:08+08:00",
+   "fetched_at": "2026-11-30T23:12+08:00",
+   "title": "【商品涨跌排行榜】生猪现货单日暴涨101.02%至9.89元/公斤!天邦食品、新五丰等养殖股受益",
+   "summary": "",
+   "source": "同花顺",
+   "type": "价格行情",
+   "url": "https://m.10jqka.com.cn/20261130/c682375823.shtml",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "生猪"
+   ],
+   "relevance_score": 8
+  },
+  {
+   "id": "news_2aa39008e4427fd60e5f",
+   "date": "2026-11-30",
+   "published_at": "2026-11-30T16:34+08:00",
+   "fetched_at": "2026-11-30T23:12+08:00",
+   "title": "11月第4周生猪和猪肉价格上涨",
+   "summary": "专家分析认为,上周养殖主体看涨后市行情,减缓出栏节奏,生猪价格小幅上涨;随着气温下降,部分地区开启腌腊、灌肠制作,猪肉消费增加、价格止跌回升。展望后市,预计本周生猪和猪肉价格小幅震荡、有望继续回升。",
+   "source": "农业农村部",
+   "type": "价格行情",
+   "url": "https://finance.eastmoney.com/a/202611303942880198.html",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "生猪",
+    "猪肉价格",
+    "猪价"
+   ],
+   "relevance_score": 12
+  },
+  {
+   "id": "news_f8650524b7015a0f09c3",
+   "date": "2026-11-30",
+   "published_at": "2026-11-30T15:53+08:00",
+   "fetched_at": "2026-11-30T06:33+08:00",
+   "title": "11月30日猪评:供需节奏错配,猪价短期转入窄幅震荡",
+   "summary": "",
+   "source": "新浪财经",
+   "type": "价格行情",
+   "url": "https://cj.sina.cn/articles/view/3049150892/b5be59ac00101wtqt",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "猪价"
+   ],
+   "relevance_score": 8
+  },
+  {
+   "id": "news_38790cb6c623002081ad",
+   "date": "2026-11-30",
+   "published_at": "2026-11-30T15:43+08:00",
+   "fetched_at": "2026-11-30T23:12+08:00",
+   "title": "山东生猪11月触底反弹,12月震荡偏强",
+   "summary": "",
+   "source": "七禾网",
+   "type": "价格行情",
+   "url": "https://www.7hcn.com/article/486882-1.html",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "生猪"
+   ],
+   "relevance_score": 8
+  },
+  {
+   "id": "news_8bc8c223014144d591b7",
+   "date": "2026-11-30",
+   "published_at": "2026-11-30T15:41+08:00",
+   "fetched_at": "2026-11-30T23:12+08:00",
+   "title": "生猪主力合约收涨0.95%",
+   "summary": "21财经11月30日电,盘后期货数据显示,大连商品交易所的生猪主力合约收涨0.95%,收盘报9550.0元/吨,日内资金流入2778.87万元。其他相关指标见下表:",
+   "source": "南方财经网",
+   "type": "价格行情",
+   "url": "https://finance.eastmoney.com/a/202611303942879351.html",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "生猪"
+   ],
+   "relevance_score": 11
+  },
+  {
+   "id": "news_48d1b420f0eaf531d184",
+   "date": "2026-11-30",
+   "published_at": "2026-11-30T15:41+08:00",
+   "fetched_at": "2026-11-30T23:12+08:00",
+   "title": "玉米主力合约收平",
+   "summary": "21财经11月30日电,盘后期货数据显示,大连商品交易所的玉米主力合约收平,收盘报2167.0元/吨,日内资金流出8252.82万元。其他相关指标见下表:",
+   "source": "南方财经网",
+   "type": "价格行情",
+   "url": "https://finance.eastmoney.com/a/202611303942877658.html",
+   "company": "",
+   "material_ids": [
+    "C"
+   ],
+   "matched_keywords": [
+    "玉米"
+   ],
+   "relevance_score": 11
+  },
+  {
+   "id": "news_753abd8d7a62e70adf0d",
+   "date": "2026-11-30",
+   "published_at": "2026-11-30T15:32+08:00",
+   "fetched_at": "2026-11-30T23:12+08:00",
+   "title": "【收评】生猪日内上涨0.95% 机构称生猪价格短期偏弱运行,或有止跌回涨可能",
+   "summary": "",
+   "source": "同花顺",
+   "type": "价格行情",
+   "url": "https://m.10jqka.com.cn/20261130/c682353789.shtml",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "生猪",
+    "猪价"
+   ],
+   "relevance_score": 8
+  },
   {
    "id": "news_478236220db51bb37621",
    "date": "2026-11-30",
@@ -267,25 +402,6 @@
    "source": "证券之星",
    "type": "价格行情",
    "url": "https://stock.stockstar.com/JC2026113000004744.shtml",
-   "company": "",
-   "material_ids": [
-    "LH"
-   ],
-   "matched_keywords": [
-    "猪价"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_45ad2e013a64f4daeab6",
-   "date": "2026-11-30",
-   "published_at": "2026-11-30T05:46+08:00",
-   "fetched_at": "2026-11-30T06:33+08:00",
-   "title": "11月30日猪价:4连跌!猪价陷入“泥潭”,新一轮上涨在即?",
-   "summary": "",
-   "source": "Sohu",
-   "type": "价格行情",
-   "url": "https://m.sohu.com/a/1108005542_120238851",
    "company": "",
    "material_ids": [
     "LH"
@@ -1762,15 +1878,15 @@
    "relevance_score": 12
   },
   {
-   "id": "news_6014492125567f06187f",
+   "id": "news_c9b485de461b53a8afcb",
    "date": "2026-11-25",
-   "published_at": "2026-11-25T06:45+08:00",
+   "published_at": "2026-11-25T07:34+08:00",
    "fetched_at": "2026-11-25T11:59+08:00",
-   "title": "生猪价格连降,养殖户降本增效应对挑战→_推荐",
+   "title": "生猪价格连降,养殖户降本增效应对挑战",
    "summary": "",
-   "source": "大众网",
+   "source": "Sohu",
    "type": "价格行情",
-   "url": "https://www.dzwww.com/news/yw/202611/t20261125_18331755.htm",
+   "url": "https://www.sohu.com/a/1105981262_121218495",
    "company": "",
    "material_ids": [
     "LH"
@@ -3812,122 +3928,6 @@
    ],
    "matched_keywords": [
     "棕油"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_149131535b010b987cfa",
-   "date": "2026-11-18",
-   "published_at": "2026-11-18T21:51+08:00",
-   "fetched_at": "2026-11-19T01:25+08:00",
-   "title": "乌部长:黑海航运停摆或令乌克兰玉米种植面积减半",
-   "summary": "乌克兰农业部长塔拉斯・维索茨基表示,受俄罗斯打击黑海港口、粮食出口受阻影响,明年乌克兰玉米种植面积或将减半,农户不得不重新规划种植品类。",
-   "source": "新浪财经",
-   "type": "供需动态",
-   "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-18/doc-inizenst0912238.shtml",
-   "company": "",
-   "material_ids": [
-    "C"
-   ],
-   "matched_keywords": [
-    "玉米"
-   ],
-   "relevance_score": 12
-  },
-  {
-   "id": "news_1a3b439b42dcb5386bad",
-   "date": "2026-11-18",
-   "published_at": "2026-11-18T17:55+08:00",
-   "fetched_at": "2026-11-18T18:31+08:00",
-   "title": "猪价低位磨底、产能加速去化 生猪产业站上周期十字路口",
-   "summary": "",
-   "source": "ThePaper.cn",
-   "type": "供需动态",
-   "url": "https://www.thepaper.cn/newsDetail_forward_34503391",
-   "company": "",
-   "material_ids": [
-    "LH"
-   ],
-   "matched_keywords": [
-    "生猪",
-    "猪价"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_1d4e23cb670ba7e50587",
-   "date": "2026-11-18",
-   "published_at": "2026-11-18T17:37+08:00",
-   "fetched_at": "2026-11-18T18:31+08:00",
-   "title": "铝材涨价推高易拉罐成本,青岛啤酒预判明年行业整体仍会承压",
-   "summary": "对此,青岛啤酒相关负责人表示,第三季度公司整体产品结构持续向好;由于部分原材料价格上涨,对毛利率产生一定影响,其中受铝材涨价影响,公司易拉罐成本同比上升。公司将继续通过集中采购模式,根据原材料价格变化趋势,动态优化产品包装结构,对冲包装成本上涨影响。",
-   "source": "深圳商报·读创",
-   "type": "价格行情",
-   "url": "https://finance.eastmoney.com/a/202611183934067926.html",
-   "company": "",
-   "material_ids": [
-    "AL"
-   ],
-   "matched_keywords": [
-    "易拉罐"
-   ],
-   "relevance_score": 13
-  },
-  {
-   "id": "news_c2bf50b9d280b81c2d7e",
-   "date": "2026-11-18",
-   "published_at": "2026-11-18T17:18+08:00",
-   "fetched_at": "2026-11-18T18:31+08:00",
-   "title": "光大期货1118热点追踪:猪价又跌回来了,后市怎么看?",
-   "summary": "光大期货1118热点追踪:猪价又跌回来了,后市怎么看?",
-   "source": "新浪财经",
-   "type": "价格行情",
-   "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-18/doc-inizeaaz4807464.shtml",
-   "company": "",
-   "material_ids": [
-    "LH"
-   ],
-   "matched_keywords": [
-    "猪价"
-   ],
-   "relevance_score": 12
-  },
-  {
-   "id": "news_7e650d8836e086ad48a0",
-   "date": "2026-11-18",
-   "published_at": "2026-11-18T17:04+08:00",
-   "fetched_at": "2026-11-18T18:31+08:00",
-   "title": "生猪:情绪修复,隐忧尚存",
-   "summary": "大地期货研究院 观点小结 核心观点:反弹存压 猪价低位连涨后显稳,需求预期下目前市场惜售压栏情绪仍在,短期现货或稳中小强;而存量压力问题没有效解决-量重及冻品的消化...",
-   "source": "新浪财经",
-   "type": "价格行情",
-   "url": "https://finance.sina.com.cn/money/future/2026-11-18/doc-inizeacc1577214.shtml",
-   "company": "",
-   "material_ids": [
-    "LH"
-   ],
-   "matched_keywords": [
-    "生猪",
-    "猪价"
-   ],
-   "relevance_score": 11
-  },
-  {
-   "id": "news_6fc83105cdac07927b2d",
-   "date": "2026-11-18",
-   "published_at": "2026-11-18T16:11+08:00",
-   "fetched_at": "2026-11-25T03:37+08:00",
-   "title": "【收评】棕榈油日内下跌3.02% 机构称棕榈油领跌油脂期货,库存高企短期偏弱",
-   "summary": "",
-   "source": "同花顺",
-   "type": "价格行情",
-   "url": "https://m.10jqka.com.cn/20261118/c681949452.shtml",
-   "company": "",
-   "material_ids": [
-    "P"
-   ],
-   "matched_keywords": [
-    "棕榈油"
    ],
    "relevance_score": 8
   }
