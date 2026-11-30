@@ -1,5 +1,217 @@
 [
  {
+  "id": "news_478236220db51bb37621",
+  "date": "2026-11-30",
+  "published_at": "2026-11-30T11:46+08:00",
+  "fetched_at": "2026-11-30T11:59+08:00",
+  "title": "【现货】11月30日马来西亚棕榈油现货价格汇总",
+  "summary": "",
+  "source": "同花顺",
+  "type": "价格行情",
+  "url": "https://news.10jqka.com.cn/20261130/c682344486.shtml",
+  "company": "",
+  "material_ids": [
+   "P"
+  ],
+  "matched_keywords": [
+   "棕榈油"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_23543a831e02314e02d8",
+  "date": "2026-11-30",
+  "published_at": "2026-11-30T11:20+08:00",
+  "fetched_at": "2026-11-30T11:59+08:00",
+  "title": "“玉”见未来:东北深加工缓慢下调玉米收购价,或利空12月市场",
+  "summary": "卓创资讯玉米市场分析师李霞 【导语】11月中旬以来,东北深加工企业的玉米收购价格经历了先涨后跌的过程,11月收购量创下近三年同期最低水平...",
+  "source": "新浪财经",
+  "type": "价格行情",
+  "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-30/doc-inkanstp3283295.shtml",
+  "company": "",
+  "material_ids": [
+   "C"
+  ],
+  "matched_keywords": [
+   "玉米"
+  ],
+  "relevance_score": 12
+ },
+ {
+  "id": "news_96276f4d3f973be488e9",
+  "date": "2026-11-30",
+  "published_at": "2026-11-30T10:41+08:00",
+  "fetched_at": "2026-11-30T11:59+08:00",
+  "title": "下游负荷小幅回暖 PTA多空交织跟随成本",
+  "summary": "",
+  "source": "新浪财经",
+  "type": "价格行情",
+  "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-30/doc-inkanstk8019160.shtml",
+  "company": "",
+  "material_ids": [
+   "TA"
+  ],
+  "matched_keywords": [
+   "pta"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_00fb4d1ae40dd91c0f2a",
+  "date": "2026-11-30",
+  "published_at": "2026-11-30T10:05+08:00",
+  "fetched_at": "2026-11-30T11:59+08:00",
+  "title": "华泰期货:美豆出口表现良好,豆粕价格偏强震荡",
+  "summary": "来源:华泰期货 作者: 薛钧元 粕类市场要闻与重要数据 期货方面,上周末收盘豆粕2701合约3183元/吨,环比上涨112元/吨,涨幅3.65%;上周末收盘菜粕2701合约2294元/吨...",
+  "source": "新浪财经",
+  "type": "价格行情",
+  "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-30/doc-inkannmn8102818.shtml",
+  "company": "",
+  "material_ids": [
+   "M"
+  ],
+  "matched_keywords": [
+   "豆粕"
+  ],
+  "relevance_score": 12
+ },
+ {
+  "id": "news_e9dab607bc0e34514a78",
+  "date": "2026-11-30",
+  "published_at": "2026-11-30T10:00+08:00",
+  "fetched_at": "2026-11-30T11:59+08:00",
+  "title": "华泰期货:需求改善提振,生猪价格偏强震荡",
+  "summary": "来源:华泰期货 作者: 薛钧元 生猪市场要闻与重要数据 期货方面上周末收盘生猪2703合约收盘9560元/吨,较上周上涨345元/吨,涨幅3.74%。",
+  "source": "新浪财经",
+  "type": "价格行情",
+  "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-30/doc-inkannmn8097625.shtml",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "生猪",
+   "猪价"
+  ],
+  "relevance_score": 12
+ },
+ {
+  "id": "news_4dac274d7f46f7dbdfac",
+  "date": "2026-11-30",
+  "published_at": "2026-11-30T09:42+08:00",
+  "fetched_at": "2026-11-30T11:59+08:00",
+  "title": "纸浆需求端持续偏弱 海外供应扰动迎来反弹",
+  "summary": "",
+  "source": "新浪财经_金融信息服务商",
+  "type": "价格行情",
+  "url": "https://finance.sina.cn/futuremarket/qsyw/2026-11-30/detail-inkannmn3626775.d.html",
+  "company": "",
+  "material_ids": [
+   "SP"
+  ],
+  "matched_keywords": [
+   "纸浆"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_086c58adf05464d409c9",
+  "date": "2026-11-30",
+  "published_at": "2026-11-30T09:30+08:00",
+  "fetched_at": "2026-11-30T11:59+08:00",
+  "title": "鱼油涨价催生替代热:海豹油出圈高端小众市场,多重约束难成主流",
+  "summary": "今年以来,鱼油原料价格持续走高,Omega-3赛道开始寻找多元化原料。依托DPA、磷脂型Omega-3等差异化标签,海豹油在跨境消费渠道成为高端小众品类。",
+  "source": "新京报",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/a/202611303942621493.html",
+  "company": "",
+  "material_ids": [
+   "FISHOIL"
+  ],
+  "matched_keywords": [
+   "鱼油",
+   "omega-3"
+  ],
+  "relevance_score": 12
+ },
+ {
+  "id": "news_7ebcf35dce05fe95c93e",
+  "date": "2026-11-30",
+  "published_at": "2026-11-30T08:59+08:00",
+  "fetched_at": "2026-11-30T11:59+08:00",
+  "title": "农产品 | 印度食糖减产预期推动 支撑国际原糖市场",
+  "summary": "总体来说,供应节奏阶段性放缓和需求旺季预期支撑生猪价格,不过供应偏松格局犹存以及终端承接有限,价格上涨空间受限,短期震荡运行,关注后市需求高峰时间窗口。 鸡蛋 10月在产蛋鸡存栏量虽然降至年内最低,产能边际缩紧,但仍处于五年同期偏高水平。",
+  "source": "瑞达期货",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/a/202611303942605178.html",
+  "company": "",
+  "material_ids": [
+   "SR"
+  ],
+  "matched_keywords": [
+   "食糖",
+   "原糖"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_b38f13188f25a90f821d",
+  "date": "2026-11-30",
+  "published_at": "2026-11-30T08:54+08:00",
+  "fetched_at": "2026-11-30T11:59+08:00",
+  "title": "农产品 | 豆粕受进口成本走强及巴西潜在天气风险支撑",
+  "summary": "豆粕: 周五隔夜豆粕反弹测试3200元/吨,美豆近期偏强运行,主要依托欧盟零毁林法或削弱巴西豆粕竞争力,利好美豆粕出口,同时美豆华出口兑现节奏平稳,对美豆形成支持支撑。",
+  "source": "上海中期期货",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/a/202611303942602721.html",
+  "company": "",
+  "material_ids": [
+   "M"
+  ],
+  "matched_keywords": [
+   "豆粕"
+  ],
+  "relevance_score": 12
+ },
+ {
+  "id": "news_18ea5f911d591b2b482c",
+  "date": "2026-11-30",
+  "published_at": "2026-11-30T08:46+08:00",
+  "fetched_at": "2026-11-30T11:59+08:00",
+  "title": "万向德农:子公司拟8770.71万元向控股股东出售玉米种子",
+  "summary": "公告称,近年来土地流转加速、规模化种植大户普及,叠加极端天气频发影响,国内玉米种植产业模式发生结构性变革,市场对耐密植、抗高温、抗干旱、高结实率的玉米种子需求大幅提升,行业品种迭代周期显著缩短。",
+  "source": "中国证券报·中证网",
+  "type": "政策与供应",
+  "url": "https://finance.eastmoney.com/a/202611303942603419.html",
+  "company": "",
+  "material_ids": [
+   "C"
+  ],
+  "matched_keywords": [
+   "玉米"
+  ],
+  "relevance_score": 11
+ },
+ {
+  "id": "news_41331ec9f41da8e4509b",
+  "date": "2026-11-30",
+  "published_at": "2026-11-30T08:03+08:00",
+  "fetched_at": "2026-11-30T11:59+08:00",
+  "title": "农林牧渔行业周报:猪价快速反弹后回落,关注冬至前腌腊需求能否消化新增供应_行业研究_研报",
+  "summary": "",
+  "source": "证券之星",
+  "type": "价格行情",
+  "url": "https://stock.stockstar.com/JC2026113000004744.shtml",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "猪价"
+  ],
+  "relevance_score": 8
+ },
+ {
   "id": "news_45ad2e013a64f4daeab6",
   "date": "2026-11-30",
   "published_at": "2026-11-30T05:46+08:00",
@@ -400,6 +612,25 @@
   ],
   "matched_keywords": [
    "郑糖"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_93fe803745a1d4ed0a6c",
+  "date": "2026-11-27",
+  "published_at": "2026-11-27T16:00+08:00",
+  "fetched_at": "2026-11-28T09:48+08:00",
+  "title": "PTA期货报价",
+  "summary": "",
+  "source": "东方财富",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/pta.html",
+  "company": "",
+  "material_ids": [
+   "TA"
+  ],
+  "matched_keywords": [
+   "pta"
   ],
   "relevance_score": 8
  },
@@ -1772,25 +2003,6 @@
   ],
   "matched_keywords": [
    "生猪"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_93fe803745a1d4ed0a6c",
-  "date": "2026-11-24",
-  "published_at": "2026-11-24T16:00+08:00",
-  "fetched_at": "2026-11-28T09:48+08:00",
-  "title": "PTA期货报价",
-  "summary": "",
-  "source": "东方财富",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/pta.html",
-  "company": "",
-  "material_ids": [
-   "TA"
-  ],
-  "matched_keywords": [
-   "pta"
   ],
   "relevance_score": 8
  },
@@ -9459,219 +9671,6 @@
   "source": "瑞达期货",
   "type": "价格行情",
   "url": "https://finance.eastmoney.com/a/202610293913576655.html",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪"
-  ],
-  "relevance_score": 12
- },
- {
-  "id": "news_3901f0fc36495ca7781f",
-  "date": "2026-10-29",
-  "published_at": "2026-10-29T10:11+08:00",
-  "fetched_at": "2026-10-29T23:22+08:00",
-  "title": "国信证券:《2026年三季报点评:生猪成本稳步下降,肉牛业务有望成为第二增长曲线:华统股份(002840.SZ)》",
-  "summary": "",
-  "source": "发现报告",
-  "type": "供需动态",
-  "url": "https://www.fxbaogao.com/detail/5816600",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_52554a952d3f330d1b51",
-  "date": "2026-10-29",
-  "published_at": "2026-10-29T09:25+08:00",
-  "fetched_at": "2026-10-29T10:41+08:00",
-  "title": "猪价跌至9.30元/公斤创阶段新低,行业现金流亏损超9个月,产能加速出清",
-  "summary": "期货市场已提前定价,10月28日收盘,生猪近月LH2701合约报9840元/吨,远月LH2709合约报12790元/吨,升水近3000元/吨;玉米、豆粕主力合约当日小幅回升至2224元、3208元/吨,成本端企稳。",
-  "source": "21世纪经济报道",
-  "type": "价格行情",
-  "url": "https://stock.eastmoney.com/a/202610293913530164.html",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "猪价",
-   "生猪"
-  ],
-  "relevance_score": 12
- },
- {
-  "id": "news_b108483929c1f3367e49",
-  "date": "2026-10-29",
-  "published_at": "2026-10-29T09:15+08:00",
-  "fetched_at": "2026-10-30T00:43+08:00",
-  "title": "生意社2026年10月29日PTA趋势分析:明确上涨",
-  "summary": "",
-  "source": "新浪财经",
-  "type": "价格行情",
-  "url": "https://finance.sina.com.cn/money/future/nyzx/2026-10-29/doc-iniwwawy6034835.shtml",
-  "company": "",
-  "material_ids": [
-   "TA"
-  ],
-  "matched_keywords": [
-   "pta"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_2d741319872880b8add1",
-  "date": "2026-10-29",
-  "published_at": "2026-10-29T03:34+08:00",
-  "fetched_at": "2026-10-29T23:22+08:00",
-  "title": "仙乐健康:拟联合全球鱼油藻油头部企业成立全球Omega-3供应保障战略联盟",
-  "summary": "",
-  "source": "东方财富",
-  "type": "供需动态",
-  "url": "https://finance.eastmoney.com/a/202610293913665967.html",
-  "company": "",
-  "material_ids": [
-   "FISHOIL"
-  ],
-  "matched_keywords": [
-   "鱼油",
-   "omega-3"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_a3b62f0b64363bf5d3d3",
-  "date": "2026-10-29",
-  "published_at": "2026-10-29T00:00+08:00",
-  "fetched_at": "2026-10-29T02:59+08:00",
-  "title": "10月生猪屠宰量同环比双降,11月需求缓升或带动环比小增",
-  "summary": "",
-  "source": "新浪财经",
-  "type": "供需动态",
-  "url": "https://finance.sina.com.cn/money/future/wemedia/2026-10-29/doc-iniwvftn3141799.shtml",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_cfd14a79155b5ca970f2",
-  "date": "2026-10-28",
-  "published_at": "2026-10-28T21:40+08:00",
-  "fetched_at": "2026-10-28T04:50+08:00",
-  "title": "美国农业部生猪报告2026年10月28日:协商采购量下降,胴体价格走低 - 新闻和统计",
-  "summary": "",
-  "source": "IndexBox",
-  "type": "价格行情",
-  "url": "https://www.indexbox.io/zh-hans/blog/usda-daily-direct-prior-day-hog-report-negotiated-purchases-fall-to-10934-head-on-october-28-2026/",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_f6e62d6b502a9e7ebe7d",
-  "date": "2026-10-28",
-  "published_at": "2026-10-28T20:11+08:00",
-  "fetched_at": "2026-10-29T02:59+08:00",
-  "title": "新华指数监测:本期永平核桃新季购销升温 核桃仁、青皮果、鲜果价格上行",
-  "summary": "",
-  "source": "新浪财经",
-  "type": "价格行情",
-  "url": "https://finance.sina.com.cn/money/bond/2026-10-28/doc-iniwuvct9405056.shtml?froms=ggmp",
-  "company": "",
-  "material_ids": [
-   "WALNUT"
-  ],
-  "matched_keywords": [
-   "核桃仁",
-   "核桃"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_b133e0747813b40879aa",
-  "date": "2026-10-28",
-  "published_at": "2026-10-28T18:51+08:00",
-  "fetched_at": "2026-11-01T07:10+08:00",
-  "title": "10月28日生猪价格:持续下探!消费旺季即将来临,猪价能否托底?",
-  "summary": "",
-  "source": "QQ News",
-  "type": "价格行情",
-  "url": "https://news.qq.com/rain/a/20261028A0BZEF00",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪",
-   "猪价"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_6ed36a8d82a4f27e4776",
-  "date": "2026-10-28",
-  "published_at": "2026-10-28T18:29+08:00",
-  "fetched_at": "2026-10-30T00:43+08:00",
-  "title": "一语道“粕”:成本端压力释放豆粕市场遇冷回调_期市动态",
-  "summary": "",
-  "source": "中金在线",
-  "type": "供需动态",
-  "url": "http://futures.cnfol.com/qishidongtai/20261028/32410188.shtml",
-  "company": "",
-  "material_ids": [
-   "M"
-  ],
-  "matched_keywords": [
-   "豆粕"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_47f9b59b0d4ea0a71238",
-  "date": "2026-10-28",
-  "published_at": "2026-10-28T16:25+08:00",
-  "fetched_at": "2026-10-28T21:23+08:00",
-  "title": "现货弱期货强,棕榈油在等一个拐点",
-  "summary": "",
-  "source": "搜狐网",
-  "type": "价格行情",
-  "url": "https://m.sohu.com/a/1093921559_121118712",
-  "company": "",
-  "material_ids": [
-   "P"
-  ],
-  "matched_keywords": [
-   "棕榈油"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_46249c5055572081bdc4",
-  "date": "2026-10-28",
-  "published_at": "2026-10-28T15:48+08:00",
-  "fetched_at": "2026-10-28T21:23+08:00",
-  "title": "关于调整生猪期货2703和2705合约公司保证金比例的通知",
-  "summary": "尊敬的交易者: 根据大连商品交易所《关于调整生猪期货LH2703和LH2705合约交易保证金水平的通知》(大商所发〔2026〕392号): 公司自2026年10月30日(星期五)结算时起,将生猪期货2703和2705合约的公司保证金比例调整为17%。",
-  "source": "东方财富期货",
-  "type": "价格行情",
-  "url": "http://www.eastmoneyfutures.com/a/202610283911829661.html",
   "company": "",
   "material_ids": [
    "LH"
