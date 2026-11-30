@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-30T23:12+08:00",
+ "updated_at": "2026-12-01T05:36+08:00",
  "refresh_minutes": 30,
  "item_count": 200,
  "source_counts": {
@@ -7,9 +7,8 @@
   "CCTV": 1,
   "Dairy News Today": 2,
   "Dairynews.today": 3,
-  "IndexBox": 6,
-  "Shangbao Indonesia": 1,
-  "Sohu": 16,
+  "IndexBox": 7,
+  "Sohu": 17,
   "Vietnam.vn": 1,
   "Vinetur": 1,
   "news.qq.com": 1,
@@ -19,11 +18,10 @@
   "东方财富网": 3,
   "东西问": 1,
   "中国基金报": 1,
-  "中国证券报": 1,
   "中国证券报·中证网": 1,
   "中国证券报·中证金牛座": 1,
   "中州期货": 1,
-  "五矿期货": 2,
+  "五矿期货": 1,
   "农业农村部": 3,
   "凤凰网": 3,
   "创元期货": 1,
@@ -55,7 +53,7 @@
   "经济参考网": 1,
   "腾讯新闻": 5,
   "观点网": 1,
-  "证券之星": 7,
+  "证券之星": 8,
   "证券日报": 1,
   "证券时报": 1,
   "证券时报网": 1,
@@ -63,6 +61,44 @@
   "财闻": 1
  },
  "items": [
+  {
+   "id": "news_eb5f45ee56695892ddc7",
+   "date": "2026-12-01",
+   "published_at": "2026-12-01T05:24+08:00",
+   "fetched_at": "2026-12-01T05:36+08:00",
+   "title": "12月1日猪价:枯木逢春!猪价大降2.9%后,“雷霆”上涨!发生了啥?",
+   "summary": "",
+   "source": "Sohu",
+   "type": "价格行情",
+   "url": "https://m.sohu.com/a/1108475072_120238851",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "猪价"
+   ],
+   "relevance_score": 8
+  },
+  {
+   "id": "news_ec0fb4744e484e9ed751",
+   "date": "2026-12-01",
+   "published_at": "2026-12-01T04:01+08:00",
+   "fetched_at": "2026-12-01T05:36+08:00",
+   "title": "饲料级喷雾干燥动物血浆(SDAP)市场展望2035:生猪与水产需求加速 - 新闻和统计",
+   "summary": "",
+   "source": "IndexBox",
+   "type": "供需动态",
+   "url": "https://www.indexbox.io/zh-hans/blog/feed-grade-spray-dried-animal-plasma-sdap-market-forecast-to-2035-driven-by-antibiotic-reduction-in-swine-and-aquaculture/",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "生猪"
+   ],
+   "relevance_score": 8
+  },
   {
    "id": "news_98ae14d5bdba261956b1",
    "date": "2026-11-30",
@@ -196,6 +232,25 @@
    "matched_keywords": [
     "生猪",
     "猪价"
+   ],
+   "relevance_score": 8
+  },
+  {
+   "id": "news_d66bf7f01d2b06ba0501",
+   "date": "2026-11-30",
+   "published_at": "2026-11-30T12:49+08:00",
+   "fetched_at": "2026-12-01T05:36+08:00",
+   "title": "2026年11月30日全国主要批发市场夏威夷果价格行情_综合资讯",
+   "summary": "",
+   "source": "证券之星",
+   "type": "价格行情",
+   "url": "https://futures.stockstar.com/IG2026113000013162.shtml",
+   "company": "",
+   "material_ids": [
+    "MACADAMIA"
+   ],
+   "matched_keywords": [
+    "夏威夷果"
    ],
    "relevance_score": 8
   },
@@ -3871,65 +3926,6 @@
     "能繁母猪"
    ],
    "relevance_score": 12
-  },
-  {
-   "id": "news_162f163751e36554829a",
-   "date": "2026-11-19",
-   "published_at": "2026-11-19T08:30+08:00",
-   "fetched_at": "2026-11-19T09:22+08:00",
-   "title": "农产品 | 生猪:年底供需对决下上方或依旧承压 只是短期情绪加持下预计偏强震荡持续",
-   "summary": "生猪 【行情资讯】 昨日国内猪价主流继续上涨,部分稳定,局部小落,河南均价涨0.02元至9.12元/公斤,四川均价涨0.13元至9.47元/公斤,湖南均价涨0.07元至9.26元/公斤,贵州均价涨0.14元至8.82元/公斤;大猪价格偏高,二次育肥补栏持续,但标猪供应充沛,",
-   "source": "五矿期货",
-   "type": "价格行情",
-   "url": "https://finance.eastmoney.com/a/202611193934647892.html",
-   "company": "",
-   "material_ids": [
-    "LH"
-   ],
-   "matched_keywords": [
-    "生猪",
-    "猪价"
-   ],
-   "relevance_score": 12
-  },
-  {
-   "id": "news_21700a15fd6b648d6a21",
-   "date": "2026-11-19",
-   "published_at": "2026-11-19T06:54+08:00",
-   "fetched_at": "2026-11-19T09:22+08:00",
-   "title": "生猪市场仍处磨底阶段 业内人士称趋势性反转尚待时日",
-   "summary": "11月中下旬,随着南方腌腊逐步启动、屠宰订单回暖,生猪价格仍有小幅修复机会,但反弹高度受限,不宜过早判定周期反转。 在姜振飞看来,本轮生猪价格反弹的核心仍在于市场预期变化。",
-   "source": "中国证券报",
-   "type": "价格行情",
-   "url": "https://finance.eastmoney.com/a/202611193934415019.html",
-   "company": "",
-   "material_ids": [
-    "LH"
-   ],
-   "matched_keywords": [
-    "生猪",
-    "猪价"
-   ],
-   "relevance_score": 12
-  },
-  {
-   "id": "news_10039910f6c3af960131",
-   "date": "2026-11-19",
-   "published_at": "2026-11-19T04:30+08:00",
-   "fetched_at": "2026-11-23T00:57+08:00",
-   "title": "全球棕油价格上涨 下游棕油工业或将面临压力",
-   "summary": "",
-   "source": "Shangbao Indonesia",
-   "type": "价格行情",
-   "url": "https://www.shangbaoindonesia.com/read/2026/11/19/economy-1795037366",
-   "company": "",
-   "material_ids": [
-    "P"
-   ],
-   "matched_keywords": [
-    "棕油"
-   ],
-   "relevance_score": 8
   }
  ]
 }
