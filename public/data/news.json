@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-02T10:03+08:00",
+ "updated_at": "2026-12-02T14:03+08:00",
  "refresh_minutes": 30,
  "item_count": 200,
  "source_counts": {
@@ -30,20 +30,20 @@
   "同花顺": 17,
   "同花顺财经": 7,
   "国信期货": 1,
-  "国家粮食和物资储备局": 5,
+  "国家粮食和物资储备局": 4,
   "国际果蔬报道": 1,
   "央视网": 5,
   "央视财经": 2,
   "广发期货": 1,
   "广州期货": 1,
   "新京报": 1,
-  "新浪财经": 29,
+  "新浪财经": 30,
   "新浪财经_金融信息服务商": 8,
   "时代周报": 1,
   "期货日报": 1,
   "正信期货": 1,
   "每日印尼": 1,
-  "每日经济新闻": 10,
+  "每日经济新闻": 9,
   "汇通财经": 1,
   "深圳商报·读创": 1,
   "澎湃新闻": 2,
@@ -53,7 +53,7 @@
   "第一财经": 6,
   "经济参考网": 1,
   "腾讯新闻": 5,
-  "证券之星": 9,
+  "证券之星": 10,
   "证券日报": 1,
   "证券时报": 1,
   "证券时报网": 1,
@@ -61,6 +61,64 @@
   "财闻": 1
  },
  "items": [
+  {
+   "id": "news_b21851d754b6a5423479",
+   "date": "2026-12-02",
+   "published_at": "2026-12-02T11:47+08:00",
+   "fetched_at": "2026-12-02T14:03+08:00",
+   "title": "【现货】12月2日马来西亚棕榈油现货价格汇总",
+   "summary": "",
+   "source": "同花顺财经",
+   "type": "价格行情",
+   "url": "https://news.10jqka.com.cn/20261202/c682445611.shtml",
+   "company": "",
+   "material_ids": [
+    "P"
+   ],
+   "matched_keywords": [
+    "棕榈油"
+   ],
+   "relevance_score": 8
+  },
+  {
+   "id": "news_f66543a716d0411af0ca",
+   "date": "2026-12-02",
+   "published_at": "2026-12-02T10:28+08:00",
+   "fetched_at": "2026-12-02T14:03+08:00",
+   "title": "华泰期货:PTA现货基差回落,原油价格反弹",
+   "summary": "来源:华泰期货 作者: 陈莉 市场要闻与数据 无 市场分析 成本端,市场焦点依然在美伊局势,原油价格跟随地缘变动。 PX方面,上上个交易日PXN268美元/吨(环比变动-13...",
+   "source": "新浪财经",
+   "type": "价格行情",
+   "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-02/doc-inkatexm2592720.shtml",
+   "company": "",
+   "material_ids": [
+    "TA"
+   ],
+   "matched_keywords": [
+    "pta"
+   ],
+   "relevance_score": 8
+  },
+  {
+   "id": "news_d8e944569855847e56ed",
+   "date": "2026-12-02",
+   "published_at": "2026-12-02T10:17+08:00",
+   "fetched_at": "2026-12-02T14:03+08:00",
+   "title": "华泰期货:供需双增,猪价震荡运行",
+   "summary": "来源:华泰期货 作者: 薛钧元 生猪观点 市场要闻与重要数据 期货方面,昨日收盘生猪 2703 合约9435元/吨,较前交易日变动-115.00元/吨,幅度-1.20%。",
+   "source": "新浪财经",
+   "type": "价格行情",
+   "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-02/doc-inkasyrq9488709.shtml",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "猪价",
+    "生猪"
+   ],
+   "relevance_score": 12
+  },
   {
    "id": "news_8f68394384bb0c9f26fa",
    "date": "2026-12-02",
@@ -174,6 +232,25 @@
    ],
    "matched_keywords": [
     "生猪"
+   ],
+   "relevance_score": 8
+  },
+  {
+   "id": "news_da663abf7df013a1db21",
+   "date": "2026-12-01",
+   "published_at": "2026-12-01T15:31+08:00",
+   "fetched_at": "2026-12-02T14:03+08:00",
+   "title": "12月1日PTA期货收盘上涨0.03%,报6060元_综合资讯",
+   "summary": "",
+   "source": "证券之星",
+   "type": "价格行情",
+   "url": "https://futures.stockstar.com/RB2026120100021150.shtml",
+   "company": "",
+   "material_ids": [
+    "TA"
+   ],
+   "matched_keywords": [
+    "pta"
    ],
    "relevance_score": 8
   },
@@ -3850,84 +3927,6 @@
     "生猪"
    ],
    "relevance_score": 11
-  },
-  {
-   "id": "news_a6278797a04f9ef29337",
-   "date": "2026-11-20",
-   "published_at": "2026-11-20T15:15+08:00",
-   "fetched_at": "2026-11-20T16:57+08:00",
-   "title": "【市场聚焦】棕榈油:近期预期调整",
-   "summary": "中粮期货研究中心 概要 近期市场一直围绕着马来库存边际调整进行交易,包括库存拐点以及产量拐点,并且在盘面大幅走低后,市场在评估当前是否具备交易价值...",
-   "source": "新浪财经",
-   "type": "价格行情",
-   "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-20/doc-inizkizc5600285.shtml",
-   "company": "",
-   "material_ids": [
-    "P"
-   ],
-   "matched_keywords": [
-    "棕榈油"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_f232a3f6dcf60a53fbb8",
-   "date": "2026-11-20",
-   "published_at": "2026-11-20T13:57+08:00",
-   "fetched_at": "2026-11-20T16:57+08:00",
-   "title": "生猪期货站上9500元/吨,趋势反转仍待产能持续去化",
-   "summary": "短期生猪价格或延续底部震荡走势,趋势性反转仍需等待产能去化进一步向商品猪供应端传导。 研究机构表示,生猪养殖行业产能去化进程显著加速,能繁母猪存栏量持续大幅回落且降幅超预期,反映出供给端收缩力度增强。这一趋势有望改善行业供需格局,缓解价格下行压力,推动猪价周期逐步反转。",
-   "source": "每日经济新闻",
-   "type": "价格行情",
-   "url": "https://stock.eastmoney.com/a/202611203936027940.html",
-   "company": "",
-   "material_ids": [
-    "LH"
-   ],
-   "matched_keywords": [
-    "生猪",
-    "猪价",
-    "能繁母猪"
-   ],
-   "relevance_score": 12
-  },
-  {
-   "id": "news_51d5643686abd30bd059",
-   "date": "2026-11-20",
-   "published_at": "2026-11-20T11:12+08:00",
-   "fetched_at": "2026-11-20T16:57+08:00",
-   "title": "本周菜籽粕现货及基差报价小幅下跌",
-   "summary": "11月19日,沿海地区普通蛋白菜籽粕现货价格2300~2400元/吨,较上周同期下跌30~90元/吨;两广地区现货基差报价RM01+140元/吨,下跌10~20元/吨。",
-   "source": "国家粮食和物资储备局",
-   "type": "价格行情",
-   "url": "https://finance.eastmoney.com/a/202611203935954020.html",
-   "company": "",
-   "material_ids": [
-    "RM"
-   ],
-   "matched_keywords": [
-    "菜籽粕"
-   ],
-   "relevance_score": 12
-  },
-  {
-   "id": "news_bc927784b38e37587ea1",
-   "date": "2026-11-20",
-   "published_at": "2026-11-20T11:01+08:00",
-   "fetched_at": "2026-11-20T16:57+08:00",
-   "title": "原料棕榈油低位宽幅波动,硬脂酸连续阴跌",
-   "summary": "",
-   "source": "同花顺财经",
-   "type": "供需动态",
-   "url": "https://news.10jqka.com.cn/20261120/c682034134.shtml",
-   "company": "",
-   "material_ids": [
-    "P"
-   ],
-   "matched_keywords": [
-    "棕榈油"
-   ],
-   "relevance_score": 8
   }
  ]
 }

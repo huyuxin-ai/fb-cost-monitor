@@ -1,5 +1,63 @@
 [
  {
+  "id": "news_b21851d754b6a5423479",
+  "date": "2026-12-02",
+  "published_at": "2026-12-02T11:47+08:00",
+  "fetched_at": "2026-12-02T14:03+08:00",
+  "title": "【现货】12月2日马来西亚棕榈油现货价格汇总",
+  "summary": "",
+  "source": "同花顺财经",
+  "type": "价格行情",
+  "url": "https://news.10jqka.com.cn/20261202/c682445611.shtml",
+  "company": "",
+  "material_ids": [
+   "P"
+  ],
+  "matched_keywords": [
+   "棕榈油"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_f66543a716d0411af0ca",
+  "date": "2026-12-02",
+  "published_at": "2026-12-02T10:28+08:00",
+  "fetched_at": "2026-12-02T14:03+08:00",
+  "title": "华泰期货:PTA现货基差回落,原油价格反弹",
+  "summary": "来源:华泰期货 作者: 陈莉 市场要闻与数据 无 市场分析 成本端,市场焦点依然在美伊局势,原油价格跟随地缘变动。 PX方面,上上个交易日PXN268美元/吨(环比变动-13...",
+  "source": "新浪财经",
+  "type": "价格行情",
+  "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-02/doc-inkatexm2592720.shtml",
+  "company": "",
+  "material_ids": [
+   "TA"
+  ],
+  "matched_keywords": [
+   "pta"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_d8e944569855847e56ed",
+  "date": "2026-12-02",
+  "published_at": "2026-12-02T10:17+08:00",
+  "fetched_at": "2026-12-02T14:03+08:00",
+  "title": "华泰期货:供需双增,猪价震荡运行",
+  "summary": "来源:华泰期货 作者: 薛钧元 生猪观点 市场要闻与重要数据 期货方面,昨日收盘生猪 2703 合约9435元/吨,较前交易日变动-115.00元/吨,幅度-1.20%。",
+  "source": "新浪财经",
+  "type": "价格行情",
+  "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-02/doc-inkasyrq9488709.shtml",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "猪价",
+   "生猪"
+  ],
+  "relevance_score": 12
+ },
+ {
   "id": "news_8f68394384bb0c9f26fa",
   "date": "2026-12-02",
   "published_at": "2026-12-02T06:22+08:00",
@@ -112,6 +170,25 @@
   ],
   "matched_keywords": [
    "生猪"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_da663abf7df013a1db21",
+  "date": "2026-12-01",
+  "published_at": "2026-12-01T15:31+08:00",
+  "fetched_at": "2026-12-02T14:03+08:00",
+  "title": "12月1日PTA期货收盘上涨0.03%,报6060元_综合资讯",
+  "summary": "",
+  "source": "证券之星",
+  "type": "价格行情",
+  "url": "https://futures.stockstar.com/RB2026120100021150.shtml",
+  "company": "",
+  "material_ids": [
+   "TA"
+  ],
+  "matched_keywords": [
+   "pta"
   ],
   "relevance_score": 8
  },
@@ -9609,82 +9686,5 @@
    "辅酶q10"
   ],
   "relevance_score": 8
- },
- {
-  "id": "news_06594e58c40947e51a6a",
-  "date": "2026-10-30",
-  "published_at": "2026-10-30T15:42+08:00",
-  "fetched_at": "2026-10-31T03:59+08:00",
-  "title": "玉米主力合约收跌0.09%",
-  "summary": "南财智讯10月30日电,盘后期货数据显示,大连商品交易所的玉米主力合约收跌0.09%,收盘报2221.0元/吨,日内资金流入189.62万元。其他相关指标见下表:",
-  "source": "南方财经网",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202610303917276472.html",
-  "company": "",
-  "material_ids": [
-   "C"
-  ],
-  "matched_keywords": [
-   "玉米"
-  ],
-  "relevance_score": 11
- },
- {
-  "id": "news_a54bfb69eedd2888fb3b",
-  "date": "2026-10-30",
-  "published_at": "2026-10-30T15:34+08:00",
-  "fetched_at": "2026-10-30T16:17+08:00",
-  "title": "农业农村部:要指导养殖场户科学制定生产计划 落实好生猪产能常态化精准调控各项要求",
-  "summary": "要指导养殖场户科学制定生产计划,督促履行数据报送义务,落实好生猪产能常态化精准调控各项要求。会议还针对应对超强厄尔尼诺,提升畜牧业防灾减灾救灾能力等提出明确要求。",
-  "source": "财联社",
-  "type": "供需动态",
-  "url": "https://finance.eastmoney.com/a/202610303916427995.html",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪"
-  ],
-  "relevance_score": 12
- },
- {
-  "id": "news_a3563e9e69d80493ae7b",
-  "date": "2026-10-30",
-  "published_at": "2026-10-30T12:50+08:00",
-  "fetched_at": "2026-10-30T16:17+08:00",
-  "title": "猪价下跌,河南“猪王”月均亏10亿!牧原股份:明年供需关系或支撑猪价上升",
-  "summary": "不过,包括牧原股份在内的众多上市猪企当前仍处于深度亏损阶段,并且从目前来看,猪价仍未出现明显上涨趋势。 10月29日,牧原股份高管在业绩交流会上表示,明年猪价难以准确判断。由于今年生猪养殖业持续亏损,市场对明年抱有一定预期。",
-  "source": "时代周报",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202610303916131284.html",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "猪价",
-   "生猪"
-  ],
-  "relevance_score": 12
- },
- {
-  "id": "news_2aef4124fbfc9794d028",
-  "date": "2026-10-30",
-  "published_at": "2026-10-30T12:10+08:00",
-  "fetched_at": "2026-10-30T16:17+08:00",
-  "title": "牧原股份:前三季屠宰肉食业务整体盈利2亿多元,生猪养殖完全成本略低于11.5元/公斤",
-  "summary": "牧原股份表示,在生猪养殖业务方面,2026年1-9月,公司销售商品猪5873万头。年初至今,公司生产指标稳步改善,生猪养殖完全成本逐季下降,9月已降至略低于11.5元/公斤。",
-  "source": "澎湃新闻",
-  "type": "供需动态",
-  "url": "https://finance.eastmoney.com/a/202610303916095741.html",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪"
-  ],
-  "relevance_score": 12
  }
 ]
