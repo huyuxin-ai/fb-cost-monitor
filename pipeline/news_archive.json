@@ -1,5 +1,122 @@
 [
  {
+  "id": "news_98921664429d830f8a6d",
+  "date": "2026-12-03",
+  "published_at": "2026-12-03T15:42+08:00",
+  "fetched_at": "2026-12-03T18:33+08:00",
+  "title": "生猪主力合约收跌0.74%",
+  "summary": "21财经12月3日电,盘后期货数据显示,大连商品交易所的生猪主力合约收跌0.74%,收盘报9335.0元/吨,日内资金流入2.17亿元。其他相关指标见下表:",
+  "source": "南方财经网",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/a/202612033946515466.html",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "生猪"
+  ],
+  "relevance_score": 11
+ },
+ {
+  "id": "news_3b5e798446ea2a32d91e",
+  "date": "2026-12-03",
+  "published_at": "2026-12-03T15:09+08:00",
+  "fetched_at": "2026-12-03T18:33+08:00",
+  "title": "农业农村部:11月第4周生猪产品价格环比上涨 鸡蛋玉米价格环比下跌",
+  "summary": "全国生猪平均价格10.26元/公斤,比前一周上涨3.1%,同比下跌16.8%。北京、上海、河南、山西、山东等28个省份生猪价格上涨,青海、云南生猪价格下跌。西南地区价格较高,为11.00元/公斤;东北地区价格较低,为9.77元/公斤。",
+  "source": "新华财经",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/a/202612033946486943.html",
+  "company": "",
+  "material_ids": [
+   "C",
+   "LH"
+  ],
+  "matched_keywords": [
+   "玉米",
+   "生猪",
+   "猪价"
+  ],
+  "relevance_score": 12
+ },
+ {
+  "id": "news_e79be970bb1dcddddb33",
+  "date": "2026-12-03",
+  "published_at": "2026-12-03T15:06+08:00",
+  "fetched_at": "2026-12-03T18:33+08:00",
+  "title": "猪价上涨“如火如荼” 柳暗花明?新一轮上涨拐点来临",
+  "summary": "",
+  "source": "中华网",
+  "type": "价格行情",
+  "url": "https://news.china.com/socialgd/10000169/20261203/49933934.html",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "猪价"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_11b3feba3d8d68a9f86d",
+  "date": "2026-12-03",
+  "published_at": "2026-12-03T11:51+08:00",
+  "fetched_at": "2026-12-03T18:33+08:00",
+  "title": "【现货】12月3日马来西亚棕榈油现货价格汇总",
+  "summary": "",
+  "source": "同花顺财经",
+  "type": "价格行情",
+  "url": "https://news.10jqka.com.cn/20261203/c682492803.shtml",
+  "company": "",
+  "material_ids": [
+   "P"
+  ],
+  "matched_keywords": [
+   "棕榈油"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_b366dc583e2746741643",
+  "date": "2026-12-03",
+  "published_at": "2026-12-03T11:29+08:00",
+  "fetched_at": "2026-12-03T18:33+08:00",
+  "title": "华泰期货:PTA现货基差回落,原油价格反弹",
+  "summary": "",
+  "source": "新浪财经",
+  "type": "价格行情",
+  "url": "https://finance.sina.cn/2026-12-02/detail-inkatexm2592720.d.html",
+  "company": "",
+  "material_ids": [
+   "TA"
+  ],
+  "matched_keywords": [
+   "pta"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_0c51276ce96b8bb9d505",
+  "date": "2026-12-03",
+  "published_at": "2026-12-03T09:22+08:00",
+  "fetched_at": "2026-12-03T18:33+08:00",
+  "title": "农产品 | 棕榈油:短期受进口成本支撑与库存高位压制",
+  "summary": "当下整体市场货源供给充裕,短期生猪供应压力仍存,且此前压栏及二次育肥导致供应压力后置,预计将在12月中旬迎来大猪的相对集中出栏,或可能会对猪价造成打压。",
+  "source": "东海期货",
+  "type": "供需动态",
+  "url": "https://finance.eastmoney.com/a/202612033946303089.html",
+  "company": "",
+  "material_ids": [
+   "P"
+  ],
+  "matched_keywords": [
+   "棕榈油"
+  ],
+  "relevance_score": 8
+ },
+ {
   "id": "news_7fff8707670b6792b9cd",
   "date": "2026-12-03",
   "published_at": "2026-12-03T08:14+08:00",
@@ -152,6 +269,25 @@
   "relevance_score": 11
  },
  {
+  "id": "news_cba4fe6af3a58d166dbf",
+  "date": "2026-12-02",
+  "published_at": "2026-12-02T15:29+08:00",
+  "fetched_at": "2026-12-03T18:33+08:00",
+  "title": "【收评】豆油日内上涨1.42% 机构称原油带动美豆反弹,油脂强于蛋白粕",
+  "summary": "",
+  "source": "同花顺财经",
+  "type": "价格行情",
+  "url": "https://m.10jqka.com.cn/20261202/c682453207.shtml",
+  "company": "",
+  "material_ids": [
+   "Y"
+  ],
+  "matched_keywords": [
+   "豆油"
+  ],
+  "relevance_score": 8
+ },
+ {
   "id": "news_daad07b409da807c1788",
   "date": "2026-12-02",
   "published_at": "2026-12-02T15:20+08:00",
@@ -180,6 +316,25 @@
   "source": "中华网",
   "type": "供需动态",
   "url": "https://news.china.com/socialgd/10000169/20261202/49929445.html",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "猪价"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_d1c4c6d509b4c3b8fd2b",
+  "date": "2026-12-02",
+  "published_at": "2026-12-02T12:57+08:00",
+  "fetched_at": "2026-12-03T18:33+08:00",
+  "title": "12月猪价迎来回暖反弹!是短期昙花一现,还是新一轮上涨起点?",
+  "summary": "",
+  "source": "腾讯新闻",
+  "type": "价格行情",
+  "url": "https://news.qq.com/rain/a/20261202A08Q1O00",
   "company": "",
   "material_ids": [
    "LH"
@@ -440,6 +595,25 @@
   "relevance_score": 8
  },
  {
+  "id": "news_88eb1859207fffc48b37",
+  "date": "2026-12-01",
+  "published_at": "2026-12-01T15:33+08:00",
+  "fetched_at": "2026-12-03T18:33+08:00",
+  "title": "【收评】棕榈油日内下跌0.77% 机构称马棕产量环比下滑 短期油脂价格仍面临压力",
+  "summary": "",
+  "source": "同花顺财经",
+  "type": "价格行情",
+  "url": "https://m.10jqka.com.cn/20261201/c682404169.shtml",
+  "company": "",
+  "material_ids": [
+   "P"
+  ],
+  "matched_keywords": [
+   "棕榈油"
+  ],
+  "relevance_score": 8
+ },
+ {
   "id": "news_119b5cdb1299784860f0",
   "date": "2026-12-01",
   "published_at": "2026-12-01T15:33+08:00",
@@ -671,6 +845,25 @@
    "玉米"
   ],
   "relevance_score": 12
+ },
+ {
+  "id": "news_4f237089d7b923fcbbf9",
+  "date": "2026-12-01",
+  "published_at": "2026-12-01T04:50+08:00",
+  "fetched_at": "2026-12-03T18:33+08:00",
+  "title": "12月1日猪价:枯木逢春!猪价大降2.9%后,“雷霆”上涨!发生了啥?",
+  "summary": "",
+  "source": "腾讯新闻",
+  "type": "价格行情",
+  "url": "https://news.qq.com/rain/a/20261130A0EXRK00",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "猪价"
+  ],
+  "relevance_score": 8
  },
  {
   "id": "news_ec0fb4744e484e9ed751",
@@ -9491,196 +9684,5 @@
    "猪价"
   ],
   "relevance_score": 12
- },
- {
-  "id": "news_e584e8cb7e795594213f",
-  "date": "2026-11-02",
-  "published_at": "2026-11-02T08:59+08:00",
-  "fetched_at": "2026-11-03T01:23+08:00",
-  "title": "下游旺季需求兑现不足 PTA上行空间将逐步收窄",
-  "summary": "具体来看,涤纶长丝POY、FDY、DTY维持小幅盈利状态;涤纶短纤由深度亏损修复至盈亏平衡附近;瓶片盈利修复明显,但企业主动增产意愿不足。织造环节开工率同样偏低。秋冬订单增量有限,外需偏弱格局未改,内需虽阶段性回升,但难以形成持续性拉动。",
-  "source": "期货日报",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611023919144845.html",
-  "company": "",
-  "material_ids": [
-   "TA"
-  ],
-  "matched_keywords": [
-   "pta"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_e4ec0a90fdcc2752dd20",
-  "date": "2026-11-02",
-  "published_at": "2026-11-02T06:15+08:00",
-  "fetched_at": "2026-11-02T08:34+08:00",
-  "title": "11月2日猪价:9跌5涨!猪价下跌“突变”,接下来“插翅”上涨?",
-  "summary": "",
-  "source": "搜狐网",
-  "type": "价格行情",
-  "url": "https://m.sohu.com/a/1095786954_120238851",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "猪价"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_f9fc168ae9104e0e4ae1",
-  "date": "2026-11-02",
-  "published_at": "2026-11-02T05:09+08:00",
-  "fetched_at": "2026-11-02T08:34+08:00",
-  "title": "欧盟原奶收购价同比下跌近20%,产量与出口增长",
-  "summary": "",
-  "source": "Dairynews.today",
-  "type": "价格行情",
-  "url": "https://dairynews.today/cn/news/eu_farmgate_milk_prices_fall_nearly_20_as_production_and_exports_expand_4493725.html",
-  "company": "",
-  "material_ids": [
-   "RAW_MILK"
-  ],
-  "matched_keywords": [
-   "原奶"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_88a2b2c8e38eac0bce56",
-  "date": "2026-11-02",
-  "published_at": "2026-11-02T00:00+08:00",
-  "fetched_at": "2026-11-02T00:38+08:00",
-  "title": "腌腊季开秤,猪价能“借风”反弹吗?",
-  "summary": "",
-  "source": "新浪财经",
-  "type": "价格行情",
-  "url": "https://finance.sina.com.cn/money/future/wemedia/2026-11-02/doc-inixhhcq7575738.shtml",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "猪价"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_7c050c658cdbaa6ba4d1",
-  "date": "2026-11-02",
-  "published_at": "2026-11-02T00:00+08:00",
-  "fetched_at": "2026-11-02T00:38+08:00",
-  "title": "猪价跌不动了?南涨北稳,散户别盲目赌反弹",
-  "summary": "",
-  "source": "新浪财经",
-  "type": "价格行情",
-  "url": "https://finance.sina.com.cn/money/future/wemedia/2026-11-02/doc-inixhhcp0799715.shtml",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "猪价"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_0adcc7af01e601b6600c",
-  "date": "2026-11-01",
-  "published_at": "2026-11-01T19:28+08:00",
-  "fetched_at": "2026-11-02T15:27+08:00",
-  "title": "开源证券:《农林牧渔行业周报:猪价低位承压,养殖亏损加深,新生仔猪回落释放远期改善信号》",
-  "summary": "",
-  "source": "发现报告",
-  "type": "价格行情",
-  "url": "https://www.fxbaogao.com/detail/5833510",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "猪价",
-   "仔猪"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_6a7da2e87336056acbb5",
-  "date": "2026-11-01",
-  "published_at": "2026-11-01T18:31+08:00",
-  "fetched_at": "2026-11-02T08:34+08:00",
-  "title": "纸浆产品市场展望2035:包装与溶解浆需求驱动增长 - 新闻和统计",
-  "summary": "",
-  "source": "IndexBox",
-  "type": "供需动态",
-  "url": "https://www.indexbox.io/zh-hans/blog/pulp-products-market-forecast-to-2035-growth-driven-by-packaging-and-dissolving-pulp-demand/",
-  "company": "",
-  "material_ids": [
-   "SP"
-  ],
-  "matched_keywords": [
-   "纸浆"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_befbfe4db28ce05528bb",
-  "date": "2026-11-01",
-  "published_at": "2026-11-01T18:17+08:00",
-  "fetched_at": "2026-11-02T00:38+08:00",
-  "title": "农林牧渔行业周报:散奶价格持续走强,重视牧场布局机会_行业研究_研报",
-  "summary": "",
-  "source": "证券之星",
-  "type": "价格行情",
-  "url": "https://stock.stockstar.com/JC2026110100009860.shtml",
-  "company": "",
-  "material_ids": [
-   "RAW_MILK"
-  ],
-  "matched_keywords": [
-   "奶价"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_66c829176fc2fabbfc69",
-  "date": "2026-11-01",
-  "published_at": "2026-11-01T18:04+08:00",
-  "fetched_at": "2026-11-02T00:38+08:00",
-  "title": "印尼11月毛棕榈油出口计税参考价下调6.07%",
-  "summary": "",
-  "source": "Shangbao Indonesia",
-  "type": "供需动态",
-  "url": "https://www.shangbaoindonesia.com/read/2026/11/01/economy-1793531092",
-  "company": "",
-  "material_ids": [
-   "P"
-  ],
-  "matched_keywords": [
-   "棕榈油"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_f17242c0aefba905495a",
-  "date": "2026-11-01",
-  "published_at": "2026-11-01T16:38+08:00",
-  "fetched_at": "2026-11-02T00:38+08:00",
-  "title": "陈泓缣:非穆重要蛋白质来源 勿种族化生猪供应 - 国内 - 全国综合",
-  "summary": "",
-  "source": "Sin Chew Daily",
-  "type": "供需动态",
-  "url": "https://www.sinchew.com.my/news/20261101/nation/8021970",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪"
-  ],
-  "relevance_score": 8
  }
 ]
