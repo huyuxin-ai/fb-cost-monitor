@@ -1,5 +1,47 @@
 [
  {
+  "id": "news_b224bc6038506a670208",
+  "date": "2026-12-04",
+  "published_at": "2026-12-04T18:52+08:00",
+  "fetched_at": "2026-12-05T01:20+08:00",
+  "title": "【环球财经】棕榈油生产国理事会预计2027年全球棕榈油供应趋紧",
+  "summary": "与此同时,全球清洁能源需求增长推动生物柴油计划扩大,棕榈油作为生物燃料原料的国内消费增加,将压缩可供出口的供应量。",
+  "source": "新华财经",
+  "type": "供需动态",
+  "url": "https://finance.eastmoney.com/a/202612043948007166.html",
+  "company": "",
+  "material_ids": [
+   "P"
+  ],
+  "matched_keywords": [
+   "棕榈油"
+  ],
+  "relevance_score": 12
+ },
+ {
+  "id": "news_1194d7fc643d6f0f70c9",
+  "date": "2026-12-04",
+  "published_at": "2026-12-04T18:18+08:00",
+  "fetched_at": "2026-12-05T01:20+08:00",
+  "title": "事关黄大豆2号、棕榈油、焦煤、玉米淀粉期货,大商所作出调整",
+  "summary": "根据公告,本次调整主要包括两方面:一是将玉米淀粉期货的基准交割地由吉林省调整到黑龙江省绥化市;二是对玉米淀粉期货的交割区域升贴水设置进行调整。",
+  "source": "期货日报",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/a/202612043948087322.html",
+  "company": "",
+  "material_ids": [
+   "P",
+   "C",
+   "A"
+  ],
+  "matched_keywords": [
+   "棕榈油",
+   "玉米",
+   "大豆"
+  ],
+  "relevance_score": 12
+ },
+ {
   "id": "news_3c759483a8f664d9419e",
   "date": "2026-12-04",
   "published_at": "2026-12-04T16:16+08:00",
@@ -57,7 +99,7 @@
   "relevance_score": 11
  },
  {
-  "id": "news_995f7315a961da2df687",
+  "id": "news_c1998e5d1b353df533b5",
   "date": "2026-12-04",
   "published_at": "2026-12-04T13:29+08:00",
   "fetched_at": "2026-12-04T21:40+08:00",
@@ -65,7 +107,7 @@
   "summary": "",
   "source": "中金在线",
   "type": "价格行情",
-  "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBvNGxSbFRvNGhwbVRsbDREOWhSLUUwZ2U4WUtLN2k4ZXFGaXJNOFNRTnU5emNUeXZPX3dxendneUxvZ0FQelg4RlUtU3VzRGMyWGs3dlFMc3NWdHpBei10aUszNElObHZvWWNnMUR3?oc=5",
+  "url": "http://futures.cnfol.com/qishidongtai/20261204/32439453.shtml",
   "company": "",
   "material_ids": [
    "Y"
@@ -76,7 +118,7 @@
   "relevance_score": 8
  },
  {
-  "id": "news_2ebd60c92810db4591cb",
+  "id": "news_6410ca957f8b120e1a45",
   "date": "2026-12-04",
   "published_at": "2026-12-04T12:02+08:00",
   "fetched_at": "2026-12-04T21:40+08:00",
@@ -84,7 +126,7 @@
   "summary": "",
   "source": "同花顺财经",
   "type": "价格行情",
-  "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9uSUZ0ZE5iZTNGcHZfQktub3ZJU3h2ZmtheWU5T0J4TVVaMC1JMk1uaW1SX2tQZjZIRzY1dWZlVUlRSUlzUnpFN2hpdDRmQWF1N3FxUUFhSW5yTVVHTFpHek5R?oc=5",
+  "url": "https://news.10jqka.com.cn/20261204/c682540716.shtml",
   "company": "",
   "material_ids": [
    "P"
@@ -268,7 +310,7 @@
   "relevance_score": 8
  },
  {
-  "id": "news_a96d49a43ac7f420d1fe",
+  "id": "news_4ea67335caf4b6a00692",
   "date": "2026-12-03",
   "published_at": "2026-12-03T18:47+08:00",
   "fetched_at": "2026-12-04T21:40+08:00",
@@ -276,7 +318,7 @@
   "summary": "",
   "source": "新浪财经",
   "type": "价格行情",
-  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWlQwVGppWmc3M0EtQ25Vc1RBWVBXT2xrMnRkc1BxMndZRTdpcHB6Mm1lck52czJCRWF6djZDUXl6M0VMNjB1UGtvRGV6dER1dUtaZnN0VnRvUjRYY0tabzgxMTNRQnlNZnlnVmZlYy1oeFZuTnBHeXhRWHp5VkMxQUZkMHFJRkFpZjNLbHlR?oc=5",
+  "url": "https://finance.sina.com.cn/money/future/wemedia/2026-12-03/doc-inkawfaf0313275.shtml",
   "company": "",
   "material_ids": [
    "LH"
@@ -423,7 +465,26 @@
   "relevance_score": 8
  },
  {
-  "id": "news_f1a138a0ace3d380aea8",
+  "id": "news_7a31732b200aa40c6e1c",
+  "date": "2026-12-03",
+  "published_at": "2026-12-03T10:47+08:00",
+  "fetched_at": "2026-12-03T08:55+08:00",
+  "title": "称霸辅酶Q10原料,金达威能否实现“消费品梦”?",
+  "summary": "",
+  "source": "中华网财经",
+  "type": "供需动态",
+  "url": "https://finance.china.com/xiaofei/13004691/20261203/49932441.html",
+  "company": "",
+  "material_ids": [
+   "COQ10"
+  ],
+  "matched_keywords": [
+   "辅酶q10"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_e245a9a18e4783a6a0a8",
   "date": "2026-12-03",
   "published_at": "2026-12-03T09:39+08:00",
   "fetched_at": "2026-12-04T21:40+08:00",
@@ -431,7 +492,7 @@
   "summary": "",
   "source": "新浪财经",
   "type": "价格行情",
-  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQYVNkTk9LUVNKWFhLRVZsTkNHa2Iwd1dYNW9xOHRWN0FCMUd1Uml5UjdJNDlCUmdvOGFLNGJNbVBFeEk3RTd1QnpUWnlDRERwMUxHcEtsejZhQmE1UnhSZ3pSZEZqeVJJUzFRWUFSaXRZRTNST1dRTll5UllPV1V1RldwYkVKMHVCa3c?oc=5",
+  "url": "https://finance.sina.com.cn/money/future/nyzx/2026-12-03/doc-inkaviwm2254977.shtml",
   "company": "",
   "material_ids": [
    "TA"
@@ -457,25 +518,6 @@
   ],
   "matched_keywords": [
    "棕榈油"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_7fff8707670b6792b9cd",
-  "date": "2026-12-03",
-  "published_at": "2026-12-03T08:14+08:00",
-  "fetched_at": "2026-12-03T08:55+08:00",
-  "title": "金达威辅酶Q10原料全球市占率超50%,但2026年前三季度净利润同比下滑29.67%",
-  "summary": "",
-  "source": "虎嗅网",
-  "type": "供需动态",
-  "url": "https://www.huxiu.com/article/4910458.html",
-  "company": "",
-  "material_ids": [
-   "COQ10"
-  ],
-  "matched_keywords": [
-   "辅酶q10"
   ],
   "relevance_score": 8
  },
@@ -842,25 +884,6 @@
   "relevance_score": 8
  },
  {
-  "id": "news_f3ba87850c1dd55be78e",
-  "date": "2026-12-02",
-  "published_at": "2026-12-02T00:15+08:00",
-  "fetched_at": "2026-12-04T21:40+08:00",
-  "title": "从保成本到保收入,辽宁首单生猪养殖收入保险落地鞍山",
-  "summary": "",
-  "source": "Sohu",
-  "type": "供需动态",
-  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPX2kyT1lnd3d1UWotMThfYXNPcDZtYTlnWEg5NFIzb2VZV3NoMTZjaHp4eDE3RGNDUkY1QUM4bXZ2eUk5eXVfMXF1Y3ZXVXBYbGl4Q3lfeEM0Z1ZuNVRJeHBMVHJHUUE5cWZ1QUZMTHNnNUtKbUp5LUhSQ2FlbG0yVUZyQ0Q2TGxGTW5ycQ?oc=5",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪"
-  ],
-  "relevance_score": 8
- },
- {
   "id": "news_c29f1e67e97ca65b896a",
   "date": "2026-12-02",
   "published_at": "2026-12-02T00:00+08:00",
@@ -880,15 +903,15 @@
   "relevance_score": 8
  },
  {
-  "id": "news_4f4130aca6f265715446",
+  "id": "news_4f6c7a6fa1bf78f641ea",
   "date": "2026-12-02",
   "published_at": "2026-12-02T00:00+08:00",
-  "fetched_at": "2026-12-04T09:50+08:00",
-  "title": "豆油跨期2801/2905 (ZL2801-ZL2905) 期货",
+  "fetched_at": "2026-12-04T21:40+08:00",
+  "title": "豆油跨期2805/2909 (ZL2805-ZL2909) 期货",
   "summary": "",
   "source": "Moomoo",
   "type": "价格行情",
-  "url": "https://www.moomoo.com/hans/futures/ZL2801-ZL2905-US",
+  "url": "https://www.moomoo.com/hans/futures/ZL2805-ZL2909-US",
   "company": "",
   "material_ids": [
    "Y"
@@ -899,15 +922,15 @@
   "relevance_score": 8
  },
  {
-  "id": "news_189de2d08aadf7b16b7d",
+  "id": "news_4f4130aca6f265715446",
   "date": "2026-12-02",
   "published_at": "2026-12-02T00:00+08:00",
-  "fetched_at": "2026-12-04T21:40+08:00",
-  "title": "豆油跨期2805/2909 (ZL2805-ZL2909) 期货",
+  "fetched_at": "2026-12-04T09:50+08:00",
+  "title": "豆油跨期2801/2905 (ZL2801-ZL2905) 期货",
   "summary": "",
   "source": "Moomoo",
   "type": "价格行情",
-  "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1WZ05FRl9uQjM2WDhDZFhLa2FzU2ZuQ19WbWFpY0UtUlgzZDhYVGdIMDFLLXJQY1FLMzJoeXkwMDNPVG1RUk8xVVlnbmZGRUNjLWJ1a0JxWllfdERQeElhaDlR?oc=5",
+  "url": "https://www.moomoo.com/hans/futures/ZL2801-ZL2905-US",
   "company": "",
   "material_ids": [
    "Y"
@@ -9652,25 +9675,5 @@
    "生猪"
   ],
   "relevance_score": 7
- },
- {
-  "id": "news_77366133c288d851823c",
-  "date": "2026-11-03",
-  "published_at": "2026-11-03T17:00+08:00",
-  "fetched_at": "2026-11-03T22:54+08:00",
-  "title": "【新华财经调查】国产大豆现货价格结构性分化 期货市场三方承压",
-  "summary": "齐齐哈尔市梅里斯区郝氏家庭农场负责人郝成财表示,其农场1万亩高蛋白大豆蛋白含量突破40%,收购价显著高于市场均价,溢价优势明显;反观周边低蛋白地块粮源,收购报价偏低、市场认可度较弱。 下游头部企业收购策略进一步巩固优质粮源溢价格局。",
-  "source": "新华财经",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611033920569885.html",
-  "company": "",
-  "material_ids": [
-   "A"
-  ],
-  "matched_keywords": [
-   "国产大豆",
-   "大豆"
-  ],
-  "relevance_score": 12
  }
 ]

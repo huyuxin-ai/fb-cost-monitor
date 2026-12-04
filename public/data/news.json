@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04T21:40+08:00",
+ "updated_at": "2026-12-05T01:20+08:00",
  "refresh_minutes": 30,
  "item_count": 200,
  "source_counts": {
@@ -7,9 +7,9 @@
   "CCTV": 1,
   "Dairy News Today": 3,
   "Dairynews.today": 3,
-  "IndexBox": 10,
+  "IndexBox": 9,
   "KLSE Screener": 1,
-  "Moomoo": 4,
+  "Moomoo": 5,
   "Sohu": 12,
   "Vinetur": 1,
   "news.qq.com": 1,
@@ -22,27 +22,27 @@
   "东海期货": 1,
   "东西问": 1,
   "中华网": 3,
+  "中华网财经": 1,
   "中国基金报": 2,
   "中国证券报·中证网": 1,
   "中国金融信息网": 1,
   "中州期货": 1,
   "中新经纬": 1,
-  "五矿期货": 2,
+  "五矿期货": 1,
   "农业农村部": 3,
   "南方财经网": 13,
   "同花顺": 14,
-  "同花顺财经": 9,
-  "国家粮食和物资储备局": 4,
+  "同花顺财经": 10,
+  "国家粮食和物资储备局": 3,
   "国际果蔬报道": 1,
   "央视网": 5,
   "央视财经": 2,
-  "广州期货": 1,
   "新京报": 1,
-  "新华财经": 1,
+  "新华财经": 2,
   "新浪网": 1,
-  "新浪财经": 29,
-  "新浪财经_金融信息服务商": 9,
-  "期货日报": 3,
+  "新浪财经": 31,
+  "新浪财经_金融信息服务商": 8,
+  "期货日报": 4,
   "正信期货": 1,
   "每日印尼": 1,
   "每日经济新闻": 8,
@@ -55,15 +55,56 @@
   "第一财经": 4,
   "经济参考网": 1,
   "腾讯新闻": 6,
-  "虎嗅网": 1,
   "证券之星": 7,
   "证券日报": 1,
   "证券时报": 1,
   "证券时报网": 1,
-  "财联社": 4,
+  "财联社": 3,
   "财闻": 1
  },
  "items": [
+  {
+   "id": "news_b224bc6038506a670208",
+   "date": "2026-12-04",
+   "published_at": "2026-12-04T18:52+08:00",
+   "fetched_at": "2026-12-05T01:20+08:00",
+   "title": "【环球财经】棕榈油生产国理事会预计2027年全球棕榈油供应趋紧",
+   "summary": "与此同时,全球清洁能源需求增长推动生物柴油计划扩大,棕榈油作为生物燃料原料的国内消费增加,将压缩可供出口的供应量。",
+   "source": "新华财经",
+   "type": "供需动态",
+   "url": "https://finance.eastmoney.com/a/202612043948007166.html",
+   "company": "",
+   "material_ids": [
+    "P"
+   ],
+   "matched_keywords": [
+    "棕榈油"
+   ],
+   "relevance_score": 12
+  },
+  {
+   "id": "news_1194d7fc643d6f0f70c9",
+   "date": "2026-12-04",
+   "published_at": "2026-12-04T18:18+08:00",
+   "fetched_at": "2026-12-05T01:20+08:00",
+   "title": "事关黄大豆2号、棕榈油、焦煤、玉米淀粉期货,大商所作出调整",
+   "summary": "根据公告,本次调整主要包括两方面:一是将玉米淀粉期货的基准交割地由吉林省调整到黑龙江省绥化市;二是对玉米淀粉期货的交割区域升贴水设置进行调整。",
+   "source": "期货日报",
+   "type": "价格行情",
+   "url": "https://finance.eastmoney.com/a/202612043948087322.html",
+   "company": "",
+   "material_ids": [
+    "P",
+    "C",
+    "A"
+   ],
+   "matched_keywords": [
+    "棕榈油",
+    "玉米",
+    "大豆"
+   ],
+   "relevance_score": 12
+  },
   {
    "id": "news_3c759483a8f664d9419e",
    "date": "2026-12-04",
@@ -120,6 +161,25 @@
     "生猪"
    ],
    "relevance_score": 11
+  },
+  {
+   "id": "news_6410ca957f8b120e1a45",
+   "date": "2026-12-04",
+   "published_at": "2026-12-04T12:02+08:00",
+   "fetched_at": "2026-12-04T21:40+08:00",
+   "title": "【现货】12月4日马来西亚棕榈油现货价格汇总",
+   "summary": "",
+   "source": "同花顺财经",
+   "type": "价格行情",
+   "url": "https://news.10jqka.com.cn/20261204/c682540716.shtml",
+   "company": "",
+   "material_ids": [
+    "P"
+   ],
+   "matched_keywords": [
+    "棕榈油"
+   ],
+   "relevance_score": 8
   },
   {
    "id": "news_57451dfc40334eb1a2e6",
@@ -295,6 +355,25 @@
    "relevance_score": 8
   },
   {
+   "id": "news_4ea67335caf4b6a00692",
+   "date": "2026-12-03",
+   "published_at": "2026-12-03T18:47+08:00",
+   "fetched_at": "2026-12-04T21:40+08:00",
+   "title": "每日猪讯12.3(挺价支撑分化,猪价震荡小幅走弱。)",
+   "summary": "",
+   "source": "新浪财经",
+   "type": "价格行情",
+   "url": "https://finance.sina.com.cn/money/future/wemedia/2026-12-03/doc-inkawfaf0313275.shtml",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "猪价"
+   ],
+   "relevance_score": 8
+  },
+  {
    "id": "news_313daf5a1b4bafcc2d05",
    "date": "2026-12-03",
    "published_at": "2026-12-03T17:48+08:00",
@@ -431,6 +510,44 @@
    "relevance_score": 8
   },
   {
+   "id": "news_7a31732b200aa40c6e1c",
+   "date": "2026-12-03",
+   "published_at": "2026-12-03T10:47+08:00",
+   "fetched_at": "2026-12-03T08:55+08:00",
+   "title": "称霸辅酶Q10原料,金达威能否实现“消费品梦”?",
+   "summary": "",
+   "source": "中华网财经",
+   "type": "供需动态",
+   "url": "https://finance.china.com/xiaofei/13004691/20261203/49932441.html",
+   "company": "",
+   "material_ids": [
+    "COQ10"
+   ],
+   "matched_keywords": [
+    "辅酶q10"
+   ],
+   "relevance_score": 8
+  },
+  {
+   "id": "news_e245a9a18e4783a6a0a8",
+   "date": "2026-12-03",
+   "published_at": "2026-12-03T09:39+08:00",
+   "fetched_at": "2026-12-04T21:40+08:00",
+   "title": "生意社2026年12月3日PTA行情观点:震荡",
+   "summary": "",
+   "source": "新浪财经",
+   "type": "价格行情",
+   "url": "https://finance.sina.com.cn/money/future/nyzx/2026-12-03/doc-inkaviwm2254977.shtml",
+   "company": "",
+   "material_ids": [
+    "TA"
+   ],
+   "matched_keywords": [
+    "pta"
+   ],
+   "relevance_score": 8
+  },
+  {
    "id": "news_0c51276ce96b8bb9d505",
    "date": "2026-12-03",
    "published_at": "2026-12-03T09:22+08:00",
@@ -446,25 +563,6 @@
    ],
    "matched_keywords": [
     "棕榈油"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_7fff8707670b6792b9cd",
-   "date": "2026-12-03",
-   "published_at": "2026-12-03T08:14+08:00",
-   "fetched_at": "2026-12-03T08:55+08:00",
-   "title": "金达威辅酶Q10原料全球市占率超50%,但2026年前三季度净利润同比下滑29.67%",
-   "summary": "",
-   "source": "虎嗅网",
-   "type": "供需动态",
-   "url": "https://www.huxiu.com/article/4910458.html",
-   "company": "",
-   "material_ids": [
-    "COQ10"
-   ],
-   "matched_keywords": [
-    "辅酶q10"
    ],
    "relevance_score": 8
   },
@@ -840,6 +938,25 @@
    "source": "Moomoo",
    "type": "价格行情",
    "url": "https://www.moomoo.com/hans/futures/ZL2803-ZL2908-US",
+   "company": "",
+   "material_ids": [
+    "Y"
+   ],
+   "matched_keywords": [
+    "豆油"
+   ],
+   "relevance_score": 8
+  },
+  {
+   "id": "news_4f6c7a6fa1bf78f641ea",
+   "date": "2026-12-02",
+   "published_at": "2026-12-02T00:00+08:00",
+   "fetched_at": "2026-12-04T21:40+08:00",
+   "title": "豆油跨期2805/2909 (ZL2805-ZL2909) 期货",
+   "summary": "",
+   "source": "Moomoo",
+   "type": "价格行情",
+   "url": "https://www.moomoo.com/hans/futures/ZL2805-ZL2909-US",
    "company": "",
    "material_ids": [
     "Y"
@@ -3803,122 +3920,6 @@
    ],
    "matched_keywords": [
     "生猪"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_0441cd42cc1e99706e84",
-   "date": "2026-11-24",
-   "published_at": "2026-11-24T09:37+08:00",
-   "fetched_at": "2026-11-24T18:15+08:00",
-   "title": "上周国内大豆商业库存稳定豆粕下降",
-   "summary": "监测显示,11月20日,全国主要油厂进口大豆库存798万吨,周环比基本持平,月环比下降24万吨,同比上升98万吨,较过去三年均值上升214万吨;豆粕库存114万吨,周环比下降7万吨,月环比下降11万吨,同比下降4万吨,较过去三年同期均值上升19万吨。",
-   "source": "国家粮食和物资储备局",
-   "type": "供需动态",
-   "url": "https://finance.eastmoney.com/a/202611243938239743.html",
-   "company": "",
-   "material_ids": [
-    "M",
-    "A"
-   ],
-   "matched_keywords": [
-    "豆粕",
-    "大豆"
-   ],
-   "relevance_score": 12
-  },
-  {
-   "id": "news_a94773e9b30f26af27c0",
-   "date": "2026-11-24",
-   "published_at": "2026-11-24T09:07+08:00",
-   "fetched_at": "2026-11-24T18:15+08:00",
-   "title": "农产品 | 畜禽养殖:生猪现货带动期价大幅上涨",
-   "summary": "而对于国内蛋白粕供需而言,由于进口大豆陆续到港,油厂与港口大豆库存来到历史同期高位,而下游需求受生猪养殖持续亏损影响,补库意愿不强,蛋白粕有望继续累库,蛋白粕供需总体依然宽松。",
-   "source": "广州期货",
-   "type": "价格行情",
-   "url": "https://finance.eastmoney.com/a/202611243938133627.html",
-   "company": "",
-   "material_ids": [
-    "LH"
-   ],
-   "matched_keywords": [
-    "生猪"
-   ],
-   "relevance_score": 12
-  },
-  {
-   "id": "news_f3672221b84853196b3b",
-   "date": "2026-11-24",
-   "published_at": "2026-11-24T08:43+08:00",
-   "fetched_at": "2026-11-26T23:37+08:00",
-   "title": "猪价高歌猛进!单边上涨格局延续,月末或再迎冲高?",
-   "summary": "",
-   "source": "新浪财经_金融信息服务商",
-   "type": "价格行情",
-   "url": "https://finance.sina.cn/2026-11-24/detail-inizuars2114903.d.html",
-   "company": "",
-   "material_ids": [
-    "LH"
-   ],
-   "matched_keywords": [
-    "猪价"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_2069610eea3b1c45b8a8",
-   "date": "2026-11-24",
-   "published_at": "2026-11-24T08:27+08:00",
-   "fetched_at": "2026-11-24T18:15+08:00",
-   "title": "农产品 | 生猪:需求边际转暖 肥标差扩大导致市场二育热度提升",
-   "summary": "(5)据Mysteel数据显示,截止到11月20日,样本油厂豆粕库存103万吨,较上周减少7万吨,较去年同期增加1万吨。 【策略观点】 USDA维持对美国和巴西大豆增产预估,以及11月以后国内大豆到港量同比增加,蛋白粕价格或延续偏弱运行。",
-   "source": "五矿期货",
-   "type": "价格行情",
-   "url": "https://finance.eastmoney.com/a/202611243938015280.html",
-   "company": "",
-   "material_ids": [
-    "LH"
-   ],
-   "matched_keywords": [
-    "生猪"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_04184923e2ae309a8c4f",
-   "date": "2026-11-24",
-   "published_at": "2026-11-24T08:26+08:00",
-   "fetched_at": "2026-11-25T03:37+08:00",
-   "title": "氧化剂市场展望2035:水处理与纸浆漂白需求推动增长 - 新闻和统计",
-   "summary": "",
-   "source": "IndexBox",
-   "type": "供需动态",
-   "url": "https://www.indexbox.io/zh-hans/blog/oxidizing-agents-market-forecast-to-2035-growth-driven-by-water-treatment-and-pulp-bleaching-demand/",
-   "company": "",
-   "material_ids": [
-    "SP"
-   ],
-   "matched_keywords": [
-    "纸浆"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_07178f8babf468cc1658",
-   "date": "2026-11-24",
-   "published_at": "2026-11-24T08:06+08:00",
-   "fetched_at": "2026-11-25T11:59+08:00",
-   "title": "二季度以来行业产能出清效果逐渐释放 明年或迎猪价拐点",
-   "summary": "",
-   "source": "财联社",
-   "type": "供需动态",
-   "url": "https://www.cls.cn/detail/2543519",
-   "company": "",
-   "material_ids": [
-    "LH"
-   ],
-   "matched_keywords": [
-    "猪价"
    ],
    "relevance_score": 8
   }
