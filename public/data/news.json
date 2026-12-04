@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04T09:50+08:00",
+ "updated_at": "2026-12-04T21:40+08:00",
  "refresh_minutes": 30,
  "item_count": 200,
  "source_counts": {
@@ -7,10 +7,10 @@
   "CCTV": 1,
   "Dairy News Today": 3,
   "Dairynews.today": 3,
-  "IndexBox": 11,
+  "IndexBox": 10,
   "KLSE Screener": 1,
   "Moomoo": 4,
-  "Sohu": 13,
+  "Sohu": 12,
   "Vinetur": 1,
   "news.qq.com": 1,
   "七禾网": 1,
@@ -26,10 +26,10 @@
   "中国证券报·中证网": 1,
   "中国金融信息网": 1,
   "中州期货": 1,
+  "中新经纬": 1,
   "五矿期货": 2,
-  "人民财讯": 1,
   "农业农村部": 3,
-  "南方财经网": 11,
+  "南方财经网": 13,
   "同花顺": 14,
   "同花顺财经": 9,
   "国家粮食和物资储备局": 4,
@@ -42,10 +42,10 @@
   "新浪网": 1,
   "新浪财经": 29,
   "新浪财经_金融信息服务商": 9,
-  "期货日报": 2,
+  "期货日报": 3,
   "正信期货": 1,
   "每日印尼": 1,
-  "每日经济新闻": 9,
+  "每日经济新闻": 8,
   "汇通财经": 1,
   "深圳商报·读创": 1,
   "澎湃新闻": 1,
@@ -56,30 +56,107 @@
   "经济参考网": 1,
   "腾讯新闻": 6,
   "虎嗅网": 1,
-  "证券之星": 8,
+  "证券之星": 7,
   "证券日报": 1,
   "证券时报": 1,
   "证券时报网": 1,
-  "财联社": 3,
+  "财联社": 4,
   "财闻": 1
  },
  "items": [
   {
-   "id": "news_2743d86ffc4c2b877dff",
+   "id": "news_3c759483a8f664d9419e",
    "date": "2026-12-04",
-   "published_at": "2026-12-04T09:34+08:00",
-   "fetched_at": "2026-12-04T09:50+08:00",
-   "title": "国家统计局:11月下旬生猪(外三元)价格环比上涨11.1%",
-   "summary": "其中,生猪(外三元)价格为10.0元/千克,环比上涨11.1%。",
-   "source": "人民财讯",
+   "published_at": "2026-12-04T16:16+08:00",
+   "fetched_at": "2026-12-04T21:40+08:00",
+   "title": "大商所调整玉米淀粉期货基准交割地和交割区域升贴水",
+   "summary": "大商所公告,经研究决定,将玉米淀粉期货基准交割地由吉林省调整到黑龙江省绥化市。",
+   "source": "财联社",
    "type": "价格行情",
-   "url": "https://finance.eastmoney.com/a/202612043947451544.html",
+   "url": "https://finance.eastmoney.com/a/202612043947749097.html",
+   "company": "",
+   "material_ids": [
+    "C"
+   ],
+   "matched_keywords": [
+    "玉米"
+   ],
+   "relevance_score": 12
+  },
+  {
+   "id": "news_fd222467a8a1480b7fa3",
+   "date": "2026-12-04",
+   "published_at": "2026-12-04T15:42+08:00",
+   "fetched_at": "2026-12-04T21:40+08:00",
+   "title": "玉米主力合约收跌0.51%",
+   "summary": "21财经12月4日电,盘后期货数据显示,大连商品交易所的玉米主力合约收跌0.51%,收盘报2162.0元/吨,日内资金流出2969.26万元。其他相关指标见下表:",
+   "source": "南方财经网",
+   "type": "价格行情",
+   "url": "https://finance.eastmoney.com/a/202612043947663822.html",
+   "company": "",
+   "material_ids": [
+    "C"
+   ],
+   "matched_keywords": [
+    "玉米"
+   ],
+   "relevance_score": 11
+  },
+  {
+   "id": "news_8b88a2fb30b47d332bdb",
+   "date": "2026-12-04",
+   "published_at": "2026-12-04T15:41+08:00",
+   "fetched_at": "2026-12-04T21:40+08:00",
+   "title": "生猪主力合约收跌1.81%",
+   "summary": "21财经12月4日电,盘后期货数据显示,大连商品交易所的生猪主力合约收跌1.81%,收盘报9220.0元/吨,日内资金流入4.06亿元。其他相关指标见下表:",
+   "source": "南方财经网",
+   "type": "价格行情",
+   "url": "https://finance.eastmoney.com/a/202612043947659930.html",
    "company": "",
    "material_ids": [
     "LH"
    ],
    "matched_keywords": [
     "生猪"
+   ],
+   "relevance_score": 11
+  },
+  {
+   "id": "news_57451dfc40334eb1a2e6",
+   "date": "2026-12-04",
+   "published_at": "2026-12-04T09:59+08:00",
+   "fetched_at": "2026-12-04T21:40+08:00",
+   "title": "PTA短期偏强震荡 中期压力未消",
+   "summary": "绍兴某主流大厂长丝减产20%,江苏多家短纤工厂12月有减产安排。这意味着,PTA需求不仅缺乏增量支撑,存量也在持续收缩。 PTA当前处于“成本有支撑、供需有拖累”的夹缝状态。短期来看,受地缘情绪与低库存现实支撑,叠加季节性补货需求,期现价差修复,PTA出现反弹行情。",
+   "source": "期货日报",
+   "type": "价格行情",
+   "url": "https://finance.eastmoney.com/a/202612043947471969.html",
+   "company": "",
+   "material_ids": [
+    "TA"
+   ],
+   "matched_keywords": [
+    "pta"
+   ],
+   "relevance_score": 12
+  },
+  {
+   "id": "news_fa604483203d2ce1d7f6",
+   "date": "2026-12-04",
+   "published_at": "2026-12-04T09:54+08:00",
+   "fetched_at": "2026-12-04T09:50+08:00",
+   "title": "国家统计局:11月下旬生猪价格环比涨11.1%",
+   "summary": "国家统计局网站截图 具体看,农产品方面,生猪(外三元)本期价格10.0元/千克,环比上涨11.1%;豆粕(粗蛋白含量≥43%)本期吨价3161.2元,环比上涨0.9%;棉花(皮棉,白棉三级)本期吨价16346.2元,环比下跌0.9%。",
+   "source": "中新经纬",
+   "type": "价格行情",
+   "url": "https://finance.eastmoney.com/a/202612043947484813.html",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "生猪",
+    "猪价"
    ],
    "relevance_score": 12
   },
@@ -3842,83 +3919,6 @@
    ],
    "matched_keywords": [
     "猪价"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_613ccb2a225e667da73d",
-   "date": "2026-11-24",
-   "published_at": "2026-11-24T06:57+08:00",
-   "fetched_at": "2026-11-24T08:12+08:00",
-   "title": "金新农:现阶段以生猪饲料和养殖业务为主 生猪价格波动存在不确定性",
-   "summary": "",
-   "source": "证券之星",
-   "type": "价格行情",
-   "url": "https://stock.stockstar.com/IG2026112400006157.shtml",
-   "company": "",
-   "material_ids": [
-    "LH"
-   ],
-   "matched_keywords": [
-    "生猪",
-    "猪价"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_1f5999ed0c348d1010b2",
-   "date": "2026-11-24",
-   "published_at": "2026-11-24T06:48+08:00",
-   "fetched_at": "2026-11-24T08:12+08:00",
-   "title": "11月24日猪价:一夜“起飞”!猪价上涨“猛抬头”,接下来“猛涨”不止?",
-   "summary": "",
-   "source": "Sohu",
-   "type": "价格行情",
-   "url": "https://www.sohu.com/a/1105377906_120238851",
-   "company": "",
-   "material_ids": [
-    "LH"
-   ],
-   "matched_keywords": [
-    "猪价"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_b7a956ee2671194b0c57",
-   "date": "2026-11-24",
-   "published_at": "2026-11-24T05:50+08:00",
-   "fetched_at": "2026-11-24T08:12+08:00",
-   "title": "CBOT农产品期货主力合约收盘全线上涨,大豆期货涨0.55%",
-   "summary": "当地时间11月23日,芝加哥期货交易所(CBOT)农产品期货主力合约收盘全线上涨,大豆期货涨0.55%报1227.50美分/蒲式耳,玉米期货涨0.06%报449.00美分/蒲式耳,小麦期货涨0.42%报594.50美分/蒲式耳。",
-   "source": "每日经济新闻",
-   "type": "价格行情",
-   "url": "https://finance.eastmoney.com/a/202611243937762892.html",
-   "company": "",
-   "material_ids": [
-    "A"
-   ],
-   "matched_keywords": [
-    "大豆"
-   ],
-   "relevance_score": 12
-  },
-  {
-   "id": "news_4f5aa64de499393a0a04",
-   "date": "2026-11-24",
-   "published_at": "2026-11-24T00:06+08:00",
-   "fetched_at": "2026-11-24T04:26+08:00",
-   "title": "微囊化维生素C市场展望2035:透明饮料与软糖需求驱动增长 - 新闻和统计",
-   "summary": "",
-   "source": "IndexBox",
-   "type": "供需动态",
-   "url": "https://www.indexbox.io/zh-hans/blog/micro-encapsulated-vitamin-c-market-forecast-to-2035-demand-accelerates-on-stability-needs-in-clear-beverages-and-gummies/",
-   "company": "",
-   "material_ids": [
-    "VC"
-   ],
-   "matched_keywords": [
-    "维生素c"
    ],
    "relevance_score": 8
   }
