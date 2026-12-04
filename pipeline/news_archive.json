@@ -99,6 +99,25 @@
   "relevance_score": 11
  },
  {
+  "id": "news_9f06ac776d9743671834",
+  "date": "2026-12-04",
+  "published_at": "2026-12-04T15:23+08:00",
+  "fetched_at": "2026-12-05T05:52+08:00",
+  "title": "【收评】豆油日内下跌1.49% 机构称11月马棕增库预期压制,油脂反弹乏力",
+  "summary": "",
+  "source": "同花顺财经",
+  "type": "价格行情",
+  "url": "https://m.10jqka.com.cn/20261204/c682548535.shtml",
+  "company": "",
+  "material_ids": [
+   "Y"
+  ],
+  "matched_keywords": [
+   "豆油"
+  ],
+  "relevance_score": 8
+ },
+ {
   "id": "news_c1998e5d1b353df533b5",
   "date": "2026-12-04",
   "published_at": "2026-12-04T13:29+08:00",
@@ -386,6 +405,25 @@
   "relevance_score": 11
  },
  {
+  "id": "news_258b3caab01c6d74c48d",
+  "date": "2026-12-03",
+  "published_at": "2026-12-03T15:28+08:00",
+  "fetched_at": "2026-12-05T05:52+08:00",
+  "title": "【收评】鸡蛋日内上涨0.67% 机构称生猪、鸡蛋期价日内偏强震荡,维持谨慎看多",
+  "summary": "",
+  "source": "同花顺财经",
+  "type": "价格行情",
+  "url": "https://m.10jqka.com.cn/20261203/c682500559.shtml",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "生猪"
+  ],
+  "relevance_score": 8
+ },
+ {
   "id": "news_3b5e798446ea2a32d91e",
   "date": "2026-12-03",
   "published_at": "2026-12-03T15:09+08:00",
@@ -484,6 +522,25 @@
   "relevance_score": 8
  },
  {
+  "id": "news_37339f19d986d01617f2",
+  "date": "2026-12-03",
+  "published_at": "2026-12-03T09:57+08:00",
+  "fetched_at": "2026-12-05T05:52+08:00",
+  "title": "华泰期货:供需双增,猪价震荡运行",
+  "summary": "",
+  "source": "新浪财经_金融信息服务商",
+  "type": "价格行情",
+  "url": "https://finance.sina.cn/2026-12-02/detail-inkasyrq9488709.d.html",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "猪价"
+  ],
+  "relevance_score": 8
+ },
+ {
   "id": "news_e245a9a18e4783a6a0a8",
   "date": "2026-12-03",
   "published_at": "2026-12-03T09:39+08:00",
@@ -560,6 +617,26 @@
   "relevance_score": 12
  },
  {
+  "id": "news_3488d772209d8f6c449d",
+  "date": "2026-12-03",
+  "published_at": "2026-12-03T06:21+08:00",
+  "fetched_at": "2026-12-05T05:52+08:00",
+  "title": "生猪价格的形成、传导与预测",
+  "summary": "",
+  "source": "雪球",
+  "type": "价格行情",
+  "url": "https://www.xueqiu.com/4932531422/419748022",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "生猪",
+   "猪价"
+  ],
+  "relevance_score": 8
+ },
+ {
   "id": "news_1a3435eb2c40e0973a12",
   "date": "2026-12-03",
   "published_at": "2026-12-03T05:30+08:00",
@@ -596,6 +673,26 @@
    "玉米"
   ],
   "relevance_score": 12
+ },
+ {
+  "id": "news_deb8f5f6f1d3bf3810d8",
+  "date": "2026-12-02",
+  "published_at": "2026-12-02T21:03+08:00",
+  "fetched_at": "2026-12-02T10:03+08:00",
+  "title": "光大期货:现货猪价持稳 生猪期价先涨后跌",
+  "summary": "",
+  "source": "第一财经",
+  "type": "价格行情",
+  "url": "https://www.yicai.com/video/103461811.html",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "生猪",
+   "猪价"
+  ],
+  "relevance_score": 8
  },
  {
   "id": "news_d3ef9b73b5f00ba47144",
@@ -689,6 +786,25 @@
   ],
   "matched_keywords": [
    "豆油"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_309ba17c83126afd6edc",
+  "date": "2026-12-02",
+  "published_at": "2026-12-02T15:29+08:00",
+  "fetched_at": "2026-12-05T05:52+08:00",
+  "title": "【收评】生猪日内下跌0.26% 机构称生猪鸡蛋期价近弱远强,维持谨慎看多",
+  "summary": "",
+  "source": "同花顺财经",
+  "type": "价格行情",
+  "url": "https://m.10jqka.com.cn/20261202/c682453499.shtml",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "生猪"
   ],
   "relevance_score": 8
  },
@@ -884,15 +1000,15 @@
   "relevance_score": 8
  },
  {
-  "id": "news_c29f1e67e97ca65b896a",
+  "id": "news_e67db1a0d8b5037b4470",
   "date": "2026-12-02",
   "published_at": "2026-12-02T00:00+08:00",
   "fetched_at": "2026-12-03T08:55+08:00",
-  "title": "豆油跨期2803/2908 (ZL2803-ZL2908) 期货",
+  "title": "豆油跨期2809/2908 (ZL2809-ZL2908) 期货",
   "summary": "",
   "source": "Moomoo",
   "type": "价格行情",
-  "url": "https://www.moomoo.com/hans/futures/ZL2803-ZL2908-US",
+  "url": "https://www.moomoo.com/hans/futures/ZL2809-ZL2908-US",
   "company": "",
   "material_ids": [
    "Y"
@@ -931,25 +1047,6 @@
   "source": "Moomoo",
   "type": "价格行情",
   "url": "https://www.moomoo.com/hans/futures/ZL2801-ZL2905-US",
-  "company": "",
-  "material_ids": [
-   "Y"
-  ],
-  "matched_keywords": [
-   "豆油"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_1130b41d693b37e996da",
-  "date": "2026-12-02",
-  "published_at": "2026-12-02T00:00+08:00",
-  "fetched_at": "2026-12-03T08:55+08:00",
-  "title": "豆油跨期2809/2901 (ZL2809-ZL2901) 期货",
-  "summary": "",
-  "source": "Moomoo",
-  "type": "价格行情",
-  "url": "https://www.moomoo.com/hans/futures/ZL2809-ZL2901-US",
   "company": "",
   "material_ids": [
    "Y"
@@ -1129,26 +1226,6 @@
   ],
   "matched_keywords": [
    "生猪"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_deb8f5f6f1d3bf3810d8",
-  "date": "2026-12-01",
-  "published_at": "2026-12-01T14:35+08:00",
-  "fetched_at": "2026-12-02T10:03+08:00",
-  "title": "光大期货:现货猪价持稳 生猪期价先涨后跌",
-  "summary": "",
-  "source": "第一财经",
-  "type": "价格行情",
-  "url": "https://www.yicai.com/video/103461811.html",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪",
-   "猪价"
   ],
   "relevance_score": 8
  },
@@ -9598,82 +9675,5 @@
    "生猪"
   ],
   "relevance_score": 8
- },
- {
-  "id": "news_16dfe8e148448ba105a7",
-  "date": "2026-11-03",
-  "published_at": "2026-11-03T23:00+08:00",
-  "fetched_at": "2026-11-04T04:49+08:00",
-  "title": "美国农业部生猪报告2026年11月3日:采购量涨跌互现,协商交易价格走软 - 新闻和统计",
-  "summary": "",
-  "source": "IndexBox",
-  "type": "价格行情",
-  "url": "https://www.indexbox.io/zh-hans/blog/usda-daily-direct-prior-day-hog-report-mixed-purchase-volumes-and-softer-negotiated-prices/",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_a6f691632f667bf6fec3",
-  "date": "2026-11-03",
-  "published_at": "2026-11-03T18:15+08:00",
-  "fetched_at": "2026-11-03T22:54+08:00",
-  "title": "逆势拉升!猪肉股集体上涨 生猪养殖拐点将至?",
-  "summary": "",
-  "source": "东方财富",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611033920347115.html",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_4ea26f9fffdc11152355",
-  "date": "2026-11-03",
-  "published_at": "2026-11-03T18:06+08:00",
-  "fetched_at": "2026-11-03T22:54+08:00",
-  "title": "Arla半年净利润升至2.13亿欧元,原奶价格下降",
-  "summary": "",
-  "source": "Dairynews.today",
-  "type": "价格行情",
-  "url": "https://dairynews.today/cn/news/arla_s_half_year_profit_rises_to_213_million_as_milk_prices_fall_6461587.html",
-  "company": "",
-  "material_ids": [
-   "RAW_MILK"
-  ],
-  "matched_keywords": [
-   "原奶",
-   "奶价"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_6f211e6fff2ca5787db8",
-  "date": "2026-11-03",
-  "published_at": "2026-11-03T17:40+08:00",
-  "fetched_at": "2026-11-03T22:54+08:00",
-  "title": "商品日报(11月3日):地缘溢价回落SC原油重挫逾6% 生猪续创新低",
-  "summary": "总的来看,国投期货表示,目前原料价格有所上涨,钢厂生产利润尚可,控量发货,社库维持去化,现货市场供需双弱。下游需求端表现低迷。后市关注钢厂排产、原料价格变化。预期后市不锈钢震荡运行。 玻璃主力合约3日收涨1.38%,为第六个交易日反弹。",
-  "source": "新华财经",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611033920568390.html",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪"
-  ],
-  "relevance_score": 7
  }
 ]
