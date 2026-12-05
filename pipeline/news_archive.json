@@ -1,5 +1,44 @@
 [
  {
+  "id": "news_ce0a267cc5f7e678be8e",
+  "date": "2026-12-05",
+  "published_at": "2026-12-05T16:44+08:00",
+  "fetched_at": "2026-12-05T20:30+08:00",
+  "title": "豆油跨期2805/2901 (ZL2805-ZL2901) 期货",
+  "summary": "",
+  "source": "Moomoo",
+  "type": "价格行情",
+  "url": "https://www.moomoo.com/hans/futures/ZL2805-ZL2901-US",
+  "company": "",
+  "material_ids": [
+   "Y"
+  ],
+  "matched_keywords": [
+   "豆油"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_5dae4be6a15d58e5da9c",
+  "date": "2026-12-05",
+  "published_at": "2026-12-05T10:36+08:00",
+  "fetched_at": "2026-12-05T20:30+08:00",
+  "title": "猪价跌穿成本线 能繁母猪存栏与猪粮比为何仍难判拐点",
+  "summary": "",
+  "source": "同花顺财经",
+  "type": "供需动态",
+  "url": "http://news.10jqka.com.cn/20261205/c682574329.shtml",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "猪价",
+   "能繁母猪"
+  ],
+  "relevance_score": 8
+ },
+ {
   "id": "news_7a2909226d8b4b625cab",
   "date": "2026-12-05",
   "published_at": "2026-12-05T07:28+08:00",
@@ -55,6 +94,25 @@
   ],
   "matched_keywords": [
    "猪价"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_74638c5e35105bdb8a08",
+  "date": "2026-12-05",
+  "published_at": "2026-12-05T05:44+08:00",
+  "fetched_at": "2026-12-05T20:30+08:00",
+  "title": "行业追踪|农业生猪养殖市场(11月28日-12月4日):猪料比价格环比小幅上涨",
+  "summary": "",
+  "source": "同花顺财经",
+  "type": "价格行情",
+  "url": "https://m.10jqka.com.cn/20261204/c682559691.shtml",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "生猪"
   ],
   "relevance_score": 8
  },
@@ -1099,15 +1157,53 @@
   "relevance_score": 8
  },
  {
-  "id": "news_e67db1a0d8b5037b4470",
+  "id": "news_ff2eac63065ec6b2d888",
   "date": "2026-12-02",
   "published_at": "2026-12-02T00:00+08:00",
-  "fetched_at": "2026-12-03T08:55+08:00",
-  "title": "豆油跨期2809/2908 (ZL2809-ZL2908) 期货",
+  "fetched_at": "2026-12-05T20:30+08:00",
+  "title": "豆油跨期2801/2901 (ZL2801-ZL2901) 期货",
   "summary": "",
   "source": "Moomoo",
   "type": "价格行情",
-  "url": "https://www.moomoo.com/hans/futures/ZL2809-ZL2908-US",
+  "url": "https://www.moomoo.com/hans/futures/ZL2801-ZL2901-US",
+  "company": "",
+  "material_ids": [
+   "Y"
+  ],
+  "matched_keywords": [
+   "豆油"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_a6b719186a53bc9569fc",
+  "date": "2026-12-02",
+  "published_at": "2026-12-02T00:00+08:00",
+  "fetched_at": "2026-12-03T08:55+08:00",
+  "title": "豆油跨期2812/2908 (ZL2812-ZL2908) 期货",
+  "summary": "",
+  "source": "Moomoo",
+  "type": "价格行情",
+  "url": "https://www.moomoo.com/hans/futures/ZL2812-ZL2908-US",
+  "company": "",
+  "material_ids": [
+   "Y"
+  ],
+  "matched_keywords": [
+   "豆油"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_5c890d525802ccfc756a",
+  "date": "2026-12-02",
+  "published_at": "2026-12-02T00:00+08:00",
+  "fetched_at": "2026-12-04T09:50+08:00",
+  "title": "豆油跨期2808/2905 (ZL2808-ZL2905) 期货",
+  "summary": "",
+  "source": "Moomoo",
+  "type": "价格行情",
+  "url": "https://www.moomoo.com/hans/futures/ZL2808-ZL2905-US",
   "company": "",
   "material_ids": [
    "Y"
@@ -1127,25 +1223,6 @@
   "source": "Moomoo",
   "type": "价格行情",
   "url": "https://www.moomoo.com/hans/futures/ZL2805-ZL2909-US",
-  "company": "",
-  "material_ids": [
-   "Y"
-  ],
-  "matched_keywords": [
-   "豆油"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_4f4130aca6f265715446",
-  "date": "2026-12-02",
-  "published_at": "2026-12-02T00:00+08:00",
-  "fetched_at": "2026-12-04T09:50+08:00",
-  "title": "豆油跨期2801/2905 (ZL2801-ZL2905) 期货",
-  "summary": "",
-  "source": "Moomoo",
-  "type": "价格行情",
-  "url": "https://www.moomoo.com/hans/futures/ZL2801-ZL2905-US",
   "company": "",
   "material_ids": [
    "Y"
@@ -1750,6 +1827,26 @@
   ],
   "matched_keywords": [
    "夏威夷果"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_97200c17ced19a64de1e",
+  "date": "2026-11-30",
+  "published_at": "2026-11-30T12:48+08:00",
+  "fetched_at": "2026-12-05T20:30+08:00",
+  "title": "【生猪价格回升生猪价格反弹至10元1公斤】据农业农村部监测,本周(1",
+  "summary": "",
+  "source": "凤凰网",
+  "type": "价格行情",
+  "url": "https://news.ifeng.com/c/8yTM3uDNKQU",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "生猪",
+   "猪价"
   ],
   "relevance_score": 8
  },
@@ -9581,102 +9678,5 @@
    "猪价"
   ],
   "relevance_score": 8
- },
- {
-  "id": "news_e088c2ac587652061485",
-  "date": "2026-11-04",
-  "published_at": "2026-11-04T11:51+08:00",
-  "fetched_at": "2026-11-04T15:52+08:00",
-  "title": "生猪价格屡创新低,周期“黎明”还有多远?",
-  "summary": "",
-  "source": "手机新浪网",
-  "type": "价格行情",
-  "url": "https://k.sina.com.cn/article_5953189932_162d6782c067052y4k.html",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪",
-   "猪价"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_89f83d69bbbe8deaa80e",
-  "date": "2026-11-04",
-  "published_at": "2026-11-04T11:47+08:00",
-  "fetched_at": "2026-11-04T15:52+08:00",
-  "title": "【现货】11月4日马来西亚棕榈油现货价格汇总",
-  "summary": "",
-  "source": "同花顺",
-  "type": "价格行情",
-  "url": "https://news.10jqka.com.cn/20261104/c681443802.shtml",
-  "company": "",
-  "material_ids": [
-   "P"
-  ],
-  "matched_keywords": [
-   "棕榈油"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_647968d65bf69dd5648a",
-  "date": "2026-11-04",
-  "published_at": "2026-11-04T10:27+08:00",
-  "fetched_at": "2026-11-04T15:52+08:00",
-  "title": "本周国内豆粕现货价格下跌",
-  "summary": "11月3日,沿海地区43%蛋白豆粕现货报价3120~3350元/吨,较上周同期下跌10~40元/吨;现货基差报价M2701-40~+90元/吨,下跌10元/吨至上涨10元/吨不等。",
-  "source": "国家粮食和物资储备局",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611043921417056.html",
-  "company": "",
-  "material_ids": [
-   "M"
-  ],
-  "matched_keywords": [
-   "豆粕"
-  ],
-  "relevance_score": 12
- },
- {
-  "id": "news_547207082a55895c850f",
-  "date": "2026-11-04",
-  "published_at": "2026-11-04T09:42+08:00",
-  "fetched_at": "2026-11-04T15:52+08:00",
-  "title": "国家统计局:10月下旬生猪价格环比跌5.1%",
-  "summary": "国家统计局网站截图 具体看,农产品方面,生猪(外三元)本期价格9.3元/千克,环比下跌5.1%;豆粕(粗蛋白含量≥43%)本期吨价3249.8元,环比下跌2.9%;棉花(皮棉,白棉三级)本期吨价16723.6元,环比下跌1.5%。 煤炭产品价格普遍上行。",
-  "source": "中新经纬",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611043921455286.html",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪",
-   "猪价"
-  ],
-  "relevance_score": 12
- },
- {
-  "id": "news_2cd38b9e67fbfabbb7a8",
-  "date": "2026-11-04",
-  "published_at": "2026-11-04T09:23+08:00",
-  "fetched_at": "2026-11-04T15:52+08:00",
-  "title": "多重利空集中发酵 豆粕期价破位下行",
-  "summary": "豆粕表观消费量为174万吨,油厂豆粕库存增至130万吨,市场预计月底达到135 万吨,油厂催提现象普遍,现货议价权已从卖方转向买方。",
-  "source": "期货日报",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611043921134172.html",
-  "company": "",
-  "material_ids": [
-   "M"
-  ],
-  "matched_keywords": [
-   "豆粕"
-  ],
-  "relevance_score": 12
  }
 ]
