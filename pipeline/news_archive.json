@@ -1,5 +1,83 @@
 [
  {
+  "id": "news_7a2909226d8b4b625cab",
+  "date": "2026-12-05",
+  "published_at": "2026-12-05T07:28+08:00",
+  "fetched_at": "2026-12-05T11:26+08:00",
+  "title": "猪价跌破成本线 能繁母猪存栏为何仍撑不起拐点",
+  "summary": "",
+  "source": "同花顺",
+  "type": "供需动态",
+  "url": "http://news.10jqka.com.cn/20261205/c682574374.shtml",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "猪价",
+   "能繁母猪"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_a10d2e4b10310c368b28",
+  "date": "2026-12-05",
+  "published_at": "2026-12-05T07:23+08:00",
+  "fetched_at": "2026-12-05T11:26+08:00",
+  "title": "猪价跌破成本线 能繁母猪存栏为何不再是灵敏拐点信号",
+  "summary": "",
+  "source": "同花顺",
+  "type": "供需动态",
+  "url": "http://news.10jqka.com.cn/20261205/c682574356.shtml",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "猪价",
+   "能繁母猪"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_5b69cbf90f55ba4c4373",
+  "date": "2026-12-05",
+  "published_at": "2026-12-05T05:59+08:00",
+  "fetched_at": "2026-12-05T11:26+08:00",
+  "title": "12月5日猪价:跌猛了!猪价“滑坡”下跌,跌跌不休?",
+  "summary": "",
+  "source": "Sohu",
+  "type": "价格行情",
+  "url": "https://m.sohu.com/a/1110487097_120238851",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "猪价"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_0f06c9574e7ef17a0a77",
+  "date": "2026-12-05",
+  "published_at": "2026-12-05T04:25+08:00",
+  "fetched_at": "2026-12-05T11:26+08:00",
+  "title": "豆油跨期2705/2909 (ZL2705-ZL2909) 期货",
+  "summary": "",
+  "source": "Moomoo",
+  "type": "价格行情",
+  "url": "https://www.moomoo.com/hans/futures/ZL2705-ZL2909-US",
+  "company": "",
+  "material_ids": [
+   "Y"
+  ],
+  "matched_keywords": [
+   "豆油"
+  ],
+  "relevance_score": 8
+ },
+ {
   "id": "news_b224bc6038506a670208",
   "date": "2026-12-04",
   "published_at": "2026-12-04T18:52+08:00",
@@ -403,6 +481,27 @@
    "生猪"
   ],
   "relevance_score": 11
+ },
+ {
+  "id": "news_c45a69b429ac516cffe3",
+  "date": "2026-12-03",
+  "published_at": "2026-12-03T15:28+08:00",
+  "fetched_at": "2026-12-05T11:26+08:00",
+  "title": "【收评】豆油日内上涨0.17% 机构称棕榈油补涨,油脂期价维持区间震荡",
+  "summary": "",
+  "source": "同花顺财经",
+  "type": "价格行情",
+  "url": "https://m.10jqka.com.cn/20261203/c682500484.shtml",
+  "company": "",
+  "material_ids": [
+   "P",
+   "Y"
+  ],
+  "matched_keywords": [
+   "棕榈油",
+   "豆油"
+  ],
+  "relevance_score": 8
  },
  {
   "id": "news_258b3caab01c6d74c48d",
@@ -9579,101 +9678,5 @@
    "豆粕"
   ],
   "relevance_score": 12
- },
- {
-  "id": "news_ccf7bd4c5f7f80ce1000",
-  "date": "2026-11-04",
-  "published_at": "2026-11-04T08:45+08:00",
-  "fetched_at": "2026-11-04T15:52+08:00",
-  "title": "美国农业部海外农业局:欧盟奶牛饲料成本上涨26%,奶价下跌",
-  "summary": "",
-  "source": "Dairynews.today",
-  "type": "价格行情",
-  "url": "https://dairynews.today/cn/news/fas_eu_dairy_feed_costs_rise_26_as_milk_prices_fall_9386928.html",
-  "company": "",
-  "material_ids": [
-   "RAW_MILK"
-  ],
-  "matched_keywords": [
-   "奶价"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_9f24c810224cf3afae52",
-  "date": "2026-11-04",
-  "published_at": "2026-11-04T08:43+08:00",
-  "fetched_at": "2026-11-04T09:06+08:00",
-  "title": "【豆系观察】豆一:供给预期与流通现实的博弈",
-  "summary": "来源:CFC商品策略研究 作者 | 中信建投期货 研究发展部 刘昊 本报告完成时间 | 2026年11月3日 期货交易咨询业务资格:证监许可〔2011〕1461号...",
-  "source": "新浪财经",
-  "type": "价格行情",
-  "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-04/doc-inixprpe1680025.shtml",
-  "company": "",
-  "material_ids": [
-   "A"
-  ],
-  "matched_keywords": [
-   "豆一"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_c060957794abccb05404",
-  "date": "2026-11-04",
-  "published_at": "2026-11-04T08:36+08:00",
-  "fetched_at": "2026-11-04T09:06+08:00",
-  "title": "农产品 | 生猪:多重利空压制 盘面再杀升水",
-  "summary": "需求端,11月3日涌益样本日宰量156,067头,环比+2,446头;150—170kg大肥与标猪价差0.67元/公斤,环比-0.03元/公斤。 总的来说,当前市场全面利空:现货价格跌破 9 元关口,生猪均重有所抬升,11 月计划出栏量环比增长。",
-  "source": "混沌天成期货",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611043920934572.html",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪",
-   "猪价"
-  ],
-  "relevance_score": 11
- },
- {
-  "id": "news_36e9456c2791a9c66614",
-  "date": "2026-11-04",
-  "published_at": "2026-11-04T05:49+08:00",
-  "fetched_at": "2026-11-04T09:06+08:00",
-  "title": "CBOT农产品期货主力合约收盘全线下跌,玉米期货跌1.51%",
-  "summary": "当地时间11月3日,芝加哥期货交易所(CBOT)农产品期货主力合约收盘全线下跌,大豆期货跌0.27%报1213.50美分/蒲式耳,玉米期货跌1.51%报441.50美分/蒲式耳,小麦期货跌1.28%报598.75美分/蒲式耳。",
-  "source": "每日经济新闻",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611043920690413.html",
-  "company": "",
-  "material_ids": [
-   "C"
-  ],
-  "matched_keywords": [
-   "玉米"
-  ],
-  "relevance_score": 12
- },
- {
-  "id": "news_d1193f069d4697e5cf83",
-  "date": "2026-11-04",
-  "published_at": "2026-11-04T02:00+08:00",
-  "fetched_at": "2026-11-04T04:49+08:00",
-  "title": "美国农业部2026年11月3日早间生猪报告:生猪采购量与胴体价格 - 新闻和统计",
-  "summary": "",
-  "source": "IndexBox",
-  "type": "价格行情",
-  "url": "https://www.indexbox.io/zh-hans/blog/usda-morning-hog-report-for-november-3-2026-mixed-purchase-volumes-and-regional-carcass-pricing/",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪"
-  ],
-  "relevance_score": 8
  }
 ]
