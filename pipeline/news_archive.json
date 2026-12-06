@@ -1,5 +1,24 @@
 [
  {
+  "id": "news_57e435017f00c48a1121",
+  "date": "2026-12-06",
+  "published_at": "2026-12-06T05:44+08:00",
+  "fetched_at": "2026-12-06T10:35+08:00",
+  "title": "12月6日猪价:3连跌!猪价“报复性”下跌,蓄势待涨?",
+  "summary": "",
+  "source": "Sohu",
+  "type": "价格行情",
+  "url": "https://m.sohu.com/a/1110831351_120238851",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "猪价"
+  ],
+  "relevance_score": 8
+ },
+ {
   "id": "news_ce0a267cc5f7e678be8e",
   "date": "2026-12-05",
   "published_at": "2026-12-05T16:44+08:00",
@@ -195,6 +214,25 @@
    "玉米"
   ],
   "relevance_score": 12
+ },
+ {
+  "id": "news_1130b41d693b37e996da",
+  "date": "2026-12-04",
+  "published_at": "2026-12-04T16:00+08:00",
+  "fetched_at": "2026-12-06T10:35+08:00",
+  "title": "豆油跨期2809/2901 (ZL2809-ZL2901) 期货",
+  "summary": "",
+  "source": "Moomoo",
+  "type": "价格行情",
+  "url": "https://www.moomoo.com/hans/futures/ZL2809-ZL2901-US",
+  "company": "",
+  "material_ids": [
+   "Y"
+  ],
+  "matched_keywords": [
+   "豆油"
+  ],
+  "relevance_score": 8
  },
  {
   "id": "news_fd222467a8a1480b7fa3",
@@ -9640,43 +9678,5 @@
    "猪价"
   ],
   "relevance_score": 12
- },
- {
-  "id": "news_0a6ae953d724b7523725",
-  "date": "2026-11-04",
-  "published_at": "2026-11-04T12:01+08:00",
-  "fetched_at": "2026-11-04T15:52+08:00",
-  "title": "普莱柯前三季度营收净利双双同比下滑,生猪产能调控带来短期阵痛",
-  "summary": "有投资者问到,前三季度公司猪用疫苗销售订单减少影响公司业绩,在生猪行业产能调控的背景下,公司如何应对生猪产能调控? 普莱柯表示,生猪产能调控确实带来了短期阵痛,但这是行业发展从数量到质量转型的分水岭和必经阶段。",
-  "source": "深圳商报·读创",
-  "type": "供需动态",
-  "url": "https://finance.eastmoney.com/a/202611043921488820.html",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪"
-  ],
-  "relevance_score": 12
- },
- {
-  "id": "news_ef4b2149a595dbe14220",
-  "date": "2026-11-04",
-  "published_at": "2026-11-04T11:55+08:00",
-  "fetched_at": "2026-11-04T15:52+08:00",
-  "title": "月初18省猪价反弹 行情反转? 产能去化加速助推",
-  "summary": "",
-  "source": "中华网",
-  "type": "价格行情",
-  "url": "https://news.china.com/socialgd/10000169/20261104/49838694.html",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "猪价"
-  ],
-  "relevance_score": 8
  }
 ]

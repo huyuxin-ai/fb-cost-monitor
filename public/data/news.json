@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T20:30+08:00",
+ "updated_at": "2026-12-06T10:35+08:00",
  "refresh_minutes": 30,
  "item_count": 200,
  "source_counts": {
@@ -8,8 +8,8 @@
   "Dairynews.today": 3,
   "IndexBox": 9,
   "KLSE Screener": 1,
-  "Moomoo": 7,
-  "Sohu": 12,
+  "Moomoo": 8,
+  "Sohu": 13,
   "Vinetur": 1,
   "七禾网": 1,
   "上海中期期货": 3,
@@ -29,7 +29,7 @@
   "五矿期货": 1,
   "农业农村部": 2,
   "凤凰网": 1,
-  "南方财经网": 13,
+  "南方财经网": 11,
   "同花顺": 13,
   "同花顺财经": 15,
   "国家粮食和物资储备局": 2,
@@ -63,6 +63,25 @@
   "雪球": 1
  },
  "items": [
+  {
+   "id": "news_57e435017f00c48a1121",
+   "date": "2026-12-06",
+   "published_at": "2026-12-06T05:44+08:00",
+   "fetched_at": "2026-12-06T10:35+08:00",
+   "title": "12月6日猪价:3连跌!猪价“报复性”下跌,蓄势待涨?",
+   "summary": "",
+   "source": "Sohu",
+   "type": "价格行情",
+   "url": "https://m.sohu.com/a/1110831351_120238851",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "猪价"
+   ],
+   "relevance_score": 8
+  },
   {
    "id": "news_ce0a267cc5f7e678be8e",
    "date": "2026-12-05",
@@ -199,6 +218,25 @@
     "玉米"
    ],
    "relevance_score": 12
+  },
+  {
+   "id": "news_1130b41d693b37e996da",
+   "date": "2026-12-04",
+   "published_at": "2026-12-04T16:00+08:00",
+   "fetched_at": "2026-12-06T10:35+08:00",
+   "title": "豆油跨期2809/2901 (ZL2809-ZL2901) 期货",
+   "summary": "",
+   "source": "Moomoo",
+   "type": "价格行情",
+   "url": "https://www.moomoo.com/hans/futures/ZL2809-ZL2901-US",
+   "company": "",
+   "material_ids": [
+    "Y"
+   ],
+   "matched_keywords": [
+    "豆油"
+   ],
+   "relevance_score": 8
   },
   {
    "id": "news_fd222467a8a1480b7fa3",
@@ -3882,44 +3920,6 @@
     "生猪"
    ],
    "relevance_score": 8
-  },
-  {
-   "id": "news_5820ccc038042792330c",
-   "date": "2026-11-24",
-   "published_at": "2026-11-24T15:42+08:00",
-   "fetched_at": "2026-11-24T18:15+08:00",
-   "title": "玉米主力合约收涨0.05%",
-   "summary": "21财经11月24日电,盘后期货数据显示,大连商品交易所的玉米主力合约收涨0.05%,收盘报2158.0元/吨,日内资金流出5137.05万元。其他相关指标见下表:",
-   "source": "南方财经网",
-   "type": "价格行情",
-   "url": "https://finance.eastmoney.com/a/202611243938428996.html",
-   "company": "",
-   "material_ids": [
-    "C"
-   ],
-   "matched_keywords": [
-    "玉米"
-   ],
-   "relevance_score": 11
-  },
-  {
-   "id": "news_a66a25bf55442aa18ef1",
-   "date": "2026-11-24",
-   "published_at": "2026-11-24T15:41+08:00",
-   "fetched_at": "2026-11-24T18:15+08:00",
-   "title": "生猪主力合约收涨1.16%",
-   "summary": "21财经11月24日电,盘后期货数据显示,大连商品交易所的生猪主力合约收涨1.16%,收盘报9620.0元/吨,日内资金流入4.1亿元。其他相关指标见下表:",
-   "source": "南方财经网",
-   "type": "价格行情",
-   "url": "https://finance.eastmoney.com/a/202611243938428867.html",
-   "company": "",
-   "material_ids": [
-    "LH"
-   ],
-   "matched_keywords": [
-    "生猪"
-   ],
-   "relevance_score": 11
   }
  ]
 }
