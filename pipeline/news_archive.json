@@ -1,5 +1,43 @@
 [
  {
+  "id": "news_92e4ec1b8b6a2dd3761d",
+  "date": "2026-12-07",
+  "published_at": "2026-12-07T01:14+08:00",
+  "fetched_at": "2026-12-07T04:01+08:00",
+  "title": "饲料养殖:供需博弈 猪价震荡格局2026.12.6",
+  "summary": "",
+  "source": "新浪网",
+  "type": "价格行情",
+  "url": "https://k.sina.com.cn/article_5953190046_162d6789e06703ytt7.html",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "猪价"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_0bad6e4cc49ca12fb577",
+  "date": "2026-12-06",
+  "published_at": "2026-12-06T22:19+08:00",
+  "fetched_at": "2026-12-07T04:01+08:00",
+  "title": "COAG:西班牙47.4%乳业合同临近到期,成本上涨、奶价下跌",
+  "summary": "",
+  "source": "Dairy News Today",
+  "type": "价格行情",
+  "url": "https://dairynews.today/cn/news/coag_47_4_of_spanish_dairy_contracts_near_expiry_as_costs_rise_and_prices_fall_6818866.html",
+  "company": "",
+  "material_ids": [
+   "RAW_MILK"
+  ],
+  "matched_keywords": [
+   "奶价"
+  ],
+  "relevance_score": 8
+ },
+ {
   "id": "news_1f3566c97221266a0a03",
   "date": "2026-12-06",
   "published_at": "2026-12-06T15:29+08:00",
@@ -18,6 +56,25 @@
    "生猪"
   ],
   "relevance_score": 11
+ },
+ {
+  "id": "news_3510c9b7dbe2461cbf01",
+  "date": "2026-12-06",
+  "published_at": "2026-12-06T11:28+08:00",
+  "fetched_at": "2026-12-07T04:01+08:00",
+  "title": "猪价行情大变,2026年12月6日,猪肉新市场行情报价一览!",
+  "summary": "",
+  "source": "腾讯新闻",
+  "type": "价格行情",
+  "url": "https://news.qq.com/rain/a/20261206A07M4Q00",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "猪价"
+  ],
+  "relevance_score": 8
  },
  {
   "id": "news_1f0109ab297713b1a05b",
@@ -236,15 +293,15 @@
   "relevance_score": 12
  },
  {
-  "id": "news_215304c5ec9199fa2114",
+  "id": "news_cd60af89cc4b22f1b0df",
   "date": "2026-12-04",
   "published_at": "2026-12-04T16:00+08:00",
-  "fetched_at": "2026-12-06T19:31+08:00",
-  "title": "豆油跨期2803/2903 (ZL2803-ZL2903) 期货",
+  "fetched_at": "2026-12-06T10:35+08:00",
+  "title": "豆油跨期2901/2905 (ZL2901-ZL2905) 期货",
   "summary": "",
   "source": "Moomoo",
   "type": "价格行情",
-  "url": "https://www.moomoo.com/hans/futures/ZL2803-ZL2903-US",
+  "url": "https://www.moomoo.com/hans/futures/ZL2901-ZL2905-US",
   "company": "",
   "material_ids": [
    "Y"
@@ -255,15 +312,15 @@
   "relevance_score": 8
  },
  {
-  "id": "news_1130b41d693b37e996da",
+  "id": "news_215304c5ec9199fa2114",
   "date": "2026-12-04",
   "published_at": "2026-12-04T16:00+08:00",
-  "fetched_at": "2026-12-06T10:35+08:00",
-  "title": "豆油跨期2809/2901 (ZL2809-ZL2901) 期货",
+  "fetched_at": "2026-12-06T19:31+08:00",
+  "title": "豆油跨期2803/2903 (ZL2803-ZL2903) 期货",
   "summary": "",
   "source": "Moomoo",
   "type": "价格行情",
-  "url": "https://www.moomoo.com/hans/futures/ZL2809-ZL2901-US",
+  "url": "https://www.moomoo.com/hans/futures/ZL2803-ZL2903-US",
   "company": "",
   "material_ids": [
    "Y"
@@ -9617,65 +9674,5 @@
    "猪价"
   ],
   "relevance_score": 12
- },
- {
-  "id": "news_f95e6c5c8063d7655777",
-  "date": "2026-11-05",
-  "published_at": "2026-11-05T05:25+08:00",
-  "fetched_at": "2026-11-05T06:04+08:00",
-  "title": "芝加哥玉米期货涨超0.7%,大豆油跌2.9%",
-  "summary": "CBOT玉米期货涨0.73%,报4.4575美元/蒲式耳。CBOT小麦期货涨0.04%,报5.9925美元/蒲式耳。CBOT大豆期货跌0.82%,报12.0375美元/蒲式耳,豆粕期货涨0.72%,豆油期货跌2.90%。",
-  "source": "每日经济新闻",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611053922386527.html",
-  "company": "",
-  "material_ids": [
-   "C",
-   "Y"
-  ],
-  "matched_keywords": [
-   "玉米",
-   "豆油",
-   "大豆油"
-  ],
-  "relevance_score": 12
- },
- {
-  "id": "news_a8573b05de1cf39af706",
-  "date": "2026-11-04",
-  "published_at": "2026-11-04T15:42+08:00",
-  "fetched_at": "2026-11-04T15:52+08:00",
-  "title": "玉米主力合约收跌0.09%",
-  "summary": "南财智讯11月4日电,盘后期货数据显示,大连商品交易所的玉米主力合约收跌0.09%,收盘报2227.0元/吨,日内资金流出1788.48万元。其他相关指标见下表:",
-  "source": "南方财经网",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611043921934792.html",
-  "company": "",
-  "material_ids": [
-   "C"
-  ],
-  "matched_keywords": [
-   "玉米"
-  ],
-  "relevance_score": 11
- },
- {
-  "id": "news_1339f742785e6c56befc",
-  "date": "2026-11-04",
-  "published_at": "2026-11-04T15:42+08:00",
-  "fetched_at": "2026-11-04T15:52+08:00",
-  "title": "生猪主力合约收跌1.19%",
-  "summary": "南财智讯11月4日电,盘后期货数据显示,大连商品交易所的生猪主力合约收跌1.19%,收盘报9170.0元/吨,日内资金流出1.63亿元。其他相关指标见下表:",
-  "source": "南方财经网",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611043921936663.html",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪"
-  ],
-  "relevance_score": 11
  }
 ]
