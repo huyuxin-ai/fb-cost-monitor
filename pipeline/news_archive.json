@@ -1,14 +1,34 @@
 [
  {
-  "id": "news_57e435017f00c48a1121",
+  "id": "news_1f3566c97221266a0a03",
   "date": "2026-12-06",
-  "published_at": "2026-12-06T05:44+08:00",
-  "fetched_at": "2026-12-06T10:35+08:00",
-  "title": "12月6日猪价:3连跌!猪价“报复性”下跌,蓄势待涨?",
+  "published_at": "2026-12-06T15:29+08:00",
+  "fetched_at": "2026-12-06T19:31+08:00",
+  "title": "猪价十年新低之后 初现反转四个信号",
+  "summary": "卓创资讯生猪分析师范晴晴表示,2027年上半年生猪出栏降幅有限,猪价仅存在缓慢抬升动力;下半年前期母猪集中去化的传导效应逐步落地,供给压力持续缓解,行情支撑增强,猪价或有望反弹至12元/公斤也就是养殖成本线附近。",
+  "source": "财联社",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/a/202612063948526067.html",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "猪价",
+   "生猪"
+  ],
+  "relevance_score": 11
+ },
+ {
+  "id": "news_1f0109ab297713b1a05b",
+  "date": "2026-12-06",
+  "published_at": "2026-12-06T06:44+08:00",
+  "fetched_at": "2026-12-06T19:31+08:00",
+  "title": "油价“跌猛了”!12月6日调价后全国92,95号汽油价格,猪价“3连跌”,枯木逢春?",
   "summary": "",
   "source": "Sohu",
   "type": "价格行情",
-  "url": "https://m.sohu.com/a/1110831351_120238851",
+  "url": "https://m.sohu.com/a/1110832912_120238851",
   "company": "",
   "material_ids": [
    "LH"
@@ -214,6 +234,25 @@
    "玉米"
   ],
   "relevance_score": 12
+ },
+ {
+  "id": "news_215304c5ec9199fa2114",
+  "date": "2026-12-04",
+  "published_at": "2026-12-04T16:00+08:00",
+  "fetched_at": "2026-12-06T19:31+08:00",
+  "title": "豆油跨期2803/2903 (ZL2803-ZL2903) 期货",
+  "summary": "",
+  "source": "Moomoo",
+  "type": "价格行情",
+  "url": "https://www.moomoo.com/hans/futures/ZL2803-ZL2903-US",
+  "company": "",
+  "material_ids": [
+   "Y"
+  ],
+  "matched_keywords": [
+   "豆油"
+  ],
+  "relevance_score": 8
  },
  {
   "id": "news_1130b41d693b37e996da",
@@ -1204,6 +1243,25 @@
   "source": "Moomoo",
   "type": "价格行情",
   "url": "https://www.moomoo.com/hans/futures/ZL2801-ZL2901-US",
+  "company": "",
+  "material_ids": [
+   "Y"
+  ],
+  "matched_keywords": [
+   "豆油"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_d426d0ab13166e6e0cf7",
+  "date": "2026-12-02",
+  "published_at": "2026-12-02T00:00+08:00",
+  "fetched_at": "2026-12-06T19:31+08:00",
+  "title": "豆油跨期2709/2903 (ZL2709-ZL2903) 期货",
+  "summary": "",
+  "source": "Moomoo",
+  "type": "价格行情",
+  "url": "https://www.moomoo.com/hans/futures/ZL2709-ZL2903-US",
   "company": "",
   "material_ids": [
    "Y"
@@ -9619,64 +9677,5 @@
    "生猪"
   ],
   "relevance_score": 11
- },
- {
-  "id": "news_805f6e8344db9778c95b",
-  "date": "2026-11-04",
-  "published_at": "2026-11-04T14:43+08:00",
-  "fetched_at": "2026-11-04T15:52+08:00",
-  "title": "菜籽油专项分析:偏紧供需现实支撑,相较豆棕油表现扛跌",
-  "summary": "文:长安期货胡心阁 (1)全球菜籽供给:丰产已经定局,但主产国出口或有收紧 全球菜籽的丰产格局在10月已经基本确立,这是压制远月价格最根本的因素。",
-  "source": "新浪财经",
-  "type": "价格行情",
-  "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-04/doc-inixqaaz8095941.shtml",
-  "company": "",
-  "material_ids": [
-   "P",
-   "OI"
-  ],
-  "matched_keywords": [
-   "棕油",
-   "菜籽油"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_157c15768ea2986d0adc",
-  "date": "2026-11-04",
-  "published_at": "2026-11-04T13:03+08:00",
-  "fetched_at": "2026-11-04T15:52+08:00",
-  "title": "温氏股份:当前预计产能出清更充分,明年猪价表现有望超预期",
-  "summary": "温氏股份(300498.SZ)在近日的投资者关系活动中表示,当前预计产能出清更充分,明年猪价表现有望超出此前预期。 温氏股份表示,此前行业普遍预期猪价四季度反弹,实际并未反弹、反而反复探底;当前猪价已下探至4.6元/斤以下,超出产业各方预期。",
-  "source": "澎湃新闻",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611043921530125.html",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "猪价"
-  ],
-  "relevance_score": 12
- },
- {
-  "id": "news_afcf8408b1db32e75d7a",
-  "date": "2026-11-04",
-  "published_at": "2026-11-04T12:05+08:00",
-  "fetched_at": "2026-11-04T15:52+08:00",
-  "title": "温氏股份:当前预计产能出清更充分,明年猪价表现有望超出此前预期",
-  "summary": "当前预计产能出清更充分,明年猪价表现有望超出此前预期。过往各类行业数据机构、期货盘面均未准确预判本轮猪价走势,具体高点无法精准测算,但产能出清更彻底的判断有望支撑对明年更乐观的预期。",
-  "source": "南方财经网",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611043921488345.html",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "猪价"
-  ],
-  "relevance_score": 12
  }
 ]
