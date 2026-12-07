@@ -1,14 +1,14 @@
 {
- "updated_at": "2026-12-07T19:20+08:00",
+ "updated_at": "2026-12-08T06:09+08:00",
  "refresh_minutes": 30,
  "item_count": 200,
  "source_counts": {
   "Dairy News Today": 4,
   "Dairynews.today": 1,
-  "IndexBox": 8,
+  "IndexBox": 9,
   "KLSE Screener": 1,
   "Moomoo": 10,
-  "Sohu": 12,
+  "Sohu": 11,
   "Vinetur": 1,
   "七禾网": 1,
   "上海中期期货": 3,
@@ -21,7 +21,7 @@
   "中华网": 3,
   "中华网财经": 1,
   "中国基金报": 2,
-  "中国证券报·中证网": 1,
+  "中国证券报·中证网": 2,
   "中国金融信息网": 1,
   "中州期货": 1,
   "中新经纬": 1,
@@ -31,11 +31,11 @@
   "南方财经网": 13,
   "同花顺": 12,
   "同花顺财经": 16,
-  "国家粮食和物资储备局": 2,
+  "国家粮食和物资储备局": 1,
   "新京报": 1,
   "新华财经": 3,
   "新浪网": 2,
-  "新浪财经": 31,
+  "新浪财经": 29,
   "新浪财经_金融信息服务商": 8,
   "期货日报": 5,
   "正信期货": 1,
@@ -50,15 +50,92 @@
   "第一财经": 3,
   "经济参考网": 1,
   "腾讯新闻": 6,
-  "证券之星": 10,
+  "证券之星": 11,
   "证券日报": 1,
-  "证券时报": 1,
+  "证券时报": 2,
   "财联社": 3,
   "财闻": 1,
   "雪球": 1,
   "马来西亚东方日报": 1
  },
  "items": [
+  {
+   "id": "news_b92397f51bd40be6fbf8",
+   "date": "2026-12-08",
+   "published_at": "2026-12-08T02:59+08:00",
+   "fetched_at": "2026-12-08T06:09+08:00",
+   "title": "猪价短期上涨后再返跌 年底需求高峰将形成支撑",
+   "summary": "卓创数据显示,11月份国内生猪价格先降后涨,全国生猪均价由11月2日的9.01元/公斤降至9日的8.52元/公斤的月度最低点,最高涨至25日的10.14元/公斤,11月份生猪月均价为9.2元/公斤,环比降幅4.66%。",
+   "source": "证券时报",
+   "type": "价格行情",
+   "url": "https://finance.eastmoney.com/a/202612083949327443.html",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "猪价",
+    "生猪"
+   ],
+   "relevance_score": 12
+  },
+  {
+   "id": "news_e3917fb9d81eab596052",
+   "date": "2026-12-08",
+   "published_at": "2026-12-08T02:21+08:00",
+   "fetched_at": "2026-12-08T06:09+08:00",
+   "title": "无麸质维生素D3市场展望2035:清洁标签需求与乳糜泻安全需求双轮驱动 - 新闻和统计",
+   "summary": "",
+   "source": "IndexBox",
+   "type": "供需动态",
+   "url": "https://www.indexbox.io/zh-hans/blog/gluten-free-vitamin-d3-market-forecast-to-2035-driven-by-clean-label-demand-and-celiac-safe-supplement-needs/",
+   "company": "",
+   "material_ids": [
+    "VD3"
+   ],
+   "matched_keywords": [
+    "维生素d3"
+   ],
+   "relevance_score": 8
+  },
+  {
+   "id": "news_7e762a39f2ac119fd21e",
+   "date": "2026-12-07",
+   "published_at": "2026-12-07T21:26+08:00",
+   "fetched_at": "2026-12-08T06:09+08:00",
+   "title": "东瑞股份:11月份生猪销售收入2.09亿元 环比上升10.86%",
+   "summary": "公司表示,生猪市场价格的大幅波动(下降或上升),都可能会对公司的经营业绩产生重大影响。如果未来生猪市场价格出现大幅下滑,仍然可能造成公司的业绩下滑。此外,生猪市场价格变动的风险是整个生猪生产行业的系统风险,对任何一家生猪生产者来讲都是客观存在的、不可控制的外部风险。",
+   "source": "中国证券报·中证网",
+   "type": "价格行情",
+   "url": "https://finance.eastmoney.com/a/202612073949329020.html",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "生猪"
+   ],
+   "relevance_score": 11
+  },
+  {
+   "id": "news_97b7a3677496eac1fdad",
+   "date": "2026-12-07",
+   "published_at": "2026-12-07T19:54+08:00",
+   "fetched_at": "2026-12-08T06:09+08:00",
+   "title": "猪价短期上涨后再返跌 12月市场有望迎下半年需求高峰",
+   "summary": "",
+   "source": "证券之星",
+   "type": "价格行情",
+   "url": "https://stock.stockstar.com/IG2026120700032194.shtml",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "猪价"
+   ],
+   "relevance_score": 8
+  },
   {
    "id": "news_4bee3086b53a7352f36b",
    "date": "2026-12-07",
@@ -3832,85 +3909,6 @@
    ],
    "matched_keywords": [
     "菜籽油"
-   ],
-   "relevance_score": 12
-  },
-  {
-   "id": "news_7c0161dc695abbd2af70",
-   "date": "2026-11-25",
-   "published_at": "2026-11-25T10:35+08:00",
-   "fetched_at": "2026-11-25T11:59+08:00",
-   "title": "本周国内豆粕现货报价跟盘上涨",
-   "summary": "11月24日,沿海地区43%蛋白豆粕现货报价3060~3320元/吨,较上周同期上涨20~90元/吨;现货基差报价M2701-60~+80元/吨,下跌10元/吨至上涨20元/吨不等。",
-   "source": "国家粮食和物资储备局",
-   "type": "价格行情",
-   "url": "https://finance.eastmoney.com/a/202611253939374226.html",
-   "company": "",
-   "material_ids": [
-    "M"
-   ],
-   "matched_keywords": [
-    "豆粕"
-   ],
-   "relevance_score": 12
-  },
-  {
-   "id": "news_06f187e0fb3b7205ca30",
-   "date": "2026-11-25",
-   "published_at": "2026-11-25T10:21+08:00",
-   "fetched_at": "2026-11-25T11:59+08:00",
-   "title": "生猪价格环比上涨,厄尔尼诺或将催动种植链供给收缩",
-   "summary": "",
-   "source": "Sohu",
-   "type": "价格行情",
-   "url": "https://m.sohu.com/a/1106069127_121157270",
-   "company": "",
-   "material_ids": [
-    "LH"
-   ],
-   "matched_keywords": [
-    "生猪",
-    "猪价"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_6ebb88812e98c39b4ad2",
-   "date": "2026-11-25",
-   "published_at": "2026-11-25T09:46+08:00",
-   "fetched_at": "2026-11-25T11:59+08:00",
-   "title": "华泰期货:现货保持强势,猪价宽幅震荡",
-   "summary": "作者: 薛钧元 生猪观点 市场要闻与重要数据 期货方面,昨日收盘生猪 2703 合约9620元/吨,较前交易日变动-120元/吨,幅度-1.24%。",
-   "source": "新浪财经",
-   "type": "价格行情",
-   "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-25/doc-inizxaut4436535.shtml",
-   "company": "",
-   "material_ids": [
-    "LH"
-   ],
-   "matched_keywords": [
-    "猪价",
-    "生猪"
-   ],
-   "relevance_score": 12
-  },
-  {
-   "id": "news_ffedcb3e6c4221291c48",
-   "date": "2026-11-25",
-   "published_at": "2026-11-25T09:39+08:00",
-   "fetched_at": "2026-11-25T11:59+08:00",
-   "title": "华泰期货:郑糖五千获支撑,底部震荡或持续",
-   "summary": "作者: 李馨 白糖观点 市场要闻与重要数据 期货方面,昨日收盘白糖2701合约5114元/吨,较前一日变动+85元/吨,幅度+1.69%。现货方面,广西南宁地区白糖现货价格5090元/吨...",
-   "source": "新浪财经",
-   "type": "价格行情",
-   "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-25/doc-inizxaut4430061.shtml",
-   "company": "",
-   "material_ids": [
-    "SR"
-   ],
-   "matched_keywords": [
-    "郑糖",
-    "白糖"
    ],
    "relevance_score": 12
   }

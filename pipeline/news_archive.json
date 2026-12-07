@@ -1,5 +1,82 @@
 [
  {
+  "id": "news_b92397f51bd40be6fbf8",
+  "date": "2026-12-08",
+  "published_at": "2026-12-08T02:59+08:00",
+  "fetched_at": "2026-12-08T06:09+08:00",
+  "title": "猪价短期上涨后再返跌 年底需求高峰将形成支撑",
+  "summary": "卓创数据显示,11月份国内生猪价格先降后涨,全国生猪均价由11月2日的9.01元/公斤降至9日的8.52元/公斤的月度最低点,最高涨至25日的10.14元/公斤,11月份生猪月均价为9.2元/公斤,环比降幅4.66%。",
+  "source": "证券时报",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/a/202612083949327443.html",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "猪价",
+   "生猪"
+  ],
+  "relevance_score": 12
+ },
+ {
+  "id": "news_e3917fb9d81eab596052",
+  "date": "2026-12-08",
+  "published_at": "2026-12-08T02:21+08:00",
+  "fetched_at": "2026-12-08T06:09+08:00",
+  "title": "无麸质维生素D3市场展望2035:清洁标签需求与乳糜泻安全需求双轮驱动 - 新闻和统计",
+  "summary": "",
+  "source": "IndexBox",
+  "type": "供需动态",
+  "url": "https://www.indexbox.io/zh-hans/blog/gluten-free-vitamin-d3-market-forecast-to-2035-driven-by-clean-label-demand-and-celiac-safe-supplement-needs/",
+  "company": "",
+  "material_ids": [
+   "VD3"
+  ],
+  "matched_keywords": [
+   "维生素d3"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_7e762a39f2ac119fd21e",
+  "date": "2026-12-07",
+  "published_at": "2026-12-07T21:26+08:00",
+  "fetched_at": "2026-12-08T06:09+08:00",
+  "title": "东瑞股份:11月份生猪销售收入2.09亿元 环比上升10.86%",
+  "summary": "公司表示,生猪市场价格的大幅波动(下降或上升),都可能会对公司的经营业绩产生重大影响。如果未来生猪市场价格出现大幅下滑,仍然可能造成公司的业绩下滑。此外,生猪市场价格变动的风险是整个生猪生产行业的系统风险,对任何一家生猪生产者来讲都是客观存在的、不可控制的外部风险。",
+  "source": "中国证券报·中证网",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/a/202612073949329020.html",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "生猪"
+  ],
+  "relevance_score": 11
+ },
+ {
+  "id": "news_97b7a3677496eac1fdad",
+  "date": "2026-12-07",
+  "published_at": "2026-12-07T19:54+08:00",
+  "fetched_at": "2026-12-08T06:09+08:00",
+  "title": "猪价短期上涨后再返跌 12月市场有望迎下半年需求高峰",
+  "summary": "",
+  "source": "证券之星",
+  "type": "价格行情",
+  "url": "https://stock.stockstar.com/IG2026120700032194.shtml",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "猪价"
+  ],
+  "relevance_score": 8
+ },
+ {
   "id": "news_4bee3086b53a7352f36b",
   "date": "2026-12-07",
   "published_at": "2026-12-07T17:11+08:00",
@@ -9598,82 +9675,5 @@
    "菜籽粕"
   ],
   "relevance_score": 12
- },
- {
-  "id": "news_f76338064b7370500fdd",
-  "date": "2026-11-06",
-  "published_at": "2026-11-06T09:16+08:00",
-  "fetched_at": "2026-11-06T13:42+08:00",
-  "title": "农产品 | 玉米短期具备阶段性偏强运行基础",
-  "summary": "宏观方面,年内加息预期升温,美元偏强进一步压制商品估值,蛋白粕价格或承压。 玉米 【行情资讯】 (1)11月4日,玉米C2701合约开盘报2228元/吨,最终收于2227元/吨,较前一交易日下降3元/吨,跌幅约0.13%。",
-  "source": "五矿期货",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611063924383863.html",
-  "company": "",
-  "material_ids": [
-   "C"
-  ],
-  "matched_keywords": [
-   "玉米"
-  ],
-  "relevance_score": 11
- },
- {
-  "id": "news_d06f068dda8ec2ce75a0",
-  "date": "2026-11-06",
-  "published_at": "2026-11-06T08:39+08:00",
-  "fetched_at": "2026-11-06T13:42+08:00",
-  "title": "农产品 | 当前生猪价格虽已深陷极度疲弱的底部区间 但供强需弱尚未发生根本改变",
-  "summary": "与此同时,受替代蛋白类产品消费分流效应持续增强,以及冻品库存长期维持高位的双重影响,终端消费承接能力进一步受到抑制。策略方面:当前生猪价格虽已深陷极度疲弱的底部区间,但供强需弱尚未发生根本改变。因此,在研判生猪价格趋势时,应坚持审慎分析立场,对价格底部反转的可能性保持充分警惕。",
-  "source": "正信期货",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611063924198095.html",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪",
-   "猪价"
-  ],
-  "relevance_score": 12
- },
- {
-  "id": "news_e1e35f650bbe80ddf098",
-  "date": "2026-11-06",
-  "published_at": "2026-11-06T08:31+08:00",
-  "fetched_at": "2026-11-06T13:42+08:00",
-  "title": "玉米阶段性供应压力或有所缓解 短期价格震荡偏强运行",
-  "summary": "玉米阶段性供应压力或有所缓解,短期价格震荡偏强运行,后续重点关注1-5月差变化、下游补库持续性及天气改善后的新粮上量节奏。",
-  "source": "五矿期货",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611063924193835.html",
-  "company": "",
-  "material_ids": [
-   "C"
-  ],
-  "matched_keywords": [
-   "玉米"
-  ],
-  "relevance_score": 12
- },
- {
-  "id": "news_fd66c27e65c3b575579a",
-  "date": "2026-11-06",
-  "published_at": "2026-11-06T07:00+08:00",
-  "fetched_at": "2026-11-06T13:42+08:00",
-  "title": "11月6日猪价:跌惨了!猪价下跌“如火如荼”,接下来“底线”是多少?",
-  "summary": "",
-  "source": "搜狐网",
-  "type": "价格行情",
-  "url": "https://m.sohu.com/a/1097695179_120238851",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "猪价"
-  ],
-  "relevance_score": 8
  }
 ]
