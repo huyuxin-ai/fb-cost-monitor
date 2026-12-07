@@ -1,21 +1,21 @@
 {
- "updated_at": "2026-12-07T09:59+08:00",
+ "updated_at": "2026-12-07T19:20+08:00",
  "refresh_minutes": 30,
  "item_count": 200,
  "source_counts": {
-  "21世纪经济报道": 1,
   "Dairy News Today": 4,
-  "Dairynews.today": 3,
-  "IndexBox": 9,
+  "Dairynews.today": 1,
+  "IndexBox": 8,
   "KLSE Screener": 1,
   "Moomoo": 10,
-  "Sohu": 14,
+  "Sohu": 12,
   "Vinetur": 1,
   "七禾网": 1,
   "上海中期期货": 3,
   "上观新闻": 2,
+  "东吴期货": 1,
   "东方财富": 2,
-  "东方财富研究中心": 1,
+  "东方财富研究中心": 2,
   "东海期货": 1,
   "东西问": 1,
   "中华网": 3,
@@ -28,21 +28,19 @@
   "五矿期货": 1,
   "农业农村部": 2,
   "凤凰网": 1,
-  "南方财经网": 11,
+  "南方财经网": 13,
   "同花顺": 12,
-  "同花顺财经": 15,
+  "同花顺财经": 16,
   "国家粮食和物资储备局": 2,
-  "国际果蔬报道": 1,
-  "央视网": 2,
   "新京报": 1,
-  "新华财经": 2,
+  "新华财经": 3,
   "新浪网": 2,
-  "新浪财经": 30,
+  "新浪财经": 31,
   "新浪财经_金融信息服务商": 8,
   "期货日报": 5,
   "正信期货": 1,
   "每日印尼": 1,
-  "每日经济新闻": 8,
+  "每日经济新闻": 7,
   "汇通财经": 1,
   "深圳商报·读创": 1,
   "澎湃新闻": 1,
@@ -52,14 +50,208 @@
   "第一财经": 3,
   "经济参考网": 1,
   "腾讯新闻": 6,
-  "证券之星": 7,
+  "证券之星": 10,
   "证券日报": 1,
   "证券时报": 1,
-  "财联社": 4,
+  "财联社": 3,
   "财闻": 1,
-  "雪球": 1
+  "雪球": 1,
+  "马来西亚东方日报": 1
  },
  "items": [
+  {
+   "id": "news_4bee3086b53a7352f36b",
+   "date": "2026-12-07",
+   "published_at": "2026-12-07T17:11+08:00",
+   "fetched_at": "2026-12-07T19:20+08:00",
+   "title": "光大期货1207热点追踪:天冷了,为什么猪价反而越跌越狠?",
+   "summary": "光大期货1207热点追踪:天冷了,为什么猪价反而越跌越狠?",
+   "source": "新浪财经",
+   "type": "价格行情",
+   "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-07/doc-inkchzfi7097609.shtml",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "猪价"
+   ],
+   "relevance_score": 12
+  },
+  {
+   "id": "news_bbd6898282df3f863a04",
+   "date": "2026-12-07",
+   "published_at": "2026-12-07T17:04+08:00",
+   "fetched_at": "2026-12-07T19:20+08:00",
+   "title": "生猪价格环比上涨 11.1%,产业链或迎修复行情",
+   "summary": "",
+   "source": "Sohu",
+   "type": "价格行情",
+   "url": "https://m.sohu.com/a/1111495070_122014422",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "生猪",
+    "猪价"
+   ],
+   "relevance_score": 8
+  },
+  {
+   "id": "news_1d1607d3c3332656634f",
+   "date": "2026-12-07",
+   "published_at": "2026-12-07T16:45+08:00",
+   "fetched_at": "2026-12-07T19:20+08:00",
+   "title": "期价逼近前低,股价走势偏强 生猪股期为何分化明显?",
+   "summary": "机构分析指出,生猪期货的疲弱表现主要受到现货价格下跌影响,定价当下过剩现实;而股市则定价未来的猪价反转及相关公司的业绩修复。实质上,生猪期货远月合约表现强于近月也反映了上述预期,尤其是近期生猪现货价格反弹乏力会继续倒逼产能去化,这进一步强化了未来的反转预期。",
+   "source": "新华财经",
+   "type": "价格行情",
+   "url": "https://finance.eastmoney.com/a/202612073948935694.html",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "生猪",
+    "猪价"
+   ],
+   "relevance_score": 11
+  },
+  {
+   "id": "news_2d16ef8f7eb726e03192",
+   "date": "2026-12-07",
+   "published_at": "2026-12-07T15:56+08:00",
+   "fetched_at": "2026-12-07T19:20+08:00",
+   "title": "【券商聚焦】兴业证券:生猪价格止涨转弱,鸡苗价格小幅上探_滚动新闻",
+   "summary": "",
+   "source": "证券之星",
+   "type": "价格行情",
+   "url": "https://finance.stockstar.com/IG2026120700021450.shtml",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "生猪",
+    "猪价"
+   ],
+   "relevance_score": 8
+  },
+  {
+   "id": "news_21eb3f9b464177c8a5b7",
+   "date": "2026-12-07",
+   "published_at": "2026-12-07T15:41+08:00",
+   "fetched_at": "2026-12-07T19:20+08:00",
+   "title": "玉米主力合约收跌1.25%",
+   "summary": "21财经12月7日电,盘后期货数据显示,大连商品交易所的玉米主力合约收跌1.25%,收盘报2138.0元/吨,日内资金流入1.26亿元。其他相关指标见下表:",
+   "source": "南方财经网",
+   "type": "价格行情",
+   "url": "https://finance.eastmoney.com/a/202612073948892256.html",
+   "company": "",
+   "material_ids": [
+    "C"
+   ],
+   "matched_keywords": [
+    "玉米"
+   ],
+   "relevance_score": 11
+  },
+  {
+   "id": "news_0020f4bf631627ee38e4",
+   "date": "2026-12-07",
+   "published_at": "2026-12-07T15:41+08:00",
+   "fetched_at": "2026-12-07T19:20+08:00",
+   "title": "生猪主力合约收跌2.11%",
+   "summary": "21财经12月7日电,盘后期货数据显示,大连商品交易所的生猪主力合约收跌2.11%,收盘报9035.0元/吨,日内资金流入4.33亿元。其他相关指标见下表:",
+   "source": "南方财经网",
+   "type": "价格行情",
+   "url": "https://finance.eastmoney.com/a/202612073948893239.html",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "生猪"
+   ],
+   "relevance_score": 11
+  },
+  {
+   "id": "news_977105c2a61060a063b3",
+   "date": "2026-12-07",
+   "published_at": "2026-12-07T13:12+08:00",
+   "fetched_at": "2026-12-07T19:20+08:00",
+   "title": "四反弹讯号乍现 中国猪价终回升?",
+   "summary": "",
+   "source": "马来西亚东方日报",
+   "type": "价格行情",
+   "url": "https://www.orientaldaily.com.my/news/business/2026/12/07/868554",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "猪价"
+   ],
+   "relevance_score": 8
+  },
+  {
+   "id": "news_7af9eb94437787f7ad35",
+   "date": "2026-12-07",
+   "published_at": "2026-12-07T12:43+08:00",
+   "fetched_at": "2026-12-07T19:20+08:00",
+   "title": "【现货】12月7日马来西亚棕榈油现货价格汇总",
+   "summary": "",
+   "source": "同花顺财经",
+   "type": "价格行情",
+   "url": "https://news.10jqka.com.cn/20261207/c682596303.shtml",
+   "company": "",
+   "material_ids": [
+    "P"
+   ],
+   "matched_keywords": [
+    "棕榈油"
+   ],
+   "relevance_score": 8
+  },
+  {
+   "id": "news_956e2451d41e13c3c51e",
+   "date": "2026-12-07",
+   "published_at": "2026-12-07T10:33+08:00",
+   "fetched_at": "2026-12-07T19:20+08:00",
+   "title": "农产品 | 玉米:山东收购报价稳中偏强 卖压边际衰减",
+   "summary": "玉米: 山东收购报价稳中偏强。卖压边际衰减,但更多源于前期集中上量后的可卖粮源减少,而非需求主动转强;港口购销依旧清淡,贸易商顺价出货为主。 东北地区近期气温回暖,地趴粮与潮粮的存储窗口期收窄,迫使部分农户心态松动,被动售粮增多。",
+   "source": "东吴期货",
+   "type": "价格行情",
+   "url": "https://finance.eastmoney.com/a/202612073948749014.html",
+   "company": "",
+   "material_ids": [
+    "C"
+   ],
+   "matched_keywords": [
+    "玉米"
+   ],
+   "relevance_score": 12
+  },
+  {
+   "id": "news_addaa6005850c8f1542a",
+   "date": "2026-12-07",
+   "published_at": "2026-12-07T10:19+08:00",
+   "fetched_at": "2026-12-07T19:20+08:00",
+   "title": "农产品 | 油脂:关注12月10日MPOB报告验证库存是否见顶",
+   "summary": "棉花 随着全球产量下调,库存水平也呈下降趋势,中期看供需平衡对价格而言较为有利。美棉签约环比大幅回升提振市场信心。国内下游棉纱市场淡季,纺企心态谨慎。郑棉仓单增长缓慢,轧花厂惜售带来支撑。随着国际棉期价上行,新疆棉的比价优势开始显现。",
+   "source": "东方财富研究中心",
+   "type": "价格行情",
+   "url": "https://finance.eastmoney.com/a/202612073948739934.html",
+   "company": "",
+   "material_ids": [
+    "P"
+   ],
+   "matched_keywords": [
+    "mpob"
+   ],
+   "relevance_score": 8
+  },
   {
    "id": "news_212ce842e833985a5403",
    "date": "2026-12-07",
@@ -78,25 +270,6 @@
     "白糖"
    ],
    "relevance_score": 12
-  },
-  {
-   "id": "news_f29607b23a7d8286ce7c",
-   "date": "2026-12-07",
-   "published_at": "2026-12-07T05:53+08:00",
-   "fetched_at": "2026-12-07T09:59+08:00",
-   "title": "12月7日猪价:4连跌!猪价“无休止”下跌,发生了啥?",
-   "summary": "",
-   "source": "Sohu",
-   "type": "价格行情",
-   "url": "https://m.sohu.com/a/1111128893_120238851",
-   "company": "",
-   "material_ids": [
-    "LH"
-   ],
-   "matched_keywords": [
-    "猪价"
-   ],
-   "relevance_score": 8
   },
   {
    "id": "news_7501c6205e93d661bff9",
@@ -153,6 +326,44 @@
    ],
    "matched_keywords": [
     "奶价"
+   ],
+   "relevance_score": 8
+  },
+  {
+   "id": "news_b2681205e839e06c6529",
+   "date": "2026-12-06",
+   "published_at": "2026-12-06T20:25+08:00",
+   "fetched_at": "2026-12-07T19:20+08:00",
+   "title": "农林牧渔行业周报:猪价旺季不旺,行业产能持续去化_行业研究_研报",
+   "summary": "",
+   "source": "证券之星",
+   "type": "供需动态",
+   "url": "https://stock.stockstar.com/JC2026120600008316.shtml",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "猪价"
+   ],
+   "relevance_score": 8
+  },
+  {
+   "id": "news_773ae045bc961a00836f",
+   "date": "2026-12-06",
+   "published_at": "2026-12-06T18:32+08:00",
+   "fetched_at": "2026-12-07T19:20+08:00",
+   "title": "农林牧渔行业周报:冬至前腌腊需求待放量,11月能繁母猪去化未明显放缓_行业研究_研报",
+   "summary": "",
+   "source": "证券之星",
+   "type": "供需动态",
+   "url": "https://stock.stockstar.com/JC2026120600007848.shtml",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "能繁母猪"
    ],
    "relevance_score": 8
   },
@@ -3702,218 +3913,6 @@
     "白糖"
    ],
    "relevance_score": 12
-  },
-  {
-   "id": "news_93c8025fc105f371c073",
-   "date": "2026-11-25",
-   "published_at": "2026-11-25T09:21+08:00",
-   "fetched_at": "2026-11-25T11:59+08:00",
-   "title": "11月第三周全国生猪价格环比上涨1.4% 机构称明年或迎猪价拐点丨盘前线索",
-   "summary": "生猪养殖产业链涵盖饲料生产、生猪育种、养殖、屠宰加工及肉品销售等环节,猪价周期由产能供给与消费需求的错配驱动。",
-   "source": "21世纪经济报道",
-   "type": "价格行情",
-   "url": "https://finance.eastmoney.com/a/202611253939329823.html",
-   "company": "",
-   "material_ids": [
-    "LH"
-   ],
-   "matched_keywords": [
-    "生猪",
-    "猪价"
-   ],
-   "relevance_score": 12
-  },
-  {
-   "id": "news_9b0d9e7ba377f74df2b3",
-   "date": "2026-11-25",
-   "published_at": "2026-11-25T09:11+08:00",
-   "fetched_at": "2026-11-25T11:59+08:00",
-   "title": "西非进口暴跌25%,越南腰果供应链悄悄变天",
-   "summary": "",
-   "source": "国际果蔬报道",
-   "type": "供需动态",
-   "url": "https://m.guojiguoshu.com/article/11476",
-   "company": "",
-   "material_ids": [
-    "CASHEW"
-   ],
-   "matched_keywords": [
-    "腰果"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_33acfabec93531ac7f2a",
-   "date": "2026-11-25",
-   "published_at": "2026-11-25T08:20+08:00",
-   "fetched_at": "2026-11-25T11:59+08:00",
-   "title": "二季度以来行业产能出清效果逐渐释放 明年或迎猪价拐点",
-   "summary": "农业农村部数据显示,11月第三周全国生猪价格为每公斤9.95元,环比上涨1.4%,也结束了10月份以来连续6周下降的走势。",
-   "source": "财联社",
-   "type": "价格行情",
-   "url": "https://finance.eastmoney.com/a/202611253939119097.html",
-   "company": "",
-   "material_ids": [
-    "LH"
-   ],
-   "matched_keywords": [
-    "猪价",
-    "生猪"
-   ],
-   "relevance_score": 12
-  },
-  {
-   "id": "news_c9b485de461b53a8afcb",
-   "date": "2026-11-25",
-   "published_at": "2026-11-25T07:34+08:00",
-   "fetched_at": "2026-11-25T11:59+08:00",
-   "title": "生猪价格连降,养殖户降本增效应对挑战",
-   "summary": "",
-   "source": "Sohu",
-   "type": "价格行情",
-   "url": "https://www.sohu.com/a/1105981262_121218495",
-   "company": "",
-   "material_ids": [
-    "LH"
-   ],
-   "matched_keywords": [
-    "生猪",
-    "猪价"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_c588ebe0a367e6b4767c",
-   "date": "2026-11-25",
-   "published_at": "2026-11-25T05:51+08:00",
-   "fetched_at": "2026-11-25T11:59+08:00",
-   "title": "CBOT农产品期货主力合约收盘多数上涨,大豆期货涨0.28%",
-   "summary": "当地时间11月24日,芝加哥期货交易所(CBOT)农产品期货主力合约收盘多数上涨,大豆期货涨0.28%报1232.25美分/蒲式耳,玉米期货涨0.11%报450.25美分/蒲式耳,小麦期货跌1.13%报588.75美分/蒲式耳。",
-   "source": "每日经济新闻",
-   "type": "价格行情",
-   "url": "https://finance.eastmoney.com/a/202611253938882491.html",
-   "company": "",
-   "material_ids": [
-    "A"
-   ],
-   "matched_keywords": [
-    "大豆"
-   ],
-   "relevance_score": 12
-  },
-  {
-   "id": "news_8a08dee1de3ac352bc98",
-   "date": "2026-11-25",
-   "published_at": "2026-11-25T01:41+08:00",
-   "fetched_at": "2026-11-26T02:44+08:00",
-   "title": "无糖维生素C市场展望2035:清洁标签免疫需求驱动增长 - 新闻和统计",
-   "summary": "",
-   "source": "IndexBox",
-   "type": "供需动态",
-   "url": "https://www.indexbox.io/zh-hans/blog/sugar-free-vitamin-c-market-forecast-to-2035-demand-accelerates-on-clean-label-immunity-and-sugar-reduction-trends/",
-   "company": "",
-   "material_ids": [
-    "VC"
-   ],
-   "matched_keywords": [
-    "维生素c"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_e84ba4222f403419bd45",
-   "date": "2026-11-24",
-   "published_at": "2026-11-24T19:44+08:00",
-   "fetched_at": "2026-11-25T03:37+08:00",
-   "title": "Tide:奶价下跌,奶场盈亏平衡成本预计上涨11.5%",
-   "summary": "",
-   "source": "Dairynews.today",
-   "type": "价格行情",
-   "url": "https://dairynews.today/cn/news/tide_dairy_break_even_costs_forecast_to_rise_11_5_as_milk_prices_fall_3960111.html",
-   "company": "",
-   "material_ids": [
-    "RAW_MILK"
-   ],
-   "matched_keywords": [
-    "奶价"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_99fa13f6ee27996168e6",
-   "date": "2026-11-24",
-   "published_at": "2026-11-24T19:44+08:00",
-   "fetched_at": "2026-11-25T03:37+08:00",
-   "title": "生猪期货,尾盘异动!资金开始提前布局→",
-   "summary": "",
-   "source": "Sohu",
-   "type": "价格行情",
-   "url": "https://m.sohu.com/a/1105846178_114984",
-   "company": "",
-   "material_ids": [
-    "LH"
-   ],
-   "matched_keywords": [
-    "生猪"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_9841a1bbe172aee0e80e",
-   "date": "2026-11-24",
-   "published_at": "2026-11-24T19:22+08:00",
-   "fetched_at": "2026-11-25T03:37+08:00",
-   "title": "印度马哈拉施特拉邦奶价12年上涨约68%",
-   "summary": "",
-   "source": "Dairynews.today",
-   "type": "价格行情",
-   "url": "https://dairynews.today/cn/news/milk_prices_in_maharashtra_rise_around_68_over_12_years_9846487.html",
-   "company": "",
-   "material_ids": [
-    "RAW_MILK"
-   ],
-   "matched_keywords": [
-    "奶价"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_669a8f08bf774691f26b",
-   "date": "2026-11-24",
-   "published_at": "2026-11-24T17:22+08:00",
-   "fetched_at": "2026-11-27T08:23+08:00",
-   "title": "[正点财经]生猪产业观察 专家:明年二季度前后生猪市场供需关系将明显改善",
-   "summary": "",
-   "source": "央视网",
-   "type": "供需动态",
-   "url": "https://tv.cctv.com/2026/11/24/VIDE1eKcAp4XXCo42aYD5Bm5261124.shtml",
-   "company": "",
-   "material_ids": [
-    "LH"
-   ],
-   "matched_keywords": [
-    "生猪"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_8c6c66c706fa1e5c893f",
-   "date": "2026-11-24",
-   "published_at": "2026-11-24T17:20+08:00",
-   "fetched_at": "2026-11-25T22:09+08:00",
-   "title": "[正点财经]生猪产业观察 养殖企业淘汰低产母猪 全国生猪产能加快调减",
-   "summary": "",
-   "source": "央视网",
-   "type": "供需动态",
-   "url": "https://tv.cctv.com/2026/11/24/VIDE9uFamqyKDInXMIGdB0ya261124.shtml",
-   "company": "",
-   "material_ids": [
-    "LH"
-   ],
-   "matched_keywords": [
-    "生猪"
-   ],
-   "relevance_score": 8
   }
  ]
 }

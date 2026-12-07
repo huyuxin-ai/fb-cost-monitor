@@ -1,5 +1,198 @@
 [
  {
+  "id": "news_4bee3086b53a7352f36b",
+  "date": "2026-12-07",
+  "published_at": "2026-12-07T17:11+08:00",
+  "fetched_at": "2026-12-07T19:20+08:00",
+  "title": "光大期货1207热点追踪:天冷了,为什么猪价反而越跌越狠?",
+  "summary": "光大期货1207热点追踪:天冷了,为什么猪价反而越跌越狠?",
+  "source": "新浪财经",
+  "type": "价格行情",
+  "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-07/doc-inkchzfi7097609.shtml",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "猪价"
+  ],
+  "relevance_score": 12
+ },
+ {
+  "id": "news_bbd6898282df3f863a04",
+  "date": "2026-12-07",
+  "published_at": "2026-12-07T17:04+08:00",
+  "fetched_at": "2026-12-07T19:20+08:00",
+  "title": "生猪价格环比上涨 11.1%,产业链或迎修复行情",
+  "summary": "",
+  "source": "Sohu",
+  "type": "价格行情",
+  "url": "https://m.sohu.com/a/1111495070_122014422",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "生猪",
+   "猪价"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_1d1607d3c3332656634f",
+  "date": "2026-12-07",
+  "published_at": "2026-12-07T16:45+08:00",
+  "fetched_at": "2026-12-07T19:20+08:00",
+  "title": "期价逼近前低,股价走势偏强 生猪股期为何分化明显?",
+  "summary": "机构分析指出,生猪期货的疲弱表现主要受到现货价格下跌影响,定价当下过剩现实;而股市则定价未来的猪价反转及相关公司的业绩修复。实质上,生猪期货远月合约表现强于近月也反映了上述预期,尤其是近期生猪现货价格反弹乏力会继续倒逼产能去化,这进一步强化了未来的反转预期。",
+  "source": "新华财经",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/a/202612073948935694.html",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "生猪",
+   "猪价"
+  ],
+  "relevance_score": 11
+ },
+ {
+  "id": "news_2d16ef8f7eb726e03192",
+  "date": "2026-12-07",
+  "published_at": "2026-12-07T15:56+08:00",
+  "fetched_at": "2026-12-07T19:20+08:00",
+  "title": "【券商聚焦】兴业证券:生猪价格止涨转弱,鸡苗价格小幅上探_滚动新闻",
+  "summary": "",
+  "source": "证券之星",
+  "type": "价格行情",
+  "url": "https://finance.stockstar.com/IG2026120700021450.shtml",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "生猪",
+   "猪价"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_21eb3f9b464177c8a5b7",
+  "date": "2026-12-07",
+  "published_at": "2026-12-07T15:41+08:00",
+  "fetched_at": "2026-12-07T19:20+08:00",
+  "title": "玉米主力合约收跌1.25%",
+  "summary": "21财经12月7日电,盘后期货数据显示,大连商品交易所的玉米主力合约收跌1.25%,收盘报2138.0元/吨,日内资金流入1.26亿元。其他相关指标见下表:",
+  "source": "南方财经网",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/a/202612073948892256.html",
+  "company": "",
+  "material_ids": [
+   "C"
+  ],
+  "matched_keywords": [
+   "玉米"
+  ],
+  "relevance_score": 11
+ },
+ {
+  "id": "news_0020f4bf631627ee38e4",
+  "date": "2026-12-07",
+  "published_at": "2026-12-07T15:41+08:00",
+  "fetched_at": "2026-12-07T19:20+08:00",
+  "title": "生猪主力合约收跌2.11%",
+  "summary": "21财经12月7日电,盘后期货数据显示,大连商品交易所的生猪主力合约收跌2.11%,收盘报9035.0元/吨,日内资金流入4.33亿元。其他相关指标见下表:",
+  "source": "南方财经网",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/a/202612073948893239.html",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "生猪"
+  ],
+  "relevance_score": 11
+ },
+ {
+  "id": "news_977105c2a61060a063b3",
+  "date": "2026-12-07",
+  "published_at": "2026-12-07T13:12+08:00",
+  "fetched_at": "2026-12-07T19:20+08:00",
+  "title": "四反弹讯号乍现 中国猪价终回升?",
+  "summary": "",
+  "source": "马来西亚东方日报",
+  "type": "价格行情",
+  "url": "https://www.orientaldaily.com.my/news/business/2026/12/07/868554",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "猪价"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_7af9eb94437787f7ad35",
+  "date": "2026-12-07",
+  "published_at": "2026-12-07T12:43+08:00",
+  "fetched_at": "2026-12-07T19:20+08:00",
+  "title": "【现货】12月7日马来西亚棕榈油现货价格汇总",
+  "summary": "",
+  "source": "同花顺财经",
+  "type": "价格行情",
+  "url": "https://news.10jqka.com.cn/20261207/c682596303.shtml",
+  "company": "",
+  "material_ids": [
+   "P"
+  ],
+  "matched_keywords": [
+   "棕榈油"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_956e2451d41e13c3c51e",
+  "date": "2026-12-07",
+  "published_at": "2026-12-07T10:33+08:00",
+  "fetched_at": "2026-12-07T19:20+08:00",
+  "title": "农产品 | 玉米:山东收购报价稳中偏强 卖压边际衰减",
+  "summary": "玉米: 山东收购报价稳中偏强。卖压边际衰减,但更多源于前期集中上量后的可卖粮源减少,而非需求主动转强;港口购销依旧清淡,贸易商顺价出货为主。 东北地区近期气温回暖,地趴粮与潮粮的存储窗口期收窄,迫使部分农户心态松动,被动售粮增多。",
+  "source": "东吴期货",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/a/202612073948749014.html",
+  "company": "",
+  "material_ids": [
+   "C"
+  ],
+  "matched_keywords": [
+   "玉米"
+  ],
+  "relevance_score": 12
+ },
+ {
+  "id": "news_addaa6005850c8f1542a",
+  "date": "2026-12-07",
+  "published_at": "2026-12-07T10:19+08:00",
+  "fetched_at": "2026-12-07T19:20+08:00",
+  "title": "农产品 | 油脂:关注12月10日MPOB报告验证库存是否见顶",
+  "summary": "棉花 随着全球产量下调,库存水平也呈下降趋势,中期看供需平衡对价格而言较为有利。美棉签约环比大幅回升提振市场信心。国内下游棉纱市场淡季,纺企心态谨慎。郑棉仓单增长缓慢,轧花厂惜售带来支撑。随着国际棉期价上行,新疆棉的比价优势开始显现。",
+  "source": "东方财富研究中心",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/a/202612073948739934.html",
+  "company": "",
+  "material_ids": [
+   "P"
+  ],
+  "matched_keywords": [
+   "mpob"
+  ],
+  "relevance_score": 8
+ },
+ {
   "id": "news_212ce842e833985a5403",
   "date": "2026-12-07",
   "published_at": "2026-12-07T07:39+08:00",
@@ -17,25 +210,6 @@
    "白糖"
   ],
   "relevance_score": 12
- },
- {
-  "id": "news_f29607b23a7d8286ce7c",
-  "date": "2026-12-07",
-  "published_at": "2026-12-07T05:53+08:00",
-  "fetched_at": "2026-12-07T09:59+08:00",
-  "title": "12月7日猪价:4连跌!猪价“无休止”下跌,发生了啥?",
-  "summary": "",
-  "source": "Sohu",
-  "type": "价格行情",
-  "url": "https://m.sohu.com/a/1111128893_120238851",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "猪价"
-  ],
-  "relevance_score": 8
  },
  {
   "id": "news_7501c6205e93d661bff9",
@@ -92,6 +266,44 @@
   ],
   "matched_keywords": [
    "奶价"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_b2681205e839e06c6529",
+  "date": "2026-12-06",
+  "published_at": "2026-12-06T20:25+08:00",
+  "fetched_at": "2026-12-07T19:20+08:00",
+  "title": "农林牧渔行业周报:猪价旺季不旺,行业产能持续去化_行业研究_研报",
+  "summary": "",
+  "source": "证券之星",
+  "type": "供需动态",
+  "url": "https://stock.stockstar.com/JC2026120600008316.shtml",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "猪价"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_773ae045bc961a00836f",
+  "date": "2026-12-06",
+  "published_at": "2026-12-06T18:32+08:00",
+  "fetched_at": "2026-12-07T19:20+08:00",
+  "title": "农林牧渔行业周报:冬至前腌腊需求待放量,11月能繁母猪去化未明显放缓_行业研究_研报",
+  "summary": "",
+  "source": "证券之星",
+  "type": "供需动态",
+  "url": "https://stock.stockstar.com/JC2026120600007848.shtml",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "能繁母猪"
   ],
   "relevance_score": 8
  },
@@ -9461,216 +9673,6 @@
   ],
   "matched_keywords": [
    "猪价"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_06cf5b25750215ab477e",
-  "date": "2026-11-06",
-  "published_at": "2026-11-06T05:48+08:00",
-  "fetched_at": "2026-11-06T07:47+08:00",
-  "title": "芝加哥大豆期货跌1.2%",
-  "summary": "CBOT大豆期货跌1.20%,报11.8975美元/蒲式耳;豆粕期货跌0.38%,豆油期货跌2.05%。",
-  "source": "每日经济新闻",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611063923947313.html",
-  "company": "",
-  "material_ids": [
-   "A"
-  ],
-  "matched_keywords": [
-   "大豆"
-  ],
-  "relevance_score": 12
- },
- {
-  "id": "news_a4e274a6d492975e82c8",
-  "date": "2026-11-05",
-  "published_at": "2026-11-05T20:58+08:00",
-  "fetched_at": "2026-11-06T00:38+08:00",
-  "title": "生猪产能去化加速 头部公司坚持长期主义",
-  "summary": "随着生猪产能去化加速,猪价何时迎来上行期受到各方关注。近日,温氏食品集团股份有限公司(以下简称“温氏股份”)接待多家机构现场调研。温氏股份相关负责人向《证券日报》记者表示:“此前行业预期今年第四季度猪价反弹,实际并未反弹、反而反复探底,超出产业各方预期。",
-  "source": "证券日报",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611053923746970.html",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪",
-   "猪价"
-  ],
-  "relevance_score": 12
- },
- {
-  "id": "news_45df708e50b0a7ca2d2e",
-  "date": "2026-11-05",
-  "published_at": "2026-11-05T17:00+08:00",
-  "fetched_at": "2026-11-05T18:30+08:00",
-  "title": "大北农(002385.SZ):公司生猪成本逐年呈下降趋势,主要来自效率提升、健康改善与高产母猪的引入",
-  "summary": "",
-  "source": "中金在线",
-  "type": "供需动态",
-  "url": "http://sc.stock.cnfol.com/gushizhibo/20261105/32416628.shtml",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_2509ab8d3b8bd73ae6b3",
-  "date": "2026-11-05",
-  "published_at": "2026-11-05T16:31+08:00",
-  "fetched_at": "2026-11-05T18:30+08:00",
-  "title": "猪价持续磨底,嘉吉助养殖户把教保料从“成本项”挪进“投资项”",
-  "summary": "",
-  "source": "https://www.agripost.cn/",
-  "type": "供需动态",
-  "url": "https://www.agripost.cn/2026/11/05/cargill-launches-alpha-grow-piglet-nutrition-solution-in-china/",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "猪价"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_839c1419d956264895ce",
-  "date": "2026-11-05",
-  "published_at": "2026-11-05T16:21+08:00",
-  "fetched_at": "2026-11-05T18:30+08:00",
-  "title": "大北农:公司生猪成本逐年呈下降趋势",
-  "summary": "",
-  "source": "搜狐网",
-  "type": "供需动态",
-  "url": "https://m.sohu.com/a/1097602046_115377",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_4bb0eaa8fd3fbbda3de7",
-  "date": "2026-11-05",
-  "published_at": "2026-11-05T16:00+08:00",
-  "fetched_at": "2026-11-05T18:30+08:00",
-  "title": "印度尼西亚希望直接出口毛棕榈油以提高销售价值",
-  "summary": "",
-  "source": "IDNFinancials",
-  "type": "供需动态",
-  "url": "https://www.idnfinancials.com/cn/news/71304/%E5%8D%B0%E5%BA%A6%E5%B0%BC%E8%A5%BF%E4%BA%9A%E5%B8%8C%E6%9C%9B%E7%9B%B4%E6%8E%A5%E5%87%BA%E5%8F%A3%E6%AF%9B%E6%A3%95%E6%A6%88%E6%B2%B9%E4%BB%A5%E6%8F%90%E9%AB%98%E9%94%80%E5%94%AE%E4%BB%B7%E5%80%BC",
-  "company": "",
-  "material_ids": [
-   "P"
-  ],
-  "matched_keywords": [
-   "棕榈油"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_e4fb3a9fd432f3bf591d",
-  "date": "2026-11-05",
-  "published_at": "2026-11-05T15:42+08:00",
-  "fetched_at": "2026-11-05T18:30+08:00",
-  "title": "生猪主力合约收跌0.82%",
-  "summary": "南财智讯11月5日电,盘后期货数据显示,大连商品交易所的生猪主力合约收跌0.82%,收盘报9115.0元/吨,日内资金流入1.75亿元。其他相关指标见下表:",
-  "source": "南方财经网",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611053923498994.html",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪"
-  ],
-  "relevance_score": 11
- },
- {
-  "id": "news_2de5de976f20a669f9af",
-  "date": "2026-11-05",
-  "published_at": "2026-11-05T15:42+08:00",
-  "fetched_at": "2026-11-05T18:30+08:00",
-  "title": "玉米主力合约收涨0.4%",
-  "summary": "南财智讯11月5日电,盘后期货数据显示,大连商品交易所的玉米主力合约收涨0.4%,收盘报2233.0元/吨,日内资金流出4837.58万元。其他相关指标见下表:",
-  "source": "南方财经网",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611053923499987.html",
-  "company": "",
-  "material_ids": [
-   "C"
-  ],
-  "matched_keywords": [
-   "玉米"
-  ],
-  "relevance_score": 11
- },
- {
-  "id": "news_1f17401e7da8e4670d70",
-  "date": "2026-11-05",
-  "published_at": "2026-11-05T15:31+08:00",
-  "fetched_at": "2026-11-06T00:38+08:00",
-  "title": "11月5日生猪期货收盘下跌0.82%,报9115元_综合资讯",
-  "summary": "",
-  "source": "证券之星",
-  "type": "价格行情",
-  "url": "https://futures.stockstar.com/RB2026110500022721.shtml",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_6e0bcbc945d1eb5c0dc4",
-  "date": "2026-11-05",
-  "published_at": "2026-11-05T15:12+08:00",
-  "fetched_at": "2026-11-07T14:25+08:00",
-  "title": "美国WPC 80价格跌至每磅9.20美元,蛋白质需求仍强劲",
-  "summary": "",
-  "source": "Dairynews.today",
-  "type": "价格行情",
-  "url": "https://dairynews.today/cn/news/us_wpc_80_falls_to_9_20_lb_as_protein_demand_stays_strong_1886196.html",
-  "company": "",
-  "material_ids": [
-   "WPC80"
-  ],
-  "matched_keywords": [
-   "wpc 80"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_d6786fafbf49aecaf508",
-  "date": "2026-11-05",
-  "published_at": "2026-11-05T14:09+08:00",
-  "fetched_at": "2026-11-06T00:38+08:00",
-  "title": "新华指数监测:本期永平核桃多品类价格指数回落,鲜果价格指数逆势走强",
-  "summary": "",
-  "source": "中国金融信息网",
-  "type": "价格行情",
-  "url": "https://www.cnfin.com/zs-lb/detail/20261105/4491412_1.html",
-  "company": "",
-  "material_ids": [
-   "WALNUT"
-  ],
-  "matched_keywords": [
-   "核桃"
   ],
   "relevance_score": 8
  }
