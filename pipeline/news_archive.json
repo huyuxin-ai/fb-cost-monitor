@@ -1,5 +1,43 @@
 [
  {
+  "id": "news_b9e26eb02039da5ac1fe",
+  "date": "2026-12-09",
+  "published_at": "2026-12-09T06:45+08:00",
+  "fetched_at": "2026-12-09T07:16+08:00",
+  "title": "12月9日猪价:跌猛了!猪价“失控”下跌,发生了啥?",
+  "summary": "",
+  "source": "Sohu",
+  "type": "价格行情",
+  "url": "https://m.sohu.com/a/1112047963_120238851",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "猪价"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_50c239650cec03b8bf47",
+  "date": "2026-12-09",
+  "published_at": "2026-12-09T05:51+08:00",
+  "fetched_at": "2026-12-09T07:16+08:00",
+  "title": "CBOT农产品期货主力合约收盘多数上涨,大豆期货涨0.78%",
+  "summary": "当地时间12月8日,芝加哥期货交易所(CBOT)农产品期货主力合约收盘多数上涨,大豆期货涨0.78%报1264.50美分/蒲式耳,玉米期货跌1.04%报453.50美分/蒲式耳,小麦期货涨0.17%报580.75美分/蒲式耳。",
+  "source": "每日经济新闻",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/a/202612093950479053.html",
+  "company": "",
+  "material_ids": [
+   "A"
+  ],
+  "matched_keywords": [
+   "大豆"
+  ],
+  "relevance_score": 12
+ },
+ {
   "id": "news_4c4faead7797e7ed62fe",
   "date": "2026-12-09",
   "published_at": "2026-12-09T02:45+08:00",
@@ -9638,44 +9676,6 @@
   ],
   "matched_keywords": [
    "生猪"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_243904f3b63de64fbec7",
-  "date": "2026-11-09",
-  "published_at": "2026-11-09T17:10+08:00",
-  "fetched_at": "2026-11-13T16:35+08:00",
-  "title": "数字人解读 | 关于印发《北京市生猪产能综合调控实施方案(2026年修订)》的通知政策解读",
-  "summary": "",
-  "source": "北京市人民政府门户网站",
-  "type": "政策与供应",
-  "url": "https://www.beijing.gov.cn/zhengce/zcjd/202611/t20261109_4937965.html",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_2206de214ca304ede834",
-  "date": "2026-11-09",
-  "published_at": "2026-11-09T17:01+08:00",
-  "fetched_at": "2026-11-09T13:28+08:00",
-  "title": "【现货】11月9日马来西亚棕榈油现货价格汇总",
-  "summary": "",
-  "source": "同花顺",
-  "type": "价格行情",
-  "url": "https://news.10jqka.com.cn/20261109/c681599548.shtml",
-  "company": "",
-  "material_ids": [
-   "P"
-  ],
-  "matched_keywords": [
-   "棕榈油"
   ],
   "relevance_score": 8
  }
