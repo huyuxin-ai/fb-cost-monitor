@@ -1,5 +1,181 @@
 [
  {
+  "id": "news_11d972e19c4acf2cdb66",
+  "date": "2026-12-08",
+  "published_at": "2026-12-08T19:16+08:00",
+  "fetched_at": "2026-12-08T19:42+08:00",
+  "title": "金新农:11月生猪销售收入3177.07万元,同比下降72.27%",
+  "summary": "2026年1-11月,公司累计生猪销量141.56万头,累计生猪销售收入9.29亿元。公司表示,11月生猪销售收入同比下降,主要系根据经营计划调整出栏,商品猪出栏量同比下降,同时仔猪和商品猪销售价格同比下降。",
+  "source": "南方财经网",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/a/202612083950205013.html",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "生猪",
+   "仔猪"
+  ],
+  "relevance_score": 11
+ },
+ {
+  "id": "news_d1ecbb1accccd147937a",
+  "date": "2026-12-08",
+  "published_at": "2026-12-08T18:31+08:00",
+  "fetched_at": "2026-12-08T19:42+08:00",
+  "title": "生猪期货新低!养殖股下半年反弹 产能去化仍需时间",
+  "summary": "中国养猪网数据显示,12月8日,外三元生猪价格为9.58元/公斤,较前一日下跌0.11元/公斤,猪粮比为4.16∶1。截至12月4日,自繁自养和外购仔猪育肥分别亏损298.97元/头和228.90元/头。 猪价持续弱势,生猪养殖行业持续承压。",
+  "source": "东方财富研究中心",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/a/202612083950162035.html",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "生猪",
+   "猪价",
+   "仔猪"
+  ],
+  "relevance_score": 12
+ },
+ {
+  "id": "news_dd5f6c1ff3e5079d5700",
+  "date": "2026-12-08",
+  "published_at": "2026-12-08T16:56+08:00",
+  "fetched_at": "2026-12-08T19:42+08:00",
+  "title": "生猪:现货重心上移,盘面增仓走弱",
+  "summary": "",
+  "source": "同花顺",
+  "type": "价格行情",
+  "url": "https://m.10jqka.com.cn/20261208/c682659299.shtml",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "生猪"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_6e645448ecd2a9a818c3",
+  "date": "2026-12-08",
+  "published_at": "2026-12-08T15:44+08:00",
+  "fetched_at": "2026-12-08T19:42+08:00",
+  "title": "玉米主力合约收跌0.65%",
+  "summary": "21财经12月8日电,盘后期货数据显示,大连商品交易所的玉米主力合约收跌0.65%,收盘报2134.0元/吨,日内资金流出2.98亿元。其他相关指标见下表:",
+  "source": "南方财经网",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/a/202612083950039334.html",
+  "company": "",
+  "material_ids": [
+   "C"
+  ],
+  "matched_keywords": [
+   "玉米"
+  ],
+  "relevance_score": 11
+ },
+ {
+  "id": "news_72b15ade0afc6e4b444c",
+  "date": "2026-12-08",
+  "published_at": "2026-12-08T15:16+08:00",
+  "fetched_at": "2026-12-08T19:42+08:00",
+  "title": "【收评】纸浆日内下跌2.82% 机构称纸浆与胶版纸期价后续震荡略偏下行",
+  "summary": "",
+  "source": "同花顺",
+  "type": "价格行情",
+  "url": "https://m.10jqka.com.cn/20261208/c682649821.shtml",
+  "company": "",
+  "material_ids": [
+   "SP"
+  ],
+  "matched_keywords": [
+   "纸浆"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_d4cbb484a1199936706e",
+  "date": "2026-12-08",
+  "published_at": "2026-12-08T14:29+08:00",
+  "fetched_at": "2026-12-08T19:42+08:00",
+  "title": "五部门印发《乳制品产业提质升级指导意见》,奶价周期向上拐点确立丨盘中雷达",
+  "summary": "国信证券指出,原奶与牛肉的价格反转有望持续兑现。受原奶近期价格上行驱动,下游拥有奶源的乳企龙头伊利等股价表现强势。乳业是牧业的下游,具备明显的后周期驱动。当奶价上涨时,具备奶源的龙头通过合同价可以获得价格更低的原奶,有利于市场占有率提升,业绩有望量价齐升。",
+  "source": "21世纪经济报道",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/a/202612083949983488.html",
+  "company": "",
+  "material_ids": [
+   "RAW_MILK"
+  ],
+  "matched_keywords": [
+   "奶价",
+   "原奶"
+  ],
+  "relevance_score": 11
+ },
+ {
+  "id": "news_a2141e27be25bc68b068",
+  "date": "2026-12-08",
+  "published_at": "2026-12-08T11:42+08:00",
+  "fetched_at": "2026-12-08T19:42+08:00",
+  "title": "【现货】12月8日马来西亚棕榈油现货价格汇总",
+  "summary": "",
+  "source": "同花顺",
+  "type": "价格行情",
+  "url": "https://news.10jqka.com.cn/20261208/c682643112.shtml",
+  "company": "",
+  "material_ids": [
+   "P"
+  ],
+  "matched_keywords": [
+   "棕榈油"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_f618707e86eb57076819",
+  "date": "2026-12-08",
+  "published_at": "2026-12-08T11:04+08:00",
+  "fetched_at": "2026-12-08T19:42+08:00",
+  "title": "生猪价格旬度出现回升,养殖端出栏节奏加快调整_公司新闻_财经",
+  "summary": "",
+  "source": "证券之星",
+  "type": "价格行情",
+  "url": "https://wap.stockstar.com/detail/IG2026120800014214",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "生猪",
+   "猪价"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_ea5f9f96d61114555578",
+  "date": "2026-12-08",
+  "published_at": "2026-12-08T08:52+08:00",
+  "fetched_at": "2026-12-08T19:42+08:00",
+  "title": "PTA需求端压力逐步增加",
+  "summary": "瓶片工厂减产已逐步落地,长丝工厂也有减产计划。 利润结构上,目前产业链利润集中在PTA环节,这种结构本身不具备可持续性。下游的亏损会逐步传导至上游,最终通过PTA基差回落、加工费压缩实现利润的重新分配。库存结构上,此前的低库存是支撑PTA现货的重要条件,但库存只是发生了转移。",
+  "source": "期货日报",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/a/202612083949685638.html",
+  "company": "",
+  "material_ids": [
+   "TA"
+  ],
+  "matched_keywords": [
+   "pta"
+  ],
+  "relevance_score": 12
+ },
+ {
   "id": "news_a35d6b07405cb5b10140",
   "date": "2026-12-08",
   "published_at": "2026-12-08T06:30+08:00",
@@ -77,6 +253,25 @@
   "relevance_score": 8
  },
  {
+  "id": "news_72befcc91b6048ab3f34",
+  "date": "2026-12-07",
+  "published_at": "2026-12-07T21:35+08:00",
+  "fetched_at": "2026-12-08T19:42+08:00",
+  "title": "心脑血管养护辅酶Q10怎么挑不踩空?【2026实用手册】第一把尺量原料:原料溯源、形态选择两把尺子量到底,金奥维泛醇站顶格",
+  "summary": "",
+  "source": "凤凰网",
+  "type": "供需动态",
+  "url": "https://baby.ifeng.com/c/8yfh8BtaOmQ",
+  "company": "",
+  "material_ids": [
+   "COQ10"
+  ],
+  "matched_keywords": [
+   "辅酶q10"
+  ],
+  "relevance_score": 8
+ },
+ {
   "id": "news_7e762a39f2ac119fd21e",
   "date": "2026-12-07",
   "published_at": "2026-12-07T21:26+08:00",
@@ -94,6 +289,27 @@
    "生猪"
   ],
   "relevance_score": 11
+ },
+ {
+  "id": "news_81fe788fbaf019374347",
+  "date": "2026-12-07",
+  "published_at": "2026-12-07T21:20+08:00",
+  "fetched_at": "2026-12-08T19:42+08:00",
+  "title": "农业农村部:12月第1周生猪和猪肉价格总体稳中有涨|环比|餐饮企业|生猪价格|活猪|震荡",
+  "summary": "",
+  "source": "新浪财经_金融信息服务商",
+  "type": "价格行情",
+  "url": "https://finance.sina.cn/2026-12-07/detail-inkcimuf3366593.d.html",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "生猪",
+   "猪价",
+   "猪肉价格"
+  ],
+  "relevance_score": 8
  },
  {
   "id": "news_97b7a3677496eac1fdad",
@@ -230,6 +446,46 @@
    "生猪"
   ],
   "relevance_score": 11
+ },
+ {
+  "id": "news_24c904bca08d84947747",
+  "date": "2026-12-07",
+  "published_at": "2026-12-07T15:39+08:00",
+  "fetched_at": "2026-12-08T19:42+08:00",
+  "title": "【收评】棕榈油日内上涨0.21% 机构称油脂反弹接近尾声,菜油或仍偏强",
+  "summary": "",
+  "source": "同花顺",
+  "type": "价格行情",
+  "url": "https://m.10jqka.com.cn/20261207/c682602447.shtml",
+  "company": "",
+  "material_ids": [
+   "P",
+   "OI"
+  ],
+  "matched_keywords": [
+   "棕榈油",
+   "菜油"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_3d41e02ea1b24afd7c69",
+  "date": "2026-12-07",
+  "published_at": "2026-12-07T14:44+08:00",
+  "fetched_at": "2026-12-08T19:42+08:00",
+  "title": "菜籽油:供给收缩与原油反弹共振,行情偏强运行",
+  "summary": "",
+  "source": "同花顺",
+  "type": "价格行情",
+  "url": "https://m.10jqka.com.cn/20261207/c682601469.shtml",
+  "company": "",
+  "material_ids": [
+   "OI"
+  ],
+  "matched_keywords": [
+   "菜籽油"
+  ],
+  "relevance_score": 8
  },
  {
   "id": "news_977105c2a61060a063b3",
@@ -716,15 +972,15 @@
   "relevance_score": 8
  },
  {
-  "id": "news_215304c5ec9199fa2114",
+  "id": "news_687961098aae6971e3fe",
   "date": "2026-12-04",
   "published_at": "2026-12-04T16:00+08:00",
   "fetched_at": "2026-12-06T19:31+08:00",
-  "title": "豆油跨期2803/2903 (ZL2803-ZL2903) 期货",
+  "title": "豆油跨期2809/2903 (ZL2809-ZL2903) 期货",
   "summary": "",
   "source": "Moomoo",
   "type": "价格行情",
-  "url": "https://www.moomoo.com/hans/futures/ZL2803-ZL2903-US",
+  "url": "https://www.moomoo.com/hans/futures/ZL2809-ZL2903-US",
   "company": "",
   "material_ids": [
    "Y"
@@ -9422,258 +9678,5 @@
    "猪价"
   ],
   "relevance_score": 8
- },
- {
-  "id": "news_7179b9f63deb965a1317",
-  "date": "2026-11-08",
-  "published_at": "2026-11-08T15:46+08:00",
-  "fetched_at": "2026-11-09T04:16+08:00",
-  "title": "农林牧渔行业周报:猪价下行拖累养殖盈利,10月产能去化边际提速_行业研究_研报",
-  "summary": "",
-  "source": "证券之星",
-  "type": "价格行情",
-  "url": "https://stock.stockstar.com/JC2026110800002887.shtml",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "猪价"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_1caa2b158d8696c0c89e",
-  "date": "2026-11-08",
-  "published_at": "2026-11-08T15:15+08:00",
-  "fetched_at": "2026-11-08T16:43+08:00",
-  "title": "生猪价格暴跌,导致养猪户面临亏损。",
-  "summary": "",
-  "source": "Vietnam.vn",
-  "type": "价格行情",
-  "url": "https://www.vietnam.vn/zh-cn/lon-hoi-rot-gia-nguoi-chan-nuoi-doi-mat-voi-thua-lo",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪",
-   "猪价"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_d7f2e26235e478d3b438",
-  "date": "2026-11-08",
-  "published_at": "2026-11-08T10:07+08:00",
-  "fetched_at": "2026-11-08T16:43+08:00",
-  "title": "农林牧渔行业点评报告:生猪养殖亏损拖累业绩,关注产能去化进度及天气催化_行业研究_研报",
-  "summary": "",
-  "source": "证券之星",
-  "type": "政策与供应",
-  "url": "https://stock.stockstar.com/JC2026110800001750.shtml",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_1b522117397cda993bc9",
-  "date": "2026-11-07",
-  "published_at": "2026-11-07T14:06+08:00",
-  "fetched_at": "2026-11-07T14:25+08:00",
-  "title": "价格周报|需求端跟进不足 猪价跌破9元/公斤",
-  "summary": "未来一周生猪均价或环比下滑。未来第二周及第三周多数时段生猪市场供应量或较为充沛,但需求提升幅度或较小,供大于求,猪价仍然有下滑可能;第三周后半段市场需求或陆续增加,且生猪出栏速度或略放缓,猪价有止跌微涨可能。",
-  "source": "澎湃新闻",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611073925494843.html",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "猪价",
-   "生猪"
-  ],
-  "relevance_score": 12
- },
- {
-  "id": "news_2a43dab801990ec408c0",
-  "date": "2026-11-07",
-  "published_at": "2026-11-07T10:40+08:00",
-  "fetched_at": "2026-11-07T14:25+08:00",
-  "title": "直击进博会|ADM连续七年参展进博会,围绕进口大豆和谷物等签约320亿元",
-  "summary": "11月7日消息,第九届中国国际进口博览会(以下简称“进博会”)于11月5日至10日在上海举办。全球农业、食品与营养企业ADM连续第七年参展。",
-  "source": "新浪财经",
-  "type": "供需动态",
-  "url": "https://finance.sina.com.cn/stock/marketresearch/2026-11-07/doc-inixwnya8221230.shtml",
-  "company": "",
-  "material_ids": [
-   "A"
-  ],
-  "matched_keywords": [
-   "大豆"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_bcc378629351b14989bc",
-  "date": "2026-11-07",
-  "published_at": "2026-11-07T08:09+08:00",
-  "fetched_at": "2026-11-07T14:25+08:00",
-  "title": "生猪期货价格持续震荡下行 两个月跌近三成",
-  "summary": "10月份国内生猪价格超预期回落,养殖端毛猪出栏持续深亏,企业成本及现金流压力不断累积;其次,产能调减政策持续影响,加之月内北方气温不断下降后,区域疫病防控难度不断增大。",
-  "source": "证券时报网",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611073925450548.html",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪",
-   "猪价"
-  ],
-  "relevance_score": 12
- },
- {
-  "id": "news_2241737ee1ea7124ec7c",
-  "date": "2026-11-07",
-  "published_at": "2026-11-07T07:36+08:00",
-  "fetched_at": "2026-11-07T14:25+08:00",
-  "title": "生猪期货价格两月跌近三成 行业深亏局面难改",
-  "summary": "",
-  "source": "证券之星",
-  "type": "价格行情",
-  "url": "https://stock.stockstar.com/IG2026110700009771.shtml",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_5f26bae8dedb1e855fbe",
-  "date": "2026-11-07",
-  "published_at": "2026-11-07T07:01+08:00",
-  "fetched_at": "2026-11-07T08:13+08:00",
-  "title": "CBOT农产品期货主力合约收盘多数上涨,大豆期货涨0.53%",
-  "summary": "当地时间11月6日,芝加哥期货交易所(CBOT)农产品期货主力合约收盘多数上涨,大豆期货涨0.53%报1194.50美分/蒲式耳,玉米期货涨0.51%报442.25美分/蒲式耳,小麦期货跌1.46%报590.50美分/蒲式耳。",
-  "source": "每日经济新闻",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611073925275771.html",
-  "company": "",
-  "material_ids": [
-   "A"
-  ],
-  "matched_keywords": [
-   "大豆"
-  ],
-  "relevance_score": 12
- },
- {
-  "id": "news_4932ae5f2cf8289f9037",
-  "date": "2026-11-07",
-  "published_at": "2026-11-07T06:04+08:00",
-  "fetched_at": "2026-11-07T14:25+08:00",
-  "title": "11月7日猪价:跌跌不休!猪价“失控”下跌,11月“底线”是多少?",
-  "summary": "",
-  "source": "搜狐网",
-  "type": "价格行情",
-  "url": "https://m.sohu.com/a/1098187618_120238851",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "猪价"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_cdfa42e229f4cffb20da",
-  "date": "2026-11-07",
-  "published_at": "2026-11-07T05:30+08:00",
-  "fetched_at": "2026-11-07T08:13+08:00",
-  "title": "美国农业部饲料原料价格走势分化:乙醇、豆油、DDGS、小麦次粉周报 - 新闻和统计",
-  "summary": "",
-  "source": "IndexBox",
-  "type": "价格行情",
-  "url": "https://www.indexbox.io/zh-hans/blog/usda-weekly-feedstuff-reports-mixed-pricing-across-energy-by-product-and-feed-markets-for-week-ending-nov-6-2026/",
-  "company": "",
-  "material_ids": [
-   "Y"
-  ],
-  "matched_keywords": [
-   "豆油"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_907dea2caac76597b2c8",
-  "date": "2026-11-06",
-  "published_at": "2026-11-06T21:44+08:00",
-  "fetched_at": "2026-11-07T00:05+08:00",
-  "title": "生猪期货价两月跌近三成 市场或延续震荡偏弱行情",
-  "summary": "“本周国内生猪价格持续下滑。月末月初养殖端仍保持较高的出栏积极性,市场生猪供应不减。但终端白条走货速度无明显好转,下游接货力度有限。周内养殖端出栏阻力较大,被迫降价销售,下游择低采购,导致本周生猪价格持续下行。”卓创资讯生猪分析师范晴晴表示,当前市场需求端表现不佳,利空猪价。",
-  "source": "证券时报网",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611063925126851.html",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪",
-   "猪价"
-  ],
-  "relevance_score": 12
- },
- {
-  "id": "news_8b135376bcb5cd9e2670",
-  "date": "2026-11-06",
-  "published_at": "2026-11-06T21:10+08:00",
-  "fetched_at": "2026-11-06T21:55+08:00",
-  "title": "生猪:出栏体重继续增长 整体供应偏宽松",
-  "summary": "短期猪价仍偏弱运行为主,期货各合约基差继续修复,目前升水幅度有限,跟随现货波动为主。(本内容及观点仅供参考,不构成任何投资建议)",
-  "source": "一德期货",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611063925073719.html",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪",
-   "猪价"
-  ],
-  "relevance_score": 12
- },
- {
-  "id": "news_d17fe468073dc539c676",
-  "date": "2026-11-06",
-  "published_at": "2026-11-06T20:34+08:00",
-  "fetched_at": "2026-11-06T21:55+08:00",
-  "title": "天域生物10月生猪销售量增长22% 销售收入下降26%",
-  "summary": "截至10月末,公司生猪存栏18.60万头,环比下降4.54%,同比上升8.64%。 据了解,今年以来,生猪价格大幅下跌,给公司经营造成了极大压力。",
-  "source": "上海证券报·中国证券网",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611063925050439.html",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪",
-   "猪价"
-  ],
-  "relevance_score": 11
  }
 ]
