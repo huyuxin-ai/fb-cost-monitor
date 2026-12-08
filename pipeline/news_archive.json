@@ -1,5 +1,82 @@
 [
  {
+  "id": "news_4c4faead7797e7ed62fe",
+  "date": "2026-12-09",
+  "published_at": "2026-12-09T02:45+08:00",
+  "fetched_at": "2026-12-09T04:40+08:00",
+  "title": "多空辩论更新:新五丰1.89亿种猪场投资与套保额度提至1亿,猪价下行分歧未改",
+  "summary": "",
+  "source": "证券之星",
+  "type": "价格行情",
+  "url": "https://stock.stockstar.com/RB2026120900001459.shtml",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "猪价"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_8309f87e01ff220775c6",
+  "date": "2026-12-09",
+  "published_at": "2026-12-09T02:10+08:00",
+  "fetched_at": "2026-12-09T04:40+08:00",
+  "title": "美国农业部早间生猪报告2026年12月8日:生猪采购量与价格 - 新闻和统计",
+  "summary": "",
+  "source": "IndexBox",
+  "type": "价格行情",
+  "url": "https://www.indexbox.io/zh-hans/blog/usda-daily-direct-morning-hog-report-for-december-8-2026-mixed-purchase-volumes/",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "生猪"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_4b2b57b7b02fb73f3617",
+  "date": "2026-12-08",
+  "published_at": "2026-12-08T19:39+08:00",
+  "fetched_at": "2026-12-09T04:40+08:00",
+  "title": "鱼油价格持续飙升,山姆MM鱼油单瓶涨了100元,多品类限购",
+  "summary": "不少消费者在社交平台表示:“单瓶价格直接涨了100元,涨价幅度难以接受”。对此,山姆客服回应称,商品价格会随市场价格的波动,有涨价、降价或者优惠等变化。 山姆在关于鱼油产品涨价的公告给出原因:受原料产地政策与厄尔尼诺现象影响,鱼油原料生产持续承压,成本上涨。",
+  "source": "蓝鲸新闻",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/a/202612083950238379.html",
+  "company": "",
+  "material_ids": [
+   "FISHOIL"
+  ],
+  "matched_keywords": [
+   "鱼油"
+  ],
+  "relevance_score": 12
+ },
+ {
+  "id": "news_6937f889240030d20981",
+  "date": "2026-12-08",
+  "published_at": "2026-12-08T19:37+08:00",
+  "fetched_at": "2026-12-09T04:40+08:00",
+  "title": "牧原股份生猪售价创年内新低",
+  "summary": "期货市场对明天猪价也具备较好预期。当前生猪期货各合约便呈现“近弱远强”的价格格局,部分远月合约更是超过12元/公斤。",
+  "source": "南方财经网",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/a/202612083950240464.html",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "生猪",
+   "猪价"
+  ],
+  "relevance_score": 11
+ },
+ {
   "id": "news_11d972e19c4acf2cdb66",
   "date": "2026-12-08",
   "published_at": "2026-12-08T19:16+08:00",
@@ -488,6 +565,25 @@
   "relevance_score": 8
  },
  {
+  "id": "news_99d5d10fb13c11379511",
+  "date": "2026-12-07",
+  "published_at": "2026-12-07T14:25+08:00",
+  "fetched_at": "2026-12-09T04:40+08:00",
+  "title": "下跌“如火如荼”!附:12月8日猪价",
+  "summary": "",
+  "source": "news.qq.com",
+  "type": "价格行情",
+  "url": "https://news.qq.com/rain/a/20261207A08HKJ00",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "猪价"
+  ],
+  "relevance_score": 8
+ },
+ {
   "id": "news_977105c2a61060a063b3",
   "date": "2026-12-07",
   "published_at": "2026-12-07T13:12+08:00",
@@ -953,34 +1049,15 @@
   "relevance_score": 12
  },
  {
-  "id": "news_cd60af89cc4b22f1b0df",
+  "id": "news_c9304706278ffed7edc5",
   "date": "2026-12-04",
   "published_at": "2026-12-04T16:00+08:00",
   "fetched_at": "2026-12-06T10:35+08:00",
-  "title": "豆油跨期2901/2905 (ZL2901-ZL2905) 期货",
+  "title": "豆油跨期2903/2905 (ZL2903-ZL2905) 期货",
   "summary": "",
   "source": "Moomoo",
   "type": "价格行情",
-  "url": "https://www.moomoo.com/hans/futures/ZL2901-ZL2905-US",
-  "company": "",
-  "material_ids": [
-   "Y"
-  ],
-  "matched_keywords": [
-   "豆油"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_687961098aae6971e3fe",
-  "date": "2026-12-04",
-  "published_at": "2026-12-04T16:00+08:00",
-  "fetched_at": "2026-12-06T19:31+08:00",
-  "title": "豆油跨期2809/2903 (ZL2809-ZL2903) 期货",
-  "summary": "",
-  "source": "Moomoo",
-  "type": "价格行情",
-  "url": "https://www.moomoo.com/hans/futures/ZL2809-ZL2903-US",
+  "url": "https://www.moomoo.com/hans/futures/ZL2903-ZL2905-US",
   "company": "",
   "material_ids": [
    "Y"
@@ -9599,83 +9676,6 @@
   ],
   "matched_keywords": [
    "棕榈油"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_0f42e900a0e62b5a88a0",
-  "date": "2026-11-09",
-  "published_at": "2026-11-09T16:43+08:00",
-  "fetched_at": "2026-11-09T22:14+08:00",
-  "title": "【现货】11月9日华东地区PTA现货价格上涨115元/吨",
-  "summary": "",
-  "source": "同花顺",
-  "type": "价格行情",
-  "url": "http://news.10jqka.com.cn/20261109/c681615222.shtml",
-  "company": "",
-  "material_ids": [
-   "TA"
-  ],
-  "matched_keywords": [
-   "pta"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_06a1810cecd0c79a31c4",
-  "date": "2026-11-09",
-  "published_at": "2026-11-09T11:03+08:00",
-  "fetched_at": "2026-11-09T13:28+08:00",
-  "title": "华泰期货:宏观扰动不止,原糖跌跌不休",
-  "summary": "来源:华泰期货 作者: 李馨 白糖观点 市场要闻与重要数据 期货方面,截止本周五,白糖2701合约收盘价5215元/吨,环比下跌48元/吨,跌幅0.91%。",
-  "source": "新浪财经",
-  "type": "价格行情",
-  "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-09/doc-iniyazee6649493.shtml",
-  "company": "",
-  "material_ids": [
-   "SR"
-  ],
-  "matched_keywords": [
-   "原糖",
-   "白糖"
-  ],
-  "relevance_score": 12
- },
- {
-  "id": "news_07b2a8d4010e8b72e4b5",
-  "date": "2026-11-09",
-  "published_at": "2026-11-09T10:57+08:00",
-  "fetched_at": "2026-11-09T13:28+08:00",
-  "title": "华泰期货:关注美农报告调整,豆粕价格宽幅震荡",
-  "summary": "来源:华泰期货 作者: 薛钧元 粕类市场要闻与重要数据 期货方面,上周末收盘豆粕2701合约3079元/吨,环比下跌104元/吨,跌幅3.27%;上周末收盘菜粕2701合约2200元/吨...",
-  "source": "新浪财经",
-  "type": "价格行情",
-  "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-09/doc-iniyazee6645023.shtml",
-  "company": "",
-  "material_ids": [
-   "M"
-  ],
-  "matched_keywords": [
-   "豆粕"
-  ],
-  "relevance_score": 12
- },
- {
-  "id": "news_befe3a7292462f314792",
-  "date": "2026-11-08",
-  "published_at": "2026-11-08T18:45+08:00",
-  "fetched_at": "2026-11-08T23:51+08:00",
-  "title": "农林牧渔行业周报:猪价下跌导致深亏,行业产能去化有望加速_行业研究_研报",
-  "summary": "",
-  "source": "证券之星",
-  "type": "价格行情",
-  "url": "https://stock.stockstar.com/JC2026110800007892.shtml",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "猪价"
   ],
   "relevance_score": 8
  }
