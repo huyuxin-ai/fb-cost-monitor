@@ -1,5 +1,43 @@
 [
  {
+  "id": "news_a35d6b07405cb5b10140",
+  "date": "2026-12-08",
+  "published_at": "2026-12-08T06:30+08:00",
+  "fetched_at": "2026-12-08T08:41+08:00",
+  "title": "12月8日猪价:跌翻天!猪价“惯性”下跌,跌了不起?",
+  "summary": "",
+  "source": "Sohu",
+  "type": "价格行情",
+  "url": "https://www.sohu.com/a/1111556438_120238851",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "猪价"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_9094f74c5bbbfb80a6d6",
+  "date": "2026-12-08",
+  "published_at": "2026-12-08T06:01+08:00",
+  "fetched_at": "2026-12-08T08:41+08:00",
+  "title": "Omega-3多不饱和脂肪酸市场展望至2035年:预防性健康需求支撑增长 - 新闻和统计",
+  "summary": "",
+  "source": "IndexBox",
+  "type": "供需动态",
+  "url": "https://www.indexbox.io/zh-hans/blog/omega-3-polyunsaturated-fatty-acids-pufas-market-forecast-to-2035-driven-by-preventive-health-demand/",
+  "company": "",
+  "material_ids": [
+   "FISHOIL"
+  ],
+  "matched_keywords": [
+   "omega-3"
+  ],
+  "relevance_score": 8
+ },
+ {
   "id": "news_b92397f51bd40be6fbf8",
   "date": "2026-12-08",
   "published_at": "2026-12-08T02:59+08:00",
@@ -381,6 +419,25 @@
   ],
   "matched_keywords": [
    "能繁母猪"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_6d80d8ff3346177f1fc0",
+  "date": "2026-12-06",
+  "published_at": "2026-12-06T16:00+08:00",
+  "fetched_at": "2026-12-08T08:41+08:00",
+  "title": "行业追踪|农业生猪养殖市场(11月30日-12月6日):猪料比价格环比小幅上涨",
+  "summary": "",
+  "source": "同花顺",
+  "type": "价格行情",
+  "url": "https://m.10jqka.com.cn/20261206/c682581564.shtml",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "生猪"
   ],
   "relevance_score": 8
  },
@@ -9618,62 +9675,5 @@
    "猪价"
   ],
   "relevance_score": 11
- },
- {
-  "id": "news_07b5ca1df5463c469bae",
-  "date": "2026-11-06",
-  "published_at": "2026-11-06T18:17+08:00",
-  "fetched_at": "2026-11-06T21:55+08:00",
-  "title": "3天2板万向德农:国内玉米种子行业整体处于去库存周期 市场呈现供大于求的态势",
-  "summary": "当前,国内玉米种子行业整体处于去库存周期,市场呈现供大于求的态势,行业竞争加剧导致玉米种子销售价格承压,公司玉米种子业务毛利率亦出现下滑。",
-  "source": "财联社",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611063924933756.html",
-  "company": "",
-  "material_ids": [
-   "C"
-  ],
-  "matched_keywords": [
-   "玉米"
-  ],
-  "relevance_score": 12
- },
- {
-  "id": "news_96b7db15a194e19482e6",
-  "date": "2026-11-06",
-  "published_at": "2026-11-06T15:41+08:00",
-  "fetched_at": "2026-11-06T21:55+08:00",
-  "title": "玉米主力合约收跌0.22%",
-  "summary": "南财智讯11月6日电,盘后期货数据显示,大连商品交易所的玉米主力合约收跌0.22%,收盘报2227.0元/吨,日内资金流出6526.49万元。其他相关指标见下表:",
-  "source": "南方财经网",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611063924814817.html",
-  "company": "",
-  "material_ids": [
-   "C"
-  ],
-  "matched_keywords": [
-   "玉米"
-  ],
-  "relevance_score": 11
- },
- {
-  "id": "news_647b0ca693b006011b72",
-  "date": "2026-11-06",
-  "published_at": "2026-11-06T10:29+08:00",
-  "fetched_at": "2026-11-06T13:42+08:00",
-  "title": "本周菜籽粕现货价格小幅下跌",
-  "summary": "本周,受ICE油菜籽期价下跌、CBOT大豆及豆粕走势偏弱等影响,国内菜籽粕期价整体呈震荡下行趋势,昨日资金回补意愿增加小幅反弹。11月5日,郑商所菜籽粕主力合约收盘报价2210元/吨,较前一交易日上涨42元/吨或1.94%,但较上周同期下跌20元/吨或0.90%。",
-  "source": "国家粮食和物资储备局",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611063924620271.html",
-  "company": "",
-  "material_ids": [
-   "RM"
-  ],
-  "matched_keywords": [
-   "菜籽粕"
-  ],
-  "relevance_score": 12
  }
 ]
