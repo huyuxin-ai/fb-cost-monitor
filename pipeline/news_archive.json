@@ -1,5 +1,120 @@
 [
  {
+  "id": "news_51492e191069e9cdf342",
+  "date": "2026-12-10",
+  "published_at": "2026-12-10T06:30+08:00",
+  "fetched_at": "2026-12-10T07:11+08:00",
+  "title": "油价罕见“大反转”!12月10日调价后全国92,95号汽油价格,猪价“降温”,滑坡下跌!",
+  "summary": "",
+  "source": "Sohu",
+  "type": "价格行情",
+  "url": "https://m.sohu.com/a/1112555289_120238851",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "猪价"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_5f0c1fe0eb1de9e20a80",
+  "date": "2026-12-10",
+  "published_at": "2026-12-10T06:17+08:00",
+  "fetched_at": "2026-12-10T07:11+08:00",
+  "title": "CBOT农产品期货主力合约收盘多数上涨,大豆期货涨0.51%",
+  "summary": "当地时间12月9日,芝加哥期货交易所(CBOT)农产品期货主力合约收盘多数上涨,大豆期货涨0.51%报1271.00美分/蒲式耳,玉米期货涨0.44%报455.50美分/蒲式耳,小麦期货跌2.29%报566.50美分/蒲式耳。",
+  "source": "每日经济新闻",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/a/202612103951626940.html",
+  "company": "",
+  "material_ids": [
+   "A"
+  ],
+  "matched_keywords": [
+   "大豆"
+  ],
+  "relevance_score": 12
+ },
+ {
+  "id": "news_1df23a1e8f7ce1a4c88e",
+  "date": "2026-12-09",
+  "published_at": "2026-12-09T19:02+08:00",
+  "fetched_at": "2026-12-10T07:11+08:00",
+  "title": "新华指数监测:永平核桃品类价格指数继续分化 核桃仁、干果、鲜果下行,青皮果持稳",
+  "summary": "",
+  "source": "中国金融信息网",
+  "type": "价格行情",
+  "url": "https://www.cnfin.com/dz-lb/detail/20261209/4506823_1.html",
+  "company": "",
+  "material_ids": [
+   "WALNUT"
+  ],
+  "matched_keywords": [
+   "核桃仁",
+   "核桃"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_25f9115c163faf4f3631",
+  "date": "2026-12-09",
+  "published_at": "2026-12-09T18:59+08:00",
+  "fetched_at": "2026-12-10T07:11+08:00",
+  "title": "Rabobank:乳蛋白需求上升,2027年原奶产量增速预计放缓",
+  "summary": "",
+  "source": "Dairynews.today",
+  "type": "供需动态",
+  "url": "https://dairynews.today/cn/news/rabobank_dairy_protein_demand_rises_as_milk_supply_growth_slows_into_2027_7471773.html",
+  "company": "",
+  "material_ids": [
+   "RAW_MILK"
+  ],
+  "matched_keywords": [
+   "原奶"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_b427af4dd91574ab2acc",
+  "date": "2026-12-09",
+  "published_at": "2026-12-09T17:37+08:00",
+  "fetched_at": "2026-12-10T07:11+08:00",
+  "title": "成本博弈供需,玉米淀粉现货市场价格不宜过分悲观_期市动态",
+  "summary": "",
+  "source": "中金在线",
+  "type": "价格行情",
+  "url": "http://futures.cnfol.com/qishidongtai/20261209/32442764.shtml",
+  "company": "",
+  "material_ids": [
+   "C"
+  ],
+  "matched_keywords": [
+   "玉米"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_5f04d0da3e2542d8c643",
+  "date": "2026-12-09",
+  "published_at": "2026-12-09T16:41+08:00",
+  "fetched_at": "2026-12-10T07:11+08:00",
+  "title": "单瓶涨价100元!山姆MM鱼油涨价近78%,多品牌均在调价与限购;全球鱼油供应紧张,原料价半年涨近8000美元/吨",
+  "summary": "",
+  "source": "Sohu",
+  "type": "价格行情",
+  "url": "https://m.sohu.com/a/1112481378_100126234",
+  "company": "",
+  "material_ids": [
+   "FISHOIL"
+  ],
+  "matched_keywords": [
+   "鱼油"
+  ],
+  "relevance_score": 8
+ },
+ {
   "id": "news_9d7493a127d51c18557d",
   "date": "2026-12-09",
   "published_at": "2026-12-09T14:52+08:00",
@@ -62,6 +177,26 @@
   "relevance_score": 12
  },
  {
+  "id": "news_7fd7e2df7a9b97458d60",
+  "date": "2026-12-09",
+  "published_at": "2026-12-09T11:01+08:00",
+  "fetched_at": "2026-12-10T07:11+08:00",
+  "title": "猪价持续下跌倒逼养殖模式转变,全市九成生猪出栏量来自代养户",
+  "summary": "",
+  "source": "阳江新闻网",
+  "type": "价格行情",
+  "url": "https://www.yjrb.com.cn/content/c358425.html",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "生猪",
+   "猪价"
+  ],
+  "relevance_score": 8
+ },
+ {
   "id": "news_808d020643581a68de37",
   "date": "2026-12-09",
   "published_at": "2026-12-09T10:14+08:00",
@@ -96,6 +231,25 @@
   ],
   "matched_keywords": [
    "玉米"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_e0c291e8f594d6fa8c79",
+  "date": "2026-12-09",
+  "published_at": "2026-12-09T10:04+08:00",
+  "fetched_at": "2026-12-10T07:11+08:00",
+  "title": "鱼油价格持续飙升,山姆MM鱼油单瓶涨了100元,多品类限购_蓝鲸财经_媒体广场_财经",
+  "summary": "",
+  "source": "证券之星",
+  "type": "价格行情",
+  "url": "https://wap.stockstar.com/detail/IG2026120900011372",
+  "company": "",
+  "material_ids": [
+   "FISHOIL"
+  ],
+  "matched_keywords": [
+   "鱼油"
   ],
   "relevance_score": 8
  },
@@ -9523,163 +9677,6 @@
   ],
   "matched_keywords": [
    "棕榈油"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_bf6b927371666aa8cbf9",
-  "date": "2026-11-10",
-  "published_at": "2026-11-10T10:03+08:00",
-  "fetched_at": "2026-11-10T14:32+08:00",
-  "title": "预计11月底油厂豆粕库存小幅升至140万吨左右",
-  "summary": "当前下游养殖行业亏损严重,饲料厂刚需采购为主,豆粕需求有限,预计月底库存小幅上升至140万吨左右,月环比小幅上升约5万吨,同比上升约20万吨。",
-  "source": "国家粮食和物资储备局",
-  "type": "供需动态",
-  "url": "https://finance.eastmoney.com/a/202611103927135976.html",
-  "company": "",
-  "material_ids": [
-   "M"
-  ],
-  "matched_keywords": [
-   "豆粕"
-  ],
-  "relevance_score": 12
- },
- {
-  "id": "news_2b3d8f9b5c86843a4b8f",
-  "date": "2026-11-10",
-  "published_at": "2026-11-10T09:54+08:00",
-  "fetched_at": "2026-11-10T14:32+08:00",
-  "title": "热点 | 上市猪企10月出栏分化 生猪盘面小幅高开",
-  "summary": "现货方面,据第一财经消息,进入11月,四季度传统消费旺季并未带来价格回暖,生猪价格下跌不止,11月9日的全国外三元生猪均价已回落至8.63元/公斤,创出年内及最近十年新低,养殖全行业深度亏损。",
-  "source": "东方财富研究中心",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611103927127436.html",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪",
-   "猪价"
-  ],
-  "relevance_score": 11
- },
- {
-  "id": "news_4044e73e7263160158d9",
-  "date": "2026-11-10",
-  "published_at": "2026-11-10T08:43+08:00",
-  "fetched_at": "2026-11-10T14:32+08:00",
-  "title": "农产品 | 进口大豆阶段性供应仍较充足 豆粕高库存继续限制反弹空间",
-  "summary": "3、巴西国家商品供应公司(Conab)预计巴西2025/26榨季产糖量为4,420万吨,同比增长0.1%;预计甘蔗乙醇产量同比下降6.9%至273.3亿升;预计甘蔗和玉米的乙醇总产量同比增长0.8%至375亿升。",
-  "source": "混沌天成期货",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611103926903830.html",
-  "company": "",
-  "material_ids": [
-   "M",
-   "A"
-  ],
-  "matched_keywords": [
-   "豆粕",
-   "大豆"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_e241400cd1b1cab13750",
-  "date": "2026-11-10",
-  "published_at": "2026-11-10T08:35+08:00",
-  "fetched_at": "2026-11-10T14:32+08:00",
-  "title": "农产品 | 印度和泰国新榨季大幅减产的可能性较大 原糖仍有向上空间",
-  "summary": "另一方面,USDA维持美国和巴西增产预估,蛋白粕价格或持续承压。 (分析师:杨泽元,交易咨询号:Z0019233) 玉米 【行情资讯】 (1)11月9日,玉米C2701合约开盘报2230元/吨,最终收于2237元/吨,较前一交易日上涨10元/吨,涨幅约0.45%。",
-  "source": "五矿期货",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611103926902396.html",
-  "company": "",
-  "material_ids": [
-   "SR"
-  ],
-  "matched_keywords": [
-   "原糖"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_49b3971172547f2152cf",
-  "date": "2026-11-10",
-  "published_at": "2026-11-10T06:49+08:00",
-  "fetched_at": "2026-11-10T07:31+08:00",
-  "title": "11月10日猪价:枯木逢春,猪价“倔强”上涨!接下来“超跌大涨”?",
-  "summary": "",
-  "source": "搜狐网",
-  "type": "价格行情",
-  "url": "https://m.sohu.com/a/1099283648_120238851",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "猪价"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_9c25327f04ad679a4ade",
-  "date": "2026-11-09",
-  "published_at": "2026-11-09T23:29+08:00",
-  "fetched_at": "2026-11-09T22:14+08:00",
-  "title": "商品猪出栏量下降 金新农10月生猪销量同比下降53.46% 销售收入下滑近八成",
-  "summary": "生猪销售收入为2985.26万元,同比下降78.96%,环比下降43.70%。 公告指出,生猪销售收入的下降主要是由于公司根据经营计划调整出栏,商品猪出栏量同比下降,同时仔猪和商品猪销售价格也同比下降。",
-  "source": "深圳商报·读创",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611093926601432.html",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪",
-   "仔猪"
-  ],
-  "relevance_score": 11
- },
- {
-  "id": "news_2ae8523d63a2fd0ab222",
-  "date": "2026-11-09",
-  "published_at": "2026-11-09T22:22+08:00",
-  "fetched_at": "2026-11-10T02:59+08:00",
-  "title": "猪价创10年新低 资金博弈周期拐点",
-  "summary": "进入11月,四季度传统消费旺季并未带来价格回暖,生猪价格下跌不止,11月9日的全国外三元生猪均价已回落至8.63元/公斤,创出年内及最近十年新低,养殖全行业深度亏损。",
-  "source": "第一财经",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611093926567660.html",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "猪价",
-   "生猪"
-  ],
-  "relevance_score": 11
- },
- {
-  "id": "news_0462e03a5a18cca96847",
-  "date": "2026-11-09",
-  "published_at": "2026-11-09T22:20+08:00",
-  "fetched_at": "2026-11-10T02:59+08:00",
-  "title": "美国农业部2026年11月9日生猪报告:采购量、价格与各州数据 - 新闻和统计",
-  "summary": "",
-  "source": "IndexBox",
-  "type": "价格行情",
-  "url": "https://www.indexbox.io/zh-hans/blog/usda-daily-direct-prior-day-hog-report-mixed-purchase-volumes-on-november-9-2026/",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪"
   ],
   "relevance_score": 8
  }
