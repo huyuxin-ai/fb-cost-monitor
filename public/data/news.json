@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T07:16+08:00",
+ "updated_at": "2026-12-09T15:49+08:00",
  "refresh_minutes": 30,
  "item_count": 200,
  "source_counts": {
@@ -9,7 +9,7 @@
   "IndexBox": 11,
   "KLSE Screener": 1,
   "Moomoo": 9,
-  "Sohu": 13,
+  "Sohu": 12,
   "news.qq.com": 1,
   "七禾网": 1,
   "上海中期期货": 2,
@@ -28,27 +28,32 @@
   "五矿期货": 1,
   "农业农村部": 2,
   "凤凰网": 2,
+  "创业邦": 1,
   "南方财经网": 15,
+  "南方都市报": 1,
   "同花顺": 14,
-  "同花顺财经": 15,
+  "同花顺财经": 14,
   "国家粮食和物资储备局": 1,
+  "央视财经": 1,
+  "安粮期货": 1,
   "新京报": 1,
   "新华财经": 3,
   "新浪网": 2,
   "新浪财经": 24,
   "新浪财经_金融信息服务商": 7,
-  "期货日报": 6,
+  "期货日报": 5,
   "正信期货": 1,
   "每日印尼": 1,
   "每日经济新闻": 6,
+  "永安期货": 1,
   "深圳商报·读创": 1,
   "澎湃新闻": 1,
   "瑞达期货": 1,
   "申银万国期货": 1,
   "界面新闻": 1,
-  "第一财经": 3,
+  "第一财经": 2,
   "经济参考网": 1,
-  "腾讯新闻": 6,
+  "腾讯新闻": 5,
   "蓝鲸新闻": 1,
   "证券之星": 12,
   "证券时报": 2,
@@ -59,21 +64,102 @@
  },
  "items": [
   {
-   "id": "news_b9e26eb02039da5ac1fe",
+   "id": "news_9d7493a127d51c18557d",
    "date": "2026-12-09",
-   "published_at": "2026-12-09T06:45+08:00",
-   "fetched_at": "2026-12-09T07:16+08:00",
-   "title": "12月9日猪价:跌猛了!猪价“失控”下跌,发生了啥?",
-   "summary": "",
-   "source": "Sohu",
+   "published_at": "2026-12-09T14:52+08:00",
+   "fetched_at": "2026-12-09T15:49+08:00",
+   "title": "猪肉价格连涨三周!专家:供应充足,不具备大幅上涨支撑",
+   "summary": "据农业农村部监测,11月份全国生猪平均价格为每公斤10.03元,比10月份下降6.9%;全国猪肉平均价格为每公斤19.95元,比10月份下降3.5%。但从11月中旬开始,全国生猪价格回升,猪肉价格企稳反弹,近期已连续三周上涨。",
+   "source": "央视财经",
    "type": "价格行情",
-   "url": "https://m.sohu.com/a/1112047963_120238851",
+   "url": "https://finance.eastmoney.com/a/202612093951086344.html",
    "company": "",
    "material_ids": [
     "LH"
    ],
    "matched_keywords": [
+    "猪肉价格",
+    "生猪",
     "猪价"
+   ],
+   "relevance_score": 12
+  },
+  {
+   "id": "news_ec29909da43cf7a1c26d",
+   "date": "2026-12-09",
+   "published_at": "2026-12-09T13:12+08:00",
+   "fetched_at": "2026-12-09T15:49+08:00",
+   "title": "牧原股份:公司2026年11月的生猪养殖完全成本在11.4元/kg左右",
+   "summary": "",
+   "source": "Sohu",
+   "type": "供需动态",
+   "url": "https://m.sohu.com/a/1112367509_121157270",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "生猪"
+   ],
+   "relevance_score": 8
+  },
+  {
+   "id": "news_34bcf34b0e23c45e1d08",
+   "date": "2026-12-09",
+   "published_at": "2026-12-09T12:03+08:00",
+   "fetched_at": "2026-12-09T15:49+08:00",
+   "title": "厄尔尼诺影响原料产地秘鲁鳀鱼捕捞,山姆MM鱼油一瓶涨百元",
+   "summary": "研判 价格回落仍需看产季 行业此前已经历过鱼油原材料上涨。据了解,受秘鲁鱼油产量与品质下降影响,高纯度粗制鱼油平均价格从2023 年初的5200美元/吨飙升至2023年末的1.2万美元/吨。随后,秘鲁渔业生产逐渐复苏,2024年11月回归正常水平。",
+   "source": "南方都市报",
+   "type": "价格行情",
+   "url": "https://finance.eastmoney.com/a/202612093951025371.html",
+   "company": "",
+   "material_ids": [
+    "ANCHOVY",
+    "FISHOIL"
+   ],
+   "matched_keywords": [
+    "鳀鱼",
+    "秘鲁鳀鱼",
+    "鱼油"
+   ],
+   "relevance_score": 12
+  },
+  {
+   "id": "news_808d020643581a68de37",
+   "date": "2026-12-09",
+   "published_at": "2026-12-09T10:14+08:00",
+   "fetched_at": "2026-12-09T15:49+08:00",
+   "title": "农产品 | 生猪短期供应再偏松 继续关注库存变化以及资金情绪选择",
+   "summary": "生猪 【价格】12月08日涌益跟踪全国外三元生猪均价9.45元/公斤,较上一日下跌0.09元/公斤,河南均价9.30元/公斤(-0.08),四川均价10.24元/公斤(-0.19),江苏均价9.41元/公斤(-0.03);期货市场,12月08日总持仓561157手(+11210",
+   "source": "永安期货",
+   "type": "价格行情",
+   "url": "https://finance.eastmoney.com/a/202612093950972283.html",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "生猪"
+   ],
+   "relevance_score": 12
+  },
+  {
+   "id": "news_08e8c27988d694ac0f4a",
+   "date": "2026-12-09",
+   "published_at": "2026-12-09T10:07+08:00",
+   "fetched_at": "2026-12-09T15:49+08:00",
+   "title": "农产品 | 种植成本构成底部支撑 玉米深跌空间有限",
+   "summary": "生猪 现货市场:全国外三元9.39元/公斤,较昨日下跌0.08元/公斤;河南外三元9.32元/公斤,较昨日下跌0.03元/公斤。跌幅收窄,产销区延续偏弱。 市场分析:供应端方面,现货延续回调,但全国与河南跌幅均较昨日明显收窄,猪价跌至低位后养殖端惜售情绪有所抬头。",
+   "source": "安粮期货",
+   "type": "价格行情",
+   "url": "https://finance.eastmoney.com/a/202612093950967583.html",
+   "company": "",
+   "material_ids": [
+    "C"
+   ],
+   "matched_keywords": [
+    "玉米"
    ],
    "relevance_score": 8
   },
@@ -95,6 +181,26 @@
     "大豆"
    ],
    "relevance_score": 12
+  },
+  {
+   "id": "news_ec7896e8f7b3cdb6af81",
+   "date": "2026-12-09",
+   "published_at": "2026-12-09T03:52+08:00",
+   "fetched_at": "2026-12-09T15:49+08:00",
+   "title": "生猪价格旬度出现回升,养殖端出栏节奏加快调整",
+   "summary": "",
+   "source": "创业邦",
+   "type": "价格行情",
+   "url": "https://m.cyzone.cn/article/856592.html",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "生猪",
+    "猪价"
+   ],
+   "relevance_score": 8
   },
   {
    "id": "news_4c4faead7797e7ed62fe",
@@ -3820,103 +3926,6 @@
     "猪价"
    ],
    "relevance_score": 8
-  },
-  {
-   "id": "news_0a25fd0f84aba2174010",
-   "date": "2026-11-26",
-   "published_at": "2026-11-26T15:11+08:00",
-   "fetched_at": "2026-11-26T23:37+08:00",
-   "title": "行情大变,猪价下跌“猛抬头”!附:11月27日猪价",
-   "summary": "",
-   "source": "Sohu",
-   "type": "价格行情",
-   "url": "https://m.sohu.com/a/1106711166_120238851",
-   "company": "",
-   "material_ids": [
-    "LH"
-   ],
-   "matched_keywords": [
-    "猪价"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_12b340d7cbd274438d4a",
-   "date": "2026-11-26",
-   "published_at": "2026-11-26T14:37+08:00",
-   "fetched_at": "2026-11-26T23:37+08:00",
-   "title": "光大期货:现货猪价企稳 生猪期价弱势整理",
-   "summary": "",
-   "source": "第一财经",
-   "type": "价格行情",
-   "url": "https://www.yicai.com/video/103455319.html",
-   "company": "",
-   "material_ids": [
-    "LH"
-   ],
-   "matched_keywords": [
-    "生猪",
-    "猪价"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_db2be86ee217ff0f7882",
-   "date": "2026-11-26",
-   "published_at": "2026-11-26T13:25+08:00",
-   "fetched_at": "2026-11-27T08:23+08:00",
-   "title": "猪价冲上9块8!一头猪却亏384元,这波反弹到底谁在点火?",
-   "summary": "",
-   "source": "腾讯新闻",
-   "type": "价格行情",
-   "url": "https://news.qq.com/rain/a/20261126A093TW00",
-   "company": "",
-   "material_ids": [
-    "LH"
-   ],
-   "matched_keywords": [
-    "猪价"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_6d5e15d9b91db3af568d",
-   "date": "2026-11-26",
-   "published_at": "2026-11-26T11:46+08:00",
-   "fetched_at": "2026-11-26T13:18+08:00",
-   "title": "【现货】11月26日马来西亚棕榈油现货价格汇总",
-   "summary": "",
-   "source": "同花顺财经",
-   "type": "价格行情",
-   "url": "https://news.10jqka.com.cn/20261126/c682236920.shtml",
-   "company": "",
-   "material_ids": [
-    "P"
-   ],
-   "matched_keywords": [
-    "棕榈油"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_3587ba853e9c493b0502",
-   "date": "2026-11-26",
-   "published_at": "2026-11-26T10:00+08:00",
-   "fetched_at": "2026-11-26T13:18+08:00",
-   "title": "生猪行情暂以反弹看待 后续重点关注现货价格走势",
-   "summary": "接下来交易者可关注两种可能:一是当前生猪价格已经处于底部,春节前猪价持续反弹,春节后经历较长时间调整后再度开启主升浪;二是春节前后生猪价格再创新低,随后进入周期上涨阶段。 需要注意的是,上述两种可能的价格走势均建立在一定的条件之上。",
-   "source": "期货日报",
-   "type": "价格行情",
-   "url": "https://finance.eastmoney.com/a/202611263940421878.html",
-   "company": "",
-   "material_ids": [
-    "LH"
-   ],
-   "matched_keywords": [
-    "生猪",
-    "猪价"
-   ],
-   "relevance_score": 12
   }
  ]
 }
