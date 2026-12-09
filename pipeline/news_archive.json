@@ -273,6 +273,25 @@
   "relevance_score": 12
  },
  {
+  "id": "news_58488924f20b37ae02f7",
+  "date": "2026-12-09",
+  "published_at": "2026-12-09T04:50+08:00",
+  "fetched_at": "2026-12-10T07:34+08:00",
+  "title": "12月9日猪价:跌猛了!猪价“失控”下跌,发生了啥?",
+  "summary": "",
+  "source": "腾讯新闻",
+  "type": "价格行情",
+  "url": "https://news.qq.com/rain/a/20261208A0DZL000",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "猪价"
+  ],
+  "relevance_score": 8
+ },
+ {
   "id": "news_ec7896e8f7b3cdb6af81",
   "date": "2026-12-09",
   "published_at": "2026-12-09T03:52+08:00",
@@ -758,6 +777,25 @@
    "猪价"
   ],
   "relevance_score": 11
+ },
+ {
+  "id": "news_959c4e87b05ed26c9a5f",
+  "date": "2026-12-07",
+  "published_at": "2026-12-07T16:00+08:00",
+  "fetched_at": "2026-12-10T07:34+08:00",
+  "title": "【现货】12月7日全国生猪现货价格汇总",
+  "summary": "",
+  "source": "同花顺",
+  "type": "价格行情",
+  "url": "https://news.10jqka.com.cn/20261207/c682584972.shtml",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "生猪"
+  ],
+  "relevance_score": 8
  },
  {
   "id": "news_2d16ef8f7eb726e03192",
@@ -9633,44 +9671,6 @@
   "source": "中金在线",
   "type": "价格行情",
   "url": "http://futures.cnfol.com/qishidongtai/20261110/32419951.shtml",
-  "company": "",
-  "material_ids": [
-   "P"
-  ],
-  "matched_keywords": [
-   "棕榈油"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_4e399ec1111483fbba81",
-  "date": "2026-11-10",
-  "published_at": "2026-11-10T13:25+08:00",
-  "fetched_at": "2026-11-10T14:32+08:00",
-  "title": "【市场聚焦】生猪:近期的关注点",
-  "summary": "来源:中粮期货研究中心 供应压力仍未解决 从三方数据披露的出栏计划来看,11月集团企业计划出栏继续增量,从数据来看仍然利空。",
-  "source": "新浪财经",
-  "type": "价格行情",
-  "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-10/doc-iniyfqsy5944431.shtml",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_e0939909f3fe7ffb9e98",
-  "date": "2026-11-10",
-  "published_at": "2026-11-10T11:43+08:00",
-  "fetched_at": "2026-11-10T14:32+08:00",
-  "title": "【现货】11月10日马来西亚棕榈油现货价格汇总",
-  "summary": "",
-  "source": "同花顺",
-  "type": "价格行情",
-  "url": "https://news.10jqka.com.cn/20261110/c681645223.shtml",
   "company": "",
   "material_ids": [
    "P"
