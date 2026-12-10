@@ -1,20 +1,329 @@
 [
  {
-  "id": "news_51492e191069e9cdf342",
+  "id": "news_94b2a71990ea072e5f14",
   "date": "2026-12-10",
-  "published_at": "2026-12-10T06:30+08:00",
-  "fetched_at": "2026-12-10T07:11+08:00",
-  "title": "油价罕见“大反转”!12月10日调价后全国92,95号汽油价格,猪价“降温”,滑坡下跌!",
+  "published_at": "2026-12-10T18:40+08:00",
+  "fetched_at": "2026-12-10T19:26+08:00",
+  "title": "每日猪讯12.10(供给宽松,挺价乏力,猪价低位弱势续跌。)",
   "summary": "",
   "source": "Sohu",
-  "type": "价格行情",
-  "url": "https://m.sohu.com/a/1112555289_120238851",
+  "type": "供需动态",
+  "url": "https://m.sohu.com/a/1113028588_122014422",
   "company": "",
   "material_ids": [
    "LH"
   ],
   "matched_keywords": [
    "猪价"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_19f22f759f849612f4f9",
+  "date": "2026-12-10",
+  "published_at": "2026-12-10T18:35+08:00",
+  "fetched_at": "2026-12-10T19:26+08:00",
+  "title": "商品日报(12月10日):多晶硅大幅反弹 棕榈油涨超3%",
+  "summary": "一方面,市场对马棕油12月开始去库的预期有所增加,SPPOMA高频产量数据显示12月上旬继续减产10%,市场期待近期马棕油性价比的改善能支撑出口需求。另一方面,明年斋月在2月上旬开始,市场后期存在节前备货预期。",
+  "source": "新华财经",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/a/202612103952438155.html",
+  "company": "",
+  "material_ids": [
+   "P"
+  ],
+  "matched_keywords": [
+   "棕榈油",
+   "棕油",
+   "马棕油"
+  ],
+  "relevance_score": 12
+ },
+ {
+  "id": "news_1283a09e99b7dd0bd6e9",
+  "date": "2026-12-10",
+  "published_at": "2026-12-10T18:25+08:00",
+  "fetched_at": "2026-12-10T19:26+08:00",
+  "title": "猪价跌破成本线 产能去化为何仍难兑现拐点",
+  "summary": "",
+  "source": "同花顺财经",
+  "type": "供需动态",
+  "url": "http://news.10jqka.com.cn/20261210/c682758450.shtml",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "猪价"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_9b2baa4d5a7539099cd1",
+  "date": "2026-12-10",
+  "published_at": "2026-12-10T18:02+08:00",
+  "fetched_at": "2026-12-10T19:26+08:00",
+  "title": "山姆MM鱼油涨价近八成 原料成本压力正传导至消费者",
+  "summary": "图:多个品牌微博、微信、小红书截图 IFFO国际海洋原料机构指出,2026年前几个月,原材料(鱼粉和鱼油)供应受到限制,尤其是在全球主要供应国秘鲁;该国约占全球产量的20%。",
+  "source": "财联社",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/a/202612103952422191.html",
+  "company": "",
+  "material_ids": [
+   "FISHOIL"
+  ],
+  "matched_keywords": [
+   "鱼油"
+  ],
+  "relevance_score": 12
+ },
+ {
+  "id": "news_2fcdd0cb4fd3fc900c7c",
+  "date": "2026-12-10",
+  "published_at": "2026-12-10T17:39+08:00",
+  "fetched_at": "2026-12-10T19:26+08:00",
+  "title": "鱼油突然涨价!最高涨幅近80%!",
+  "summary": "",
+  "source": "温州新闻网",
+  "type": "价格行情",
+  "url": "https://www.66wz.com/wendu/system/2026/12/10/105887373.shtml",
+  "company": "",
+  "material_ids": [
+   "FISHOIL"
+  ],
+  "matched_keywords": [
+   "鱼油"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_0b15cdd9f16e5617dca2",
+  "date": "2026-12-10",
+  "published_at": "2026-12-10T17:25+08:00",
+  "fetched_at": "2026-12-10T19:26+08:00",
+  "title": "李纪恒率全国人大农业农村委调研组围绕生猪产业高质量发展与气象法修订相关情况到海南开展专题调研",
+  "summary": "调研组肯定了海南省生猪产能近年保持在国家划定的合理区间内,合理平抑了生猪市场价格波动;气象法治保障体系持续完善,为开展防汛抗旱、科学应对各类灾害、扎实做好民生兜底服务筑牢了制度屏障。",
+  "source": "界面新闻",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/a/202612103952390873.html",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "生猪"
+  ],
+  "relevance_score": 11
+ },
+ {
+  "id": "news_91e80aaf9116ddd16516",
+  "date": "2026-12-10",
+  "published_at": "2026-12-10T16:28+08:00",
+  "fetched_at": "2026-12-10T19:26+08:00",
+  "title": "山姆鱼油大幅涨价近80%",
+  "summary": "山姆发布公告称,受原料产地政策与厄尔尼诺现象影响,鱼油原料生产持续承压,成本上涨。 今年以来,受厄尔尼诺现象影响,秘鲁鱼油原料市场正面临持续减产与供应紧张。多家研报数据显示,鱼油原料价格从5月的4100美元/吨,到11月超过12000美元/吨,半年多时间内加速上行。",
+  "source": "21世纪经济报道",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/a/202612103952337883.html",
+  "company": "",
+  "material_ids": [
+   "FISHOIL"
+  ],
+  "matched_keywords": [
+   "鱼油"
+  ],
+  "relevance_score": 12
+ },
+ {
+  "id": "news_334387ec16e768ad6a97",
+  "date": "2026-12-10",
+  "published_at": "2026-12-10T16:28+08:00",
+  "fetched_at": "2026-12-10T19:26+08:00",
+  "title": "11月猪价低位运行!新五丰商品猪报价刷新年内第二低点:行业低价潮延续,多家头部猪企销售收入同步下滑,年末消费旺季或带来短期托底",
+  "summary": "从多家上市猪企11月销售数据和行业公开信息来看,近期生猪价格整体呈现低位偏弱、同比大幅下行、环比继续回落,月内先探底后小幅修复的特征。",
+  "source": "深圳商报·读创",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/a/202612103952339981.html",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "猪价",
+   "生猪"
+  ],
+  "relevance_score": 12
+ },
+ {
+  "id": "news_9bc26a67cd45ba16cd73",
+  "date": "2026-12-10",
+  "published_at": "2026-12-10T15:43+08:00",
+  "fetched_at": "2026-12-10T19:26+08:00",
+  "title": "生猪主力合约收涨0.28%",
+  "summary": "21财经12月10日电,盘后期货数据显示,大连商品交易所的生猪主力合约收涨0.28%,收盘报9020.0元/吨,日内资金流出2.37亿元。其他相关指标见下表:",
+  "source": "南方财经网",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/a/202612103952290452.html",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "生猪"
+  ],
+  "relevance_score": 11
+ },
+ {
+  "id": "news_9332ecab7947a9e2c583",
+  "date": "2026-12-10",
+  "published_at": "2026-12-10T15:43+08:00",
+  "fetched_at": "2026-12-10T19:26+08:00",
+  "title": "玉米主力合约收涨0.94%",
+  "summary": "21财经12月10日电,盘后期货数据显示,大连商品交易所的玉米主力合约收涨0.94%,收盘报2148.0元/吨,日内资金流入2.11亿元。其他相关指标见下表:",
+  "source": "南方财经网",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/a/202612103952292154.html",
+  "company": "",
+  "material_ids": [
+   "C"
+  ],
+  "matched_keywords": [
+   "玉米"
+  ],
+  "relevance_score": 11
+ },
+ {
+  "id": "news_518d3b3ad5ec3599b9a9",
+  "date": "2026-12-10",
+  "published_at": "2026-12-10T15:21+08:00",
+  "fetched_at": "2026-12-10T19:26+08:00",
+  "title": "爱尔兰奶价平均每升44欧分,生产成本较2021年上涨约40%",
+  "summary": "",
+  "source": "DairyNews.today",
+  "type": "价格行情",
+  "url": "https://dairynews.today/cn/news/irish_dairy_milk_averages_44_cents_litre_production_costs_rise_about_40_since_2021_7595986.html",
+  "company": "",
+  "material_ids": [
+   "RAW_MILK"
+  ],
+  "matched_keywords": [
+   "奶价"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_a3ceb456e0c5984b7afd",
+  "date": "2026-12-10",
+  "published_at": "2026-12-10T14:42+08:00",
+  "fetched_at": "2026-12-10T19:26+08:00",
+  "title": "养殖业概念盘中走强,机构看好看好生猪养殖龙头周期反转机会丨异动情报",
+  "summary": "国信证券研报指出,2026年养殖业肉牛大周期或迎拐点,预计四季度进口量显著收缩,成为国内牛肉价格重要催化因素;深亏驱动下供给出清力度加大,级别或接近2019年猪周期;原奶周期底部已确认,2026年6月以来散奶价格同比明显回升,奶牛存栏较前期高点累计下降近11%,预计2026年底原奶产量将迎来供给收缩拐点",
+  "source": "21世纪经济报道",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/a/202612103952237746.html",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "生猪"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_54119eb398b796948633",
+  "date": "2026-12-10",
+  "published_at": "2026-12-10T14:27+08:00",
+  "fetched_at": "2026-12-10T19:26+08:00",
+  "title": "供给减量不彻底、需求增量未至生猪主力能否稳住9000元/吨?_公司新闻",
+  "summary": "",
+  "source": "证券之星",
+  "type": "供需动态",
+  "url": "https://stock.stockstar.com/IG2026121000022272.shtml",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "生猪"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_693b98c469dc70329719",
+  "date": "2026-12-10",
+  "published_at": "2026-12-10T11:56+08:00",
+  "fetched_at": "2026-12-10T19:26+08:00",
+  "title": "菜油价一枝独秀,豆油偏弱震荡",
+  "summary": "",
+  "source": "导油网",
+  "type": "价格行情",
+  "url": "https://www.oilcn.com/article/2026/12/12_99691.html?k=MTc5Njg3MTYwMA%3D%3D&page=1",
+  "company": "",
+  "material_ids": [
+   "Y",
+   "OI"
+  ],
+  "matched_keywords": [
+   "豆油",
+   "菜油"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_b907edf1c0025e0fbd44",
+  "date": "2026-12-10",
+  "published_at": "2026-12-10T11:40+08:00",
+  "fetched_at": "2026-12-10T19:26+08:00",
+  "title": "【现货】12月10日马来西亚棕榈油现货价格汇总",
+  "summary": "",
+  "source": "同花顺财经",
+  "type": "价格行情",
+  "url": "https://news.10jqka.com.cn/20261210/c682735458.shtml",
+  "company": "",
+  "material_ids": [
+   "P"
+  ],
+  "matched_keywords": [
+   "棕榈油"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_159612536bed6607dc5e",
+  "date": "2026-12-10",
+  "published_at": "2026-12-10T09:38+08:00",
+  "fetched_at": "2026-12-10T19:26+08:00",
+  "title": "农产品 | 生猪供需面压制 偏弱震荡思路",
+  "summary": "现货方面,据汇易网,南北港口玉米价格偏弱运行,东北、华北玉米价格表现偏弱;北方玉米散船新粮15%水分集港2145-2165元/吨,较昨日下跌5元,广东蛇口散船2290-2310元/吨,较昨日持平,集装箱玉米成交2330-2340元/吨;广东散船基差报价12月-1月C2701+165",
+  "source": "国信期货",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/a/202612103952090115.html",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "生猪"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_2ae7bb1a92be4f8d08bf",
+  "date": "2026-12-10",
+  "published_at": "2026-12-10T07:23+08:00",
+  "fetched_at": "2026-12-10T19:26+08:00",
+  "title": "需求受比价关系制约 棕榈油“近弱远强”格局延续",
+  "summary": "",
+  "source": "新浪财经",
+  "type": "供需动态",
+  "url": "https://finance.sina.com.cn/money/bond/2026-12-10/doc-inkcqznu6469430.shtml",
+  "company": "",
+  "material_ids": [
+   "P"
+  ],
+  "matched_keywords": [
+   "棕榈油"
   ],
   "relevance_score": 8
  },
@@ -36,6 +345,25 @@
    "大豆"
   ],
   "relevance_score": 12
+ },
+ {
+  "id": "news_961d94aca67ed37ca66c",
+  "date": "2026-12-10",
+  "published_at": "2026-12-10T05:30+08:00",
+  "fetched_at": "2026-12-10T19:26+08:00",
+  "title": "12月10日猪价:一片绿!猪价下跌“无休止”,旺季不旺?",
+  "summary": "",
+  "source": "QQ News",
+  "type": "价格行情",
+  "url": "https://news.qq.com/rain/a/20261209A0FJFN00",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "猪价"
+  ],
+  "relevance_score": 8
  },
  {
   "id": "news_1df23a1e8f7ce1a4c88e",
@@ -244,6 +572,25 @@
   "source": "证券之星",
   "type": "价格行情",
   "url": "https://wap.stockstar.com/detail/IG2026120900011372",
+  "company": "",
+  "material_ids": [
+   "FISHOIL"
+  ],
+  "matched_keywords": [
+   "鱼油"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_3e3908b2d6d966562231",
+  "date": "2026-12-09",
+  "published_at": "2026-12-09T07:56+08:00",
+  "fetched_at": "2026-12-10T19:26+08:00",
+  "title": "山姆MM鱼油涨价近八成 原料成本压力正传导至消费者",
+  "summary": "",
+  "source": "财联社",
+  "type": "价格行情",
+  "url": "https://www.cls.cn/detail/2558768",
   "company": "",
   "material_ids": [
    "FISHOIL"
@@ -9321,356 +9668,6 @@
   "source": "同花顺",
   "type": "价格行情",
   "url": "https://news.10jqka.com.cn/20261111/c681692184.shtml",
-  "company": "",
-  "material_ids": [
-   "P"
-  ],
-  "matched_keywords": [
-   "棕榈油"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_e617e5948887490f4886",
-  "date": "2026-11-11",
-  "published_at": "2026-11-11T11:33+08:00",
-  "fetched_at": "2026-11-11T16:08+08:00",
-  "title": "从单一依赖到多元协同!挪威阿克海洋生物登陆进博会,解锁Omega-3供应抗风险新答案",
-  "summary": "",
-  "source": "母婴行业观察",
-  "type": "供需动态",
-  "url": "http://www.myguancha.com/post/27979.html",
-  "company": "",
-  "material_ids": [
-   "FISHOIL"
-  ],
-  "matched_keywords": [
-   "omega-3"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_cd94844b894e09c14a73",
-  "date": "2026-11-11",
-  "published_at": "2026-11-11T11:09+08:00",
-  "fetched_at": "2026-11-11T16:08+08:00",
-  "title": "本周国内豆粕现货报价下跌",
-  "summary": "本周国内豆粕市场供需宽松格局延续,下游采购积极性不高,加上国际大豆价格下跌、成本支撑减弱,现货报价下跌。",
-  "source": "国家粮食和物资储备局",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611113928247247.html",
-  "company": "",
-  "material_ids": [
-   "M"
-  ],
-  "matched_keywords": [
-   "豆粕"
-  ],
-  "relevance_score": 12
- },
- {
-  "id": "news_1d338e8d0ed2ca8366d7",
-  "date": "2026-11-11",
-  "published_at": "2026-11-11T09:51+08:00",
-  "fetched_at": "2026-11-12T00:26+08:00",
-  "title": "Mysteel解读:2026年11月份世界玉米供需情况分析",
-  "summary": "",
-  "source": "钢铁网",
-  "type": "供需动态",
-  "url": "https://news.mysteel.com/a/26111109/B7002DFF2E3C5547.html",
-  "company": "",
-  "material_ids": [
-   "C"
-  ],
-  "matched_keywords": [
-   "玉米"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_76cbf752246d11ceff74",
-  "date": "2026-11-11",
-  "published_at": "2026-11-11T09:00+08:00",
-  "fetched_at": "2026-11-11T09:23+08:00",
-  "title": "开盘|国内期货主力合约跌多涨少 豆粕、豆二涨超2%",
-  "summary": "2026年11月11日,早盘开盘,国内期货主力合约跌多涨少,铸造铝、沪银跌超3%,沪铝、沪金、合成橡胶跌超2%,铂跌近2%,碳酸锂、低硫燃料油(LU)跌超1%。",
-  "source": "新浪财经",
-  "type": "价格行情",
-  "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-11/doc-iniyiiah2190297.shtml",
-  "company": "",
-  "material_ids": [
-   "M"
-  ],
-  "matched_keywords": [
-   "豆粕"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_e8b857c03f8ed7ac445a",
-  "date": "2026-11-11",
-  "published_at": "2026-11-11T08:56+08:00",
-  "fetched_at": "2026-11-11T09:23+08:00",
-  "title": "能化 | 预计纸浆价格维持低位震荡格局 继续关注后期累库节奏",
-  "summary": "天然橡胶 东南亚主产国处于旺产阶段,但胶水、杯胶原料释放节奏不及季节性预期;国内云南产区原料价格稳中小涨,产区降雨,部分小幅走高,各个加工厂报价偏乱,各片区采购价格存差异;海南产区雨水扰动持续,割胶作业开展不畅,岛内原料生产释放节奏阶段性放缓,受订单、利润等因素支撑,当地加工厂对原料维持加价收购态势",
-  "source": "瑞达期货",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611113928037731.html",
-  "company": "",
-  "material_ids": [
-   "SP"
-  ],
-  "matched_keywords": [
-   "纸浆",
-   "浆价"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_e09b56f8beb7db8e6042",
-  "date": "2026-11-11",
-  "published_at": "2026-11-11T08:54+08:00",
-  "fetched_at": "2026-11-11T09:23+08:00",
-  "title": "农产品 | 短期国际原糖回调与国内新糖上市形成双重压力",
-  "summary": "整体来看,短期国际原糖回调与国内新糖上市形成双重压力,但巴西减产及进口成本仍提供一定支撑。后续重点观察原糖18美分关口、印度实际产量及国内新糖报价变化。 生猪:现货9.3。出栏情绪不一,部分顺势出栏,部分则有惜售情绪,压栏观望等价。",
-  "source": "东吴期货",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611113928027375.html",
-  "company": "",
-  "material_ids": [
-   "SR"
-  ],
-  "matched_keywords": [
-   "原糖"
-  ],
-  "relevance_score": 11
- },
- {
-  "id": "news_35ea957ed3f9955db828",
-  "date": "2026-11-11",
-  "published_at": "2026-11-11T08:48+08:00",
-  "fetched_at": "2026-11-11T09:23+08:00",
-  "title": "农产品 | 报告显示马棕累库低于预期 棕榈油价格受到一定提振",
-  "summary": "目前印度政府近期宣布停止采购以食糖及主要甘蔗原料生产的乙醇,预计新榨季甘蔗制乙醇量将大幅减少以缓解白糖的供应缺口,后期要关注压榨数据明朗之后印度和泰国糖产兑现情况。国内基本面弱于外盘,高库存拖累盘面,叠加新榨季国产糖仍有增产预期,内外价差逻辑偏弱。短期郑糖盘整为主。",
-  "source": "申银万国期货",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611113927998195.html",
-  "company": "",
-  "material_ids": [
-   "P"
-  ],
-  "matched_keywords": [
-   "棕榈油"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_82342f1d883a08ec67c8",
-  "date": "2026-11-11",
-  "published_at": "2026-11-11T08:18+08:00",
-  "fetched_at": "2026-11-11T09:23+08:00",
-  "title": "华泰证券:猪价二次探底推动产能去化再加速",
-  "summary": "供给高位、需求弱承接,猪价二次探底 截至11月9日,涌益全国生猪均价8.6元/公斤,跌破4月低点8.7元/公斤(本轮周期前次低点)。国庆后生猪现货下跌带动期货价格大幅下修,反映当前猪价的二次探底确实超出了市场与产业的预期。",
-  "source": "财联社",
-  "type": "价格行情",
-  "url": "https://stock.eastmoney.com/a/202611113927990254.html",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "猪价",
-   "生猪"
-  ],
-  "relevance_score": 12
- },
- {
-  "id": "news_f6d42cb75513bcf922e9",
-  "date": "2026-11-11",
-  "published_at": "2026-11-11T08:02+08:00",
-  "fetched_at": "2026-11-11T09:23+08:00",
-  "title": "美农月报颠覆交易共识!大豆玉米绝地反击",
-  "summary": "来源:金十期货 据报道,由于美国农业部在最新发布的月度供需报告中对美国大豆收成前景的上调幅度低于市场预期,并预测未来一年供应趋紧,美国大豆期货周二录得强劲攀升。",
-  "source": "新浪财经",
-  "type": "价格行情",
-  "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-11/doc-iniyiiai2041402.shtml",
-  "company": "",
-  "material_ids": [
-   "C",
-   "A"
-  ],
-  "matched_keywords": [
-   "玉米",
-   "大豆"
-  ],
-  "relevance_score": 11
- },
- {
-  "id": "news_40a508905bf3ee7a8153",
-  "date": "2026-11-11",
-  "published_at": "2026-11-11T05:43+08:00",
-  "fetched_at": "2026-11-11T09:23+08:00",
-  "title": "CBOT农产品期货主力合约收盘全线上涨,大豆期货涨3.24%",
-  "summary": "当地时间11月10日,芝加哥期货交易所(CBOT)农产品期货主力合约收盘全线上涨,大豆期货涨3.24%报1226.75美分/蒲式耳,玉米期货涨1.99%报448.00美分/蒲式耳,小麦期货涨0.60%报591.50美分/蒲式耳。",
-  "source": "每日经济新闻",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611113927743614.html",
-  "company": "",
-  "material_ids": [
-   "A"
-  ],
-  "matched_keywords": [
-   "大豆"
-  ],
-  "relevance_score": 12
- },
- {
-  "id": "news_f5d05b623c05333a2466",
-  "date": "2026-11-11",
-  "published_at": "2026-11-11T00:00+08:00",
-  "fetched_at": "2026-11-11T05:23+08:00",
-  "title": "这种微量元素影响玉米水稻产量,中国科学家最新发现填补教科书空白",
-  "summary": "原来,在玉米的生长点和籽粒中,镍是作物利用尿素的关键“零件”——镍不够,尿素不能正常代谢,后续氨基酸、蛋白质形成就会受影响,从而影响玉米生长和种子萌发。",
-  "source": "上观新闻",
-  "type": "供需动态",
-  "url": "https://finance.eastmoney.com/a/202611113927701093.html",
-  "company": "",
-  "material_ids": [
-   "C"
-  ],
-  "matched_keywords": [
-   "玉米"
-  ],
-  "relevance_score": 12
- },
- {
-  "id": "news_c38a318fcdb347e5796c",
-  "date": "2026-11-10",
-  "published_at": "2026-11-10T22:10+08:00",
-  "fetched_at": "2026-11-10T02:59+08:00",
-  "title": "美国农业部2026年11月10日生猪报告:采购量涨跌互现,胴体价格出炉 - 新闻和统计",
-  "summary": "",
-  "source": "IndexBox",
-  "type": "价格行情",
-  "url": "https://www.indexbox.io/zh-hans/blog/usda-daily-direct-prior-day-hog-report-for-november-10-2026-shows-mixed-purchase-volumes/",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_cd3f56b0c7753f702596",
-  "date": "2026-11-10",
-  "published_at": "2026-11-10T19:49+08:00",
-  "fetched_at": "2026-11-10T23:28+08:00",
-  "title": "养殖股、生猪期货突然“抢跑”!市场有新情况?",
-  "summary": "10月出栏生猪对应的是数月前仔猪育肥成本,而猪价在10月已跌至行业现金成本线之下,价格同比近三成的跌幅直接侵蚀了销售收入。",
-  "source": "期货日报",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611103927488138.html",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪",
-   "猪价",
-   "仔猪"
-  ],
-  "relevance_score": 12
- },
- {
-  "id": "news_5b369b90e6149173e94e",
-  "date": "2026-11-10",
-  "published_at": "2026-11-10T19:15+08:00",
-  "fetched_at": "2026-11-10T23:28+08:00",
-  "title": "农业农村部:本月将2025/26年度中国大豆进口量上调至11162万吨",
-  "summary": "新季大豆收获已基本结束,大豆蛋白含量较常年偏高,品质总体较好。自开秤以来,国产大豆收购价格明显高于去年同期水平,农户普遍持豆待涨,销售意愿较低;加工企业采购积极性不高,市场观望情绪浓厚,购销进度偏慢。",
-  "source": "农业农村部",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611103927455467.html",
-  "company": "",
-  "material_ids": [
-   "A"
-  ],
-  "matched_keywords": [
-   "大豆",
-   "国产大豆"
-  ],
-  "relevance_score": 12
- },
- {
-  "id": "news_a1abdb6787d4893c8b3f",
-  "date": "2026-11-10",
-  "published_at": "2026-11-10T18:37+08:00",
-  "fetched_at": "2026-11-10T23:28+08:00",
-  "title": "猪价创近十年新低 光伏巨头通威却一边巨亏118亿 一边14亿入主猪企 意欲何为?",
-  "summary": "单看第三季度,天邦食品亏损已收窄至1.15亿元,较二季度8.35亿元的亏损环比减亏7.2亿元,主要系当季度国内生猪价格环比反弹。 不过,四季度猪价的反弹没有延续。",
-  "source": "新财富杂志",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611103927437575.html",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "猪价",
-   "生猪"
-  ],
-  "relevance_score": 11
- },
- {
-  "id": "news_0adaf8aec2d278000e39",
-  "date": "2026-11-10",
-  "published_at": "2026-11-10T16:03+08:00",
-  "fetched_at": "2026-11-11T05:23+08:00",
-  "title": "10月第5周生猪定点屠宰企业生猪收购和白条肉出厂价格情况",
-  "summary": "",
-  "source": "东方财富",
-  "type": "价格行情",
-  "url": "https://emwap.eastmoney.com/a/202611103927302778.html",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_ea731440a42617ab230c",
-  "date": "2026-11-10",
-  "published_at": "2026-11-10T15:42+08:00",
-  "fetched_at": "2026-11-10T23:28+08:00",
-  "title": "玉米主力合约收跌1.88%",
-  "summary": "21财经11月10日电,盘后期货数据显示,大连商品交易所的玉米主力合约收跌1.88%,收盘报2195.0元/吨,日内资金流出5532.48万元。其他相关指标见下表:",
-  "source": "南方财经网",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611103927299880.html",
-  "company": "",
-  "material_ids": [
-   "C"
-  ],
-  "matched_keywords": [
-   "玉米"
-  ],
-  "relevance_score": 11
- },
- {
-  "id": "news_3d32a56046eaabe13cde",
-  "date": "2026-11-10",
-  "published_at": "2026-11-10T13:46+08:00",
-  "fetched_at": "2026-11-10T23:28+08:00",
-  "title": "棕榈油:高库存压制未解,价格跌超15%_期市动态",
-  "summary": "",
-  "source": "中金在线",
-  "type": "价格行情",
-  "url": "http://futures.cnfol.com/qishidongtai/20261110/32419951.shtml",
   "company": "",
   "material_ids": [
    "P"
