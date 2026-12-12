@@ -1,5 +1,63 @@
 [
  {
+  "id": "news_db871e08f8dc74c30b87",
+  "date": "2026-12-12",
+  "published_at": "2026-12-12T14:56+08:00",
+  "fetched_at": "2026-12-12T19:44+08:00",
+  "title": "供应压力仍存,本周生猪均价继续下探_股市直击",
+  "summary": "",
+  "source": "证券之星",
+  "type": "供需动态",
+  "url": "https://stock.stockstar.com/KX2026121200009033.shtml",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "生猪"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_f984742513265d1afcb4",
+  "date": "2026-12-12",
+  "published_at": "2026-12-12T14:55+08:00",
+  "fetched_at": "2026-12-12T19:44+08:00",
+  "title": "价格周报|供应压力仍存 本周生猪均价继续下探",
+  "summary": "近期的猪肉和生猪价格。制表澎湃新闻 本周全国生猪交易均重微涨。卓创资讯监测全国生猪平均交易体重为126.95公斤,环比涨0.02%。出栏均重为127.24公斤,环比下降0.03公斤,收购均重为126.59公斤,环比基本持平。",
+  "source": "澎湃新闻",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/a/202612123954211381.html",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "生猪",
+   "猪价"
+  ],
+  "relevance_score": 12
+ },
+ {
+  "id": "news_e29ae5407fb2b692073f",
+  "date": "2026-12-12",
+  "published_at": "2026-12-12T06:01+08:00",
+  "fetched_at": "2026-12-12T19:44+08:00",
+  "title": "12月12日猪价:涨猛了!猪价“雷霆”上涨,腌腊旺季上涨兑现?",
+  "summary": "",
+  "source": "Sohu",
+  "type": "价格行情",
+  "url": "https://m.sohu.com/a/1113579274_120238851",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "猪价"
+  ],
+  "relevance_score": 8
+ },
+ {
   "id": "news_5a1cb20c17c7bd1da99a",
   "date": "2026-12-11",
   "published_at": "2026-12-11T19:51+08:00",
@@ -1872,6 +1930,27 @@
   ],
   "matched_keywords": [
    "mpob"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_58aab7c4ed1ad4ad0ce8",
+  "date": "2026-12-07",
+  "published_at": "2026-12-07T09:43+08:00",
+  "fetched_at": "2026-12-12T19:44+08:00",
+  "title": "2026年12月7日大豆豆油价格:豆价部分反弹,豆油涨多跌少",
+  "summary": "",
+  "source": "腾讯新闻",
+  "type": "价格行情",
+  "url": "https://news.qq.com/rain/a/20261207V054XI00",
+  "company": "",
+  "material_ids": [
+   "A",
+   "Y"
+  ],
+  "matched_keywords": [
+   "大豆",
+   "豆油"
   ],
   "relevance_score": 8
  },
@@ -9598,82 +9677,5 @@
    "生猪"
   ],
   "relevance_score": 8
- },
- {
-  "id": "news_1e6ae85b584f0cd1455f",
-  "date": "2026-11-13",
-  "published_at": "2026-11-13T10:33+08:00",
-  "fetched_at": "2026-11-13T16:35+08:00",
-  "title": "本周菜籽粕现货价格上涨",
-  "summary": "11月12日,沿海地区普通蛋白菜籽粕现货价格2390~2440元/吨,较上周同期上涨60~160元/吨;两广地区地区现货基差报价RM01+150~160元/吨,部分地区下跌20元/吨。",
-  "source": "国家粮食和物资储备局",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611133930567721.html",
-  "company": "",
-  "material_ids": [
-   "RM"
-  ],
-  "matched_keywords": [
-   "菜籽粕"
-  ],
-  "relevance_score": 12
- },
- {
-  "id": "news_c693531df87e320f6e6f",
-  "date": "2026-11-13",
-  "published_at": "2026-11-13T10:08+08:00",
-  "fetched_at": "2026-11-13T16:35+08:00",
-  "title": "辅酶Q10哪个牌子最好?从泛醌到泛醇的产业跃迁:11.11热售十大辅酶Q10品牌推荐,从原料、形态、剂量、技术四维度观察",
-  "summary": "",
-  "source": "凤凰网",
-  "type": "供需动态",
-  "url": "https://baby.ifeng.com/c/8y0xmho6q9c",
-  "company": "",
-  "material_ids": [
-   "COQ10"
-  ],
-  "matched_keywords": [
-   "辅酶q10"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_966f4d5d8ded8b230689",
-  "date": "2026-11-13",
-  "published_at": "2026-11-13T09:30+08:00",
-  "fetched_at": "2026-11-13T16:35+08:00",
-  "title": "PTA地缘溢价回落",
-  "summary": "另一方面,聚酯原料价格连续走低,前期以高价原料生产的成品库存面临贬值风险,下游企业与贸易商普遍不愿持库过年,出货意愿强烈。若年前库存能降至低位,明年春季补单启动后,需求仍有修复空间。 综合来看,短期美伊和谈持续推进,成本端对PTA的支撑作用弱化,PTA价格或随油价偏弱运行。",
-  "source": "期货日报",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611133930528047.html",
-  "company": "",
-  "material_ids": [
-   "TA"
-  ],
-  "matched_keywords": [
-   "pta"
-  ],
-  "relevance_score": 11
- },
- {
-  "id": "news_bb44affbca1bd4008bf4",
-  "date": "2026-11-13",
-  "published_at": "2026-11-13T09:19+08:00",
-  "fetched_at": "2026-11-13T16:35+08:00",
-  "title": "国产大豆新品种“东生89”实现高产 实收亩产371.58公斤丨盘前线索",
-  "summary": "种业是农业产业链的源头环节,涵盖种质资源保护与利用、品种选育、种子生产加工与推广服务等环节,其中大豆是油脂和蛋白饲料的重要原料作物。我国大豆单产与主产国相比仍有提升空间,高产、耐密植、高蛋白新品种的选育和推广是行业持续投入的方向。",
-  "source": "21世纪经济报道",
-  "type": "供需动态",
-  "url": "https://finance.eastmoney.com/a/202611133930546627.html",
-  "company": "",
-  "material_ids": [
-   "A"
-  ],
-  "matched_keywords": [
-   "国产大豆",
-   "大豆"
-  ],
-  "relevance_score": 11
  }
 ]
