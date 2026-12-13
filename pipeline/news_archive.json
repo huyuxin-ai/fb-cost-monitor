@@ -1,5 +1,81 @@
 [
  {
+  "id": "news_e5bebf53f099a92bd208",
+  "date": "2026-12-13",
+  "published_at": "2026-12-13T23:49+08:00",
+  "fetched_at": "2026-12-14T03:23+08:00",
+  "title": "日本山梨县时隔5年再次发现猪瘟疫情 至少650头仔猪将被扑杀",
+  "summary": "",
+  "source": "旅日侨网",
+  "type": "政策与供应",
+  "url": "https://www.jpchinapress.com/static/content/SS/2026-12-13/1581819515154767872.html",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "仔猪"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_e126189067ba144f665c",
+  "date": "2026-12-13",
+  "published_at": "2026-12-13T20:30+08:00",
+  "fetched_at": "2026-12-14T03:23+08:00",
+  "title": "2026年马来西亚棕榈油产量增长2.3%,库存攀升44.4% - 新闻和统计",
+  "summary": "",
+  "source": "IndexBox",
+  "type": "供需动态",
+  "url": "https://www.indexbox.io/zh-hans/blog/malaysias-palm-oil-output-rises-as-inventories-climb/",
+  "company": "",
+  "material_ids": [
+   "P"
+  ],
+  "matched_keywords": [
+   "棕榈油"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_411525172a6edccaa3ed",
+  "date": "2026-12-13",
+  "published_at": "2026-12-13T19:37+08:00",
+  "fetched_at": "2026-12-14T03:23+08:00",
+  "title": "气候扰动、渔场收紧!鱼油价格集体上涨,热门单品涨幅近八成",
+  "summary": "",
+  "source": "华声在线",
+  "type": "价格行情",
+  "url": "https://hunan.voc.com.cn/news/202612/34503748.html",
+  "company": "",
+  "material_ids": [
+   "FISHOIL"
+  ],
+  "matched_keywords": [
+   "鱼油"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_7d68f541c97a18559aba",
+  "date": "2026-12-13",
+  "published_at": "2026-12-13T15:11+08:00",
+  "fetched_at": "2026-12-14T03:23+08:00",
+  "title": "饲料养殖:供应宽松 猪价偏弱震荡格局2026.12.13",
+  "summary": "",
+  "source": "Sohu",
+  "type": "价格行情",
+  "url": "https://m.sohu.com/a/1114200555_122014422",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "猪价"
+  ],
+  "relevance_score": 8
+ },
+ {
   "id": "news_ec3e65e4be8456193e35",
   "date": "2026-12-13",
   "published_at": "2026-12-13T00:01+08:00",
@@ -478,6 +554,25 @@
   ],
   "matched_keywords": [
    "棕榈油"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_8e7c6cfefd5d0425fe32",
+  "date": "2026-12-10",
+  "published_at": "2026-12-10T22:00+08:00",
+  "fetched_at": "2026-12-14T03:23+08:00",
+  "title": "山姆宣布涨价:涨幅达78%,每30天限购两件,是受厄尔尼诺等影响;网友:每天都在吃这款鱼油,涨得比黄金还狠",
+  "summary": "",
+  "source": "ThePaper.cn",
+  "type": "价格行情",
+  "url": "https://www.thepaper.cn/newsDetail_forward_34671293",
+  "company": "",
+  "material_ids": [
+   "FISHOIL"
+  ],
+  "matched_keywords": [
+   "鱼油"
   ],
   "relevance_score": 8
  },
@@ -9581,101 +9676,6 @@
   ],
   "matched_keywords": [
    "猪价"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_b7705245b7cc541b0582",
-  "date": "2026-11-13",
-  "published_at": "2026-11-13T19:02+08:00",
-  "fetched_at": "2026-11-14T00:38+08:00",
-  "title": "减少交易频率却增加市场厚度:生猪拍卖市场中计划性休市的影响研究",
-  "summary": "",
-  "source": "生物通",
-  "type": "供需动态",
-  "url": "https://www.ebiotrade.com/newsf/2026-11/20261113082533263.htm",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_f3a93b99732806b9ab9b",
-  "date": "2026-11-13",
-  "published_at": "2026-11-13T15:42+08:00",
-  "fetched_at": "2026-11-13T16:35+08:00",
-  "title": "生猪主力合约收涨3.26%",
-  "summary": "21财经11月13日电,盘后期货数据显示,大连商品交易所的生猪主力合约收涨3.26%,收盘报9965.0元/吨,日内资金流出1371.51万元。其他相关指标见下表:",
-  "source": "南方财经网",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611133930684270.html",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪"
-  ],
-  "relevance_score": 11
- },
- {
-  "id": "news_74ee5e2dcc1eee915c5f",
-  "date": "2026-11-13",
-  "published_at": "2026-11-13T15:41+08:00",
-  "fetched_at": "2026-11-13T16:35+08:00",
-  "title": "玉米主力合约收跌0.14%",
-  "summary": "21财经11月13日电,盘后期货数据显示,大连商品交易所的玉米主力合约收跌0.14%,收盘报2185.0元/吨,日内资金流入7077.09万元。其他相关指标见下表:",
-  "source": "南方财经网",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611133930687872.html",
-  "company": "",
-  "material_ids": [
-   "C"
-  ],
-  "matched_keywords": [
-   "玉米"
-  ],
-  "relevance_score": 11
- },
- {
-  "id": "news_8b835e16a9220ab125f1",
-  "date": "2026-11-13",
-  "published_at": "2026-11-13T13:29+08:00",
-  "fetched_at": "2026-11-13T16:35+08:00",
-  "title": "生猪涨幅超5%,深亏下的养殖端能否回血?|期市头条",
-  "summary": "",
-  "source": "Sohu",
-  "type": "供需动态",
-  "url": "https://m.sohu.com/a/1101033708_114986",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_809ccd667a07805f8200",
-  "date": "2026-11-13",
-  "published_at": "2026-11-13T11:40+08:00",
-  "fetched_at": "2026-11-13T16:35+08:00",
-  "title": "【现货】11月12日马来西亚棕榈油现货价格汇总",
-  "summary": "",
-  "source": "同花顺财经",
-  "type": "价格行情",
-  "url": "https://news.10jqka.com.cn/20261113/c681739595.shtml",
-  "company": "",
-  "material_ids": [
-   "P"
-  ],
-  "matched_keywords": [
-   "棕榈油"
   ],
   "relevance_score": 8
  }

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13T12:02+08:00",
+ "updated_at": "2026-12-14T03:23+08:00",
  "refresh_minutes": 30,
  "item_count": 200,
  "source_counts": {
@@ -8,15 +8,15 @@
   "Dairy News Today": 3,
   "DairyNews.today": 1,
   "Dairynews.today": 1,
-  "IndexBox": 10,
+  "IndexBox": 11,
   "Jiemian.com": 1,
   "Moomoo": 9,
   "PotatoPro": 1,
   "QQ News": 3,
-  "Sohu": 14,
+  "Sohu": 15,
+  "ThePaper.cn": 1,
   "news.qq.com": 1,
   "rceo.cn": 1,
-  "七禾网": 1,
   "上海中期期货": 1,
   "上观新闻": 2,
   "东吴期货": 1,
@@ -29,11 +29,11 @@
   "中国金融信息网": 2,
   "中新经纬": 1,
   "五矿期货": 1,
-  "农业农村部": 1,
   "凤凰网": 1,
   "创业邦": 1,
+  "华声在线": 1,
   "南华期货": 1,
-  "南方财经网": 15,
+  "南方财经网": 13,
   "南方都市报": 1,
   "同花顺": 11,
   "同花顺财经": 14,
@@ -47,8 +47,9 @@
   "新京报": 1,
   "新华财经": 5,
   "新浪网": 3,
-  "新浪财经": 13,
+  "新浪财经": 12,
   "新浪财经_金融信息服务商": 4,
+  "旅日侨网": 1,
   "时代周报": 2,
   "期货日报": 6,
   "母婴行业观察": 1,
@@ -72,6 +73,82 @@
   "马来西亚东方日报": 1
  },
  "items": [
+  {
+   "id": "news_e5bebf53f099a92bd208",
+   "date": "2026-12-13",
+   "published_at": "2026-12-13T23:49+08:00",
+   "fetched_at": "2026-12-14T03:23+08:00",
+   "title": "日本山梨县时隔5年再次发现猪瘟疫情 至少650头仔猪将被扑杀",
+   "summary": "",
+   "source": "旅日侨网",
+   "type": "政策与供应",
+   "url": "https://www.jpchinapress.com/static/content/SS/2026-12-13/1581819515154767872.html",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "仔猪"
+   ],
+   "relevance_score": 8
+  },
+  {
+   "id": "news_e126189067ba144f665c",
+   "date": "2026-12-13",
+   "published_at": "2026-12-13T20:30+08:00",
+   "fetched_at": "2026-12-14T03:23+08:00",
+   "title": "2026年马来西亚棕榈油产量增长2.3%,库存攀升44.4% - 新闻和统计",
+   "summary": "",
+   "source": "IndexBox",
+   "type": "供需动态",
+   "url": "https://www.indexbox.io/zh-hans/blog/malaysias-palm-oil-output-rises-as-inventories-climb/",
+   "company": "",
+   "material_ids": [
+    "P"
+   ],
+   "matched_keywords": [
+    "棕榈油"
+   ],
+   "relevance_score": 8
+  },
+  {
+   "id": "news_411525172a6edccaa3ed",
+   "date": "2026-12-13",
+   "published_at": "2026-12-13T19:37+08:00",
+   "fetched_at": "2026-12-14T03:23+08:00",
+   "title": "气候扰动、渔场收紧!鱼油价格集体上涨,热门单品涨幅近八成",
+   "summary": "",
+   "source": "华声在线",
+   "type": "价格行情",
+   "url": "https://hunan.voc.com.cn/news/202612/34503748.html",
+   "company": "",
+   "material_ids": [
+    "FISHOIL"
+   ],
+   "matched_keywords": [
+    "鱼油"
+   ],
+   "relevance_score": 8
+  },
+  {
+   "id": "news_7d68f541c97a18559aba",
+   "date": "2026-12-13",
+   "published_at": "2026-12-13T15:11+08:00",
+   "fetched_at": "2026-12-14T03:23+08:00",
+   "title": "饲料养殖:供应宽松 猪价偏弱震荡格局2026.12.13",
+   "summary": "",
+   "source": "Sohu",
+   "type": "价格行情",
+   "url": "https://m.sohu.com/a/1114200555_122014422",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "猪价"
+   ],
+   "relevance_score": 8
+  },
   {
    "id": "news_ec3e65e4be8456193e35",
    "date": "2026-12-13",
@@ -551,6 +628,25 @@
    ],
    "matched_keywords": [
     "棕榈油"
+   ],
+   "relevance_score": 8
+  },
+  {
+   "id": "news_8e7c6cfefd5d0425fe32",
+   "date": "2026-12-10",
+   "published_at": "2026-12-10T22:00+08:00",
+   "fetched_at": "2026-12-14T03:23+08:00",
+   "title": "山姆宣布涨价:涨幅达78%,每30天限购两件,是受厄尔尼诺等影响;网友:每天都在吃这款鱼油,涨得比黄金还狠",
+   "summary": "",
+   "source": "ThePaper.cn",
+   "type": "价格行情",
+   "url": "https://www.thepaper.cn/newsDetail_forward_34671293",
+   "company": "",
+   "material_ids": [
+    "FISHOIL"
+   ],
+   "matched_keywords": [
+    "鱼油"
    ],
    "relevance_score": 8
   },
@@ -3835,103 +3931,6 @@
     "鱼油"
    ],
    "relevance_score": 8
-  },
-  {
-   "id": "news_2aa39008e4427fd60e5f",
-   "date": "2026-11-30",
-   "published_at": "2026-11-30T16:34+08:00",
-   "fetched_at": "2026-11-30T23:12+08:00",
-   "title": "11月第4周生猪和猪肉价格上涨",
-   "summary": "专家分析认为,上周养殖主体看涨后市行情,减缓出栏节奏,生猪价格小幅上涨;随着气温下降,部分地区开启腌腊、灌肠制作,猪肉消费增加、价格止跌回升。展望后市,预计本周生猪和猪肉价格小幅震荡、有望继续回升。",
-   "source": "农业农村部",
-   "type": "价格行情",
-   "url": "https://finance.eastmoney.com/a/202611303942880198.html",
-   "company": "",
-   "material_ids": [
-    "LH"
-   ],
-   "matched_keywords": [
-    "生猪",
-    "猪肉价格",
-    "猪价"
-   ],
-   "relevance_score": 12
-  },
-  {
-   "id": "news_f8650524b7015a0f09c3",
-   "date": "2026-11-30",
-   "published_at": "2026-11-30T15:53+08:00",
-   "fetched_at": "2026-11-30T06:33+08:00",
-   "title": "11月30日猪评:供需节奏错配,猪价短期转入窄幅震荡",
-   "summary": "",
-   "source": "新浪财经",
-   "type": "价格行情",
-   "url": "https://cj.sina.cn/articles/view/3049150892/b5be59ac00101wtqt",
-   "company": "",
-   "material_ids": [
-    "LH"
-   ],
-   "matched_keywords": [
-    "猪价"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_38790cb6c623002081ad",
-   "date": "2026-11-30",
-   "published_at": "2026-11-30T15:43+08:00",
-   "fetched_at": "2026-11-30T23:12+08:00",
-   "title": "山东生猪11月触底反弹,12月震荡偏强",
-   "summary": "",
-   "source": "七禾网",
-   "type": "价格行情",
-   "url": "https://www.7hcn.com/article/486882-1.html",
-   "company": "",
-   "material_ids": [
-    "LH"
-   ],
-   "matched_keywords": [
-    "生猪"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_8bc8c223014144d591b7",
-   "date": "2026-11-30",
-   "published_at": "2026-11-30T15:41+08:00",
-   "fetched_at": "2026-11-30T23:12+08:00",
-   "title": "生猪主力合约收涨0.95%",
-   "summary": "21财经11月30日电,盘后期货数据显示,大连商品交易所的生猪主力合约收涨0.95%,收盘报9550.0元/吨,日内资金流入2778.87万元。其他相关指标见下表:",
-   "source": "南方财经网",
-   "type": "价格行情",
-   "url": "https://finance.eastmoney.com/a/202611303942879351.html",
-   "company": "",
-   "material_ids": [
-    "LH"
-   ],
-   "matched_keywords": [
-    "生猪"
-   ],
-   "relevance_score": 11
-  },
-  {
-   "id": "news_48d1b420f0eaf531d184",
-   "date": "2026-11-30",
-   "published_at": "2026-11-30T15:41+08:00",
-   "fetched_at": "2026-11-30T23:12+08:00",
-   "title": "玉米主力合约收平",
-   "summary": "21财经11月30日电,盘后期货数据显示,大连商品交易所的玉米主力合约收平,收盘报2167.0元/吨,日内资金流出8252.82万元。其他相关指标见下表:",
-   "source": "南方财经网",
-   "type": "价格行情",
-   "url": "https://finance.eastmoney.com/a/202611303942877658.html",
-   "company": "",
-   "material_ids": [
-    "C"
-   ],
-   "matched_keywords": [
-    "玉米"
-   ],
-   "relevance_score": 11
   }
  ]
 }
