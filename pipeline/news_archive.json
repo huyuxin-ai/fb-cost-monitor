@@ -1,8 +1,237 @@
 [
  {
+  "id": "news_4638d1b7b3f8b4384b59",
+  "date": "2026-12-14",
+  "published_at": "2026-12-14T15:42+08:00",
+  "fetched_at": "2026-12-14T16:41+08:00",
+  "title": "玉米主力合约收涨0.93%",
+  "summary": "21财经12月14日电,盘后期货数据显示,大连商品交易所的玉米主力合约收涨0.93%,收盘报2160.0元/吨,日内资金流入1266.29万元。其他相关指标见下表:",
+  "source": "南方财经网",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/a/202612143954680532.html",
+  "company": "",
+  "material_ids": [
+   "C"
+  ],
+  "matched_keywords": [
+   "玉米"
+  ],
+  "relevance_score": 11
+ },
+ {
+  "id": "news_f445f7e77d84b32349ac",
+  "date": "2026-12-14",
+  "published_at": "2026-12-14T15:41+08:00",
+  "fetched_at": "2026-12-14T16:41+08:00",
+  "title": "生猪主力合约收跌0.61%",
+  "summary": "21财经12月14日电,盘后期货数据显示,大连商品交易所的生猪主力合约收跌0.61%,收盘报8965.0元/吨,日内资金流入5.5亿元。其他相关指标见下表:",
+  "source": "南方财经网",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/a/202612143954672892.html",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "生猪"
+  ],
+  "relevance_score": 11
+ },
+ {
+  "id": "news_3749a8f26d7e02116d9e",
+  "date": "2026-12-14",
+  "published_at": "2026-12-14T14:10+08:00",
+  "fetched_at": "2026-12-14T16:41+08:00",
+  "title": "欧盟统计局:加利西亚为西班牙唯一跻身欧盟原奶产量前20的地区",
+  "summary": "",
+  "source": "Dairynews.today",
+  "type": "供需动态",
+  "url": "https://dairynews.today/cn/news/eurostat_galicia_nica_regi_n_espa_ola_entre_las_20_mayores_productoras_de_leche_comunitarias_2863595.html",
+  "company": "",
+  "material_ids": [
+   "RAW_MILK"
+  ],
+  "matched_keywords": [
+   "原奶"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_2462b6f8b4906d3c82ed",
+  "date": "2026-12-14",
+  "published_at": "2026-12-14T13:23+08:00",
+  "fetched_at": "2026-12-14T16:41+08:00",
+  "title": "半年大涨近200%!秘鲁鱼油原料破12000美元/吨",
+  "summary": "消息面上,山姆发布公告称,受原料产地政策与厄尔尼诺现象影响,鱼油原料生产持续承压,成本上涨。 今年以来,受厄尔尼诺现象影响,秘鲁鱼油原料市场正面临持续减产与供应紧张。多家研报数据显示,鱼油原料价格从5月的4100美元/吨,到11月超过12000美元/吨,半年多时间内加速上行。",
+  "source": "每日经济新闻",
+  "type": "价格行情",
+  "url": "https://stock.eastmoney.com/a/202612143954594175.html",
+  "company": "",
+  "material_ids": [
+   "FISHOIL"
+  ],
+  "matched_keywords": [
+   "鱼油"
+  ],
+  "relevance_score": 12
+ },
+ {
+  "id": "news_f2da4aa4c32d6a4b93f6",
+  "date": "2026-12-14",
+  "published_at": "2026-12-14T12:57+08:00",
+  "fetched_at": "2026-12-14T16:41+08:00",
+  "title": "2026年12月14日全国主要批发市场腰果价格行情_综合资讯",
+  "summary": "",
+  "source": "证券之星",
+  "type": "价格行情",
+  "url": "https://futures.stockstar.com/IG2026121400014920.shtml",
+  "company": "",
+  "material_ids": [
+   "CASHEW"
+  ],
+  "matched_keywords": [
+   "腰果"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_61fb6890563a90ef62c7",
+  "date": "2026-12-14",
+  "published_at": "2026-12-14T12:41+08:00",
+  "fetched_at": "2026-12-14T16:41+08:00",
+  "title": "棕榈油:当前库存创纪录,2027年厄尔尼诺或致供应短缺 - 新闻和统计",
+  "summary": "",
+  "source": "IndexBox",
+  "type": "供需动态",
+  "url": "https://www.indexbox.io/zh-hans/blog/palm-oil-faces-surplus-now-tight-supply-in-2027/",
+  "company": "",
+  "material_ids": [
+   "P"
+  ],
+  "matched_keywords": [
+   "棕榈油"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_a4efd212631c85a2faac",
+  "date": "2026-12-14",
+  "published_at": "2026-12-14T11:41+08:00",
+  "fetched_at": "2026-12-14T16:41+08:00",
+  "title": "【现货】12月14日马来西亚棕榈油现货价格汇总",
+  "summary": "",
+  "source": "同花顺财经",
+  "type": "价格行情",
+  "url": "https://news.10jqka.com.cn/20261214/c682838617.shtml",
+  "company": "",
+  "material_ids": [
+   "P"
+  ],
+  "matched_keywords": [
+   "棕榈油"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_1c1f02c0d1e9026bc488",
+  "date": "2026-12-14",
+  "published_at": "2026-12-14T10:48+08:00",
+  "fetched_at": "2026-12-14T16:41+08:00",
+  "title": "国家统计局:生猪(外三元)本期价格为9.7元/千克 较上期价格跌0.3元/千克",
+  "summary": "",
+  "source": "证券之星",
+  "type": "价格行情",
+  "url": "https://futures.stockstar.com/IG2026121400010110.shtml",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "生猪"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_73133e48d5d98a025a92",
+  "date": "2026-12-14",
+  "published_at": "2026-12-14T09:39+08:00",
+  "fetched_at": "2026-12-14T16:41+08:00",
+  "title": "国家统计局:12月上旬生猪价格环比降3%",
+  "summary": "国家统计局网站截图 具体看,农产品方面,生猪(外三元)本期价格9.7元/千克,环比下跌3.0%;豆粕(粗蛋白含量≥43%)本期吨价3215.7元,环比上涨1.7%。",
+  "source": "中新经纬",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/a/202612143954551157.html",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "生猪",
+   "猪价"
+  ],
+  "relevance_score": 12
+ },
+ {
+  "id": "news_f1633a28559ae765aaea",
+  "date": "2026-12-14",
+  "published_at": "2026-12-14T09:17+08:00",
+  "fetched_at": "2026-12-14T16:41+08:00",
+  "title": "农产品 | 预计玉米价格延续偏弱震荡 策略上以逢高偏空为主",
+  "summary": "【策略观点】 近期雷亚尔大幅升值,带动美豆价格反弹,但美国和巴西大豆延续增产,多空因素交织,短线蛋白粕延续观望。 玉米 【行情资讯】 (1)12月11日,玉米C2703合约开盘报2144元/吨,最终收于2139元/吨,较前一交易日下降9元/吨,跌幅约0.42%。",
+  "source": "五矿期货",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/a/202612143954471546.html",
+  "company": "",
+  "material_ids": [
+   "C"
+  ],
+  "matched_keywords": [
+   "玉米"
+  ],
+  "relevance_score": 12
+ },
+ {
+  "id": "news_726e3ea471270f752c2a",
+  "date": "2026-12-14",
+  "published_at": "2026-12-14T08:38+08:00",
+  "fetched_at": "2026-12-14T16:41+08:00",
+  "title": "农产品 | 生猪:周末现货报价上涨 短期波动率加大",
+  "summary": "2昨日国内各市场豆粕现货价格变化如下,其中天津市场3210元/吨,山东市场3160元/吨,江苏市场3120元/吨,广东市场3160元/吨。全国主要油厂豆粕成交21.55万吨,其中现货5.65万吨,远月基差15.9万吨。",
+  "source": "中州期货",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/a/202612143954453774.html",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "生猪"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_7b964fa14c2fd1d4e14b",
+  "date": "2026-12-14",
+  "published_at": "2026-12-14T06:26+08:00",
+  "fetched_at": "2026-12-14T16:41+08:00",
+  "title": "12月14日猪价:涨冒烟了!猪价上涨“满堂彩”,腌腊起势、雨雪来袭,猪价上涨“拐点”兑现?",
+  "summary": "",
+  "source": "Sohu",
+  "type": "价格行情",
+  "url": "https://m.sohu.com/a/1114266300_120238851",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "猪价"
+  ],
+  "relevance_score": 8
+ },
+ {
   "id": "news_e5bebf53f099a92bd208",
-  "date": "2026-12-13",
-  "published_at": "2026-12-13T23:49+08:00",
+  "date": "2026-12-14",
+  "published_at": "2026-12-14T00:03+08:00",
   "fetched_at": "2026-12-14T03:23+08:00",
   "title": "日本山梨县时隔5年再次发现猪瘟疫情 至少650头仔猪将被扑杀",
   "summary": "",
@@ -57,6 +286,44 @@
   "relevance_score": 8
  },
  {
+  "id": "news_dee3736237195b55f55b",
+  "date": "2026-12-13",
+  "published_at": "2026-12-13T19:15+08:00",
+  "fetched_at": "2026-12-14T16:41+08:00",
+  "title": "能繁母猪少了433万头 为何猪肉供应还没少",
+  "summary": "",
+  "source": "同花顺财经",
+  "type": "供需动态",
+  "url": "http://news.10jqka.com.cn/20261214/c682825414.shtml",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "能繁母猪"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_1315f90cc0122eae04c6",
+  "date": "2026-12-13",
+  "published_at": "2026-12-13T19:15+08:00",
+  "fetched_at": "2026-12-14T16:41+08:00",
+  "title": "规模化猪场扛亏更久 生猪产能去化为何慢半拍",
+  "summary": "",
+  "source": "同花顺财经",
+  "type": "供需动态",
+  "url": "http://news.10jqka.com.cn/20261214/c682825417.shtml",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "生猪"
+  ],
+  "relevance_score": 8
+ },
+ {
   "id": "news_7d68f541c97a18559aba",
   "date": "2026-12-13",
   "published_at": "2026-12-13T15:11+08:00",
@@ -72,6 +339,25 @@
   ],
   "matched_keywords": [
    "猪价"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_3048191c152708c5626a",
+  "date": "2026-12-13",
+  "published_at": "2026-12-13T15:03+08:00",
+  "fetched_at": "2026-12-14T16:41+08:00",
+  "title": "油脂粕类:高库存影响边际递减,棕油反弹",
+  "summary": "",
+  "source": "新浪财经",
+  "type": "价格行情",
+  "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-13/doc-inkczzwq4094227.shtml",
+  "company": "",
+  "material_ids": [
+   "P"
+  ],
+  "matched_keywords": [
+   "棕油"
   ],
   "relevance_score": 8
  },
@@ -376,6 +662,25 @@
   "source": "Jiemian.com",
   "type": "价格行情",
   "url": "https://www.jiemian.com/article/15434747.html",
+  "company": "",
+  "material_ids": [
+   "FISHOIL"
+  ],
+  "matched_keywords": [
+   "鱼油"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_66f62c2533cd0a70e6e9",
+  "date": "2026-12-11",
+  "published_at": "2026-12-11T12:08+08:00",
+  "fetched_at": "2026-12-14T16:41+08:00",
+  "title": "热卖的鱼油直接涨了100元,还限购!山姆官方:受厄尔尼诺影响,成本上涨",
+  "summary": "",
+  "source": "凤凰网",
+  "type": "价格行情",
+  "url": "https://feng.ifeng.com/c/8ylbKX3oYvk",
   "company": "",
   "material_ids": [
    "FISHOIL"
@@ -9365,317 +9670,6 @@
   ],
   "matched_keywords": [
    "pta"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_ab81b100cefb9941047e",
-  "date": "2026-11-15",
-  "published_at": "2026-11-15T19:53+08:00",
-  "fetched_at": "2026-11-15T23:47+08:00",
-  "title": "供给端承压,山东猪肉价格同比下滑15.58%,蛋价小幅回升 | 新黄河探市",
-  "summary": "",
-  "source": "Sohu",
-  "type": "价格行情",
-  "url": "https://www.sohu.com/a/1101905779_121347613",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "猪肉价格"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_42edea4d1521794de058",
-  "date": "2026-11-15",
-  "published_at": "2026-11-15T17:37+08:00",
-  "fetched_at": "2026-11-15T23:47+08:00",
-  "title": "内地猪肉价格暴跌创10年新低 仲平过蔬菜 有超市惊现每斤1.98元",
-  "summary": "",
-  "source": "香港01",
-  "type": "价格行情",
-  "url": "https://global.hk01.com/%E5%A4%A7%E5%9B%BD%E5%B0%8F%E4%BA%8B/60411023/%E5%86%85%E5%9C%B0%E7%8C%AA%E8%82%89%E4%BB%B7%E6%A0%BC%E6%9A%B4%E8%B7%8C%E5%88%9B10%E5%B9%B4%E6%96%B0%E4%BD%8E-%E4%BB%B2%E5%B9%B3%E8%BF%87%E8%94%AC%E8%8F%9C-%E6%9C%89%E8%B6%85%E5%B8%82%E6%83%8A%E7%8E%B0%E6%AF%8F%E6%96%A41-98%E5%85%83",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "猪肉价格"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_f3d70a7b4d413603e6de",
-  "date": "2026-11-15",
-  "published_at": "2026-11-15T14:16+08:00",
-  "fetched_at": "2026-11-16T04:53+08:00",
-  "title": "上涨“高歌猛进”!附:11月16日猪价",
-  "summary": "",
-  "source": "Sohu",
-  "type": "价格行情",
-  "url": "https://m.sohu.com/a/1101834197_120238851",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "猪价"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_42bd734f055736a240b4",
-  "date": "2026-11-15",
-  "published_at": "2026-11-15T14:08+08:00",
-  "fetched_at": "2026-11-18T18:31+08:00",
-  "title": "生猪价格创10年新低",
-  "summary": "",
-  "source": "盐城要闻",
-  "type": "价格行情",
-  "url": "https://www.ycnews.cn/guonei/2026/11-15/MDZZMQ3D.html",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪",
-   "猪价"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_a44460190b3b44c9443c",
-  "date": "2026-11-15",
-  "published_at": "2026-11-15T13:04+08:00",
-  "fetched_at": "2026-11-15T16:16+08:00",
-  "title": "猪价创下近10年新低!一盆青椒肉丝 青椒要5元 肉也只要5元",
-  "summary": "11月9日,全国外三元生猪均价报8.63元/公斤,创下今年最低价,也是近10年的最低猪价。 猪价跌到近10年新低 盒马、山姆、叮咚、永辉都在降价 据媒体报道,沪上有菜场部分猪肉价格已明显低于蔬菜。",
-  "source": "红星资本局",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611153931413116.html",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "猪价",
-   "生猪",
-   "猪肉价格"
-  ],
-  "relevance_score": 11
- },
- {
-  "id": "news_44d8d26d9ae27a7c7723",
-  "date": "2026-11-15",
-  "published_at": "2026-11-15T12:34+08:00",
-  "fetched_at": "2026-11-15T16:16+08:00",
-  "title": "双汇发展前三季度量利背离:猪价跌出毛利率新高,冻品押注静待旺季验证",
-  "summary": "收入下滑几乎全部来自价格端而非销量。西南期货研报显示,今年前三季度生猪价格同比下降22.1%,10月全国生猪均价9.96元/公斤,同比降幅13.65%。",
-  "source": "时代财经",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611153931411574.html",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "猪价",
-   "生猪"
-  ],
-  "relevance_score": 12
- },
- {
-  "id": "news_c7eb5c3d1eb23f813092",
-  "date": "2026-11-15",
-  "published_at": "2026-11-15T12:14+08:00",
-  "fetched_at": "2026-11-15T16:16+08:00",
-  "title": "猪价下行原因在哪 四大现实因素解析",
-  "summary": "",
-  "source": "中华网",
-  "type": "价格行情",
-  "url": "https://news.china.com/socialgd/10000169/20261115/49873282.html",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "猪价"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_4dfdccb8380da3e18445",
-  "date": "2026-11-15",
-  "published_at": "2026-11-15T05:40+08:00",
-  "fetched_at": "2026-11-15T16:16+08:00",
-  "title": "11月15日猪价:火力全开!猪价上涨“满堂彩”!枯木逢春?",
-  "summary": "",
-  "source": "腾讯新闻",
-  "type": "价格行情",
-  "url": "https://news.qq.com/rain/a/20261114A0D97Y00",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "猪价"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_361953149b1a758f42d3",
-  "date": "2026-11-15",
-  "published_at": "2026-11-15T01:05+08:00",
-  "fetched_at": "2026-11-15T00:40+08:00",
-  "title": "永辉、盒马、山姆、叮咚都在降!猪肉价格跌到近10年最低",
-  "summary": "据新闻坊报道,这几天不少网友在问:猪肉价格什么情况?都已经比蔬菜便宜了?是看错价格了吗? “鸡蛋都4.3元,猪肉才4.9元,这个价格对吗?”在菜市场买菜的林女士拿起一块猪肉,感叹道,“现在猪肉价格太便宜了。”",
-  "source": "21世纪经济报道",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611143931377317.html",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "猪肉价格"
-  ],
-  "relevance_score": 12
- },
- {
-  "id": "news_633c51f3b2701e9b5f7a",
-  "date": "2026-11-14",
-  "published_at": "2026-11-14T22:54+08:00",
-  "fetched_at": "2026-11-15T00:40+08:00",
-  "title": "重磅消息!猪肉价格创10年新低",
-  "summary": "",
-  "source": "Sohu",
-  "type": "价格行情",
-  "url": "https://m.sohu.com/a/1101620561_121977860",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "猪肉价格"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_86add0d0c5e1f513b54f",
-  "date": "2026-11-14",
-  "published_at": "2026-11-14T18:54+08:00",
-  "fetched_at": "2026-11-15T00:40+08:00",
-  "title": "2026年11月全球小麦、玉米、稻米、大豆和油菜籽供需形势分析",
-  "summary": "",
-  "source": "Sohu",
-  "type": "供需动态",
-  "url": "https://m.sohu.com/a/1101590290_122014422",
-  "company": "",
-  "material_ids": [
-   "C",
-   "A"
-  ],
-  "matched_keywords": [
-   "玉米",
-   "大豆"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_96cf0af27d67fa12d282",
-  "date": "2026-11-14",
-  "published_at": "2026-11-14T14:35+08:00",
-  "fetched_at": "2026-11-16T15:44+08:00",
-  "title": "猪价飘红不是翻身,是憋久了的硬反弹",
-  "summary": "",
-  "source": "腾讯新闻",
-  "type": "价格行情",
-  "url": "https://news.qq.com/rain/a/20261114A0A4ZX00",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "猪价"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_ee2150023b44c1732c18",
-  "date": "2026-11-14",
-  "published_at": "2026-11-14T14:19+08:00",
-  "fetched_at": "2026-11-14T18:01+08:00",
-  "title": "价格周报|降价走量:本周生猪屠宰量提升 均价低位下行",
-  "summary": "本周国内生猪价格先跌后涨。周前期养殖端出栏积极性处于高位,降价走量意向明显,价格下滑。周后期,北方局地降雪,短时供应减少,该区域猪价率先上涨。而后降温刺激,北方屠宰端稍有增量,下游接货积极性提升。",
-  "source": "澎湃新闻",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611143931333284.html",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪",
-   "猪价"
-  ],
-  "relevance_score": 12
- },
- {
-  "id": "news_a8bcff34ace65c96b18e",
-  "date": "2026-11-14",
-  "published_at": "2026-11-14T11:34+08:00",
-  "fetched_at": "2026-11-14T10:56+08:00",
-  "title": "国家统计局:11月上旬生猪(外三元)价格环比下降6.5%",
-  "summary": "其中,11月上旬流通领域重要生产资料市场价格中生猪(外三元)为8.7元/千克,环比下降6.5%;复合肥为3406.0元/吨,环比下降2.4%;液化天然气为7600.5元/吨,环比增长1.6%;螺纹钢为3152.4元/吨,环比下降0.5%;液化石油气为7872.2元/吨,环比下降0.4%",
-  "source": "新京报",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611143931316691.html",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪"
-  ],
-  "relevance_score": 12
- },
- {
-  "id": "news_a845d4703b450e5a0d8f",
-  "date": "2026-11-14",
-  "published_at": "2026-11-14T05:07+08:00",
-  "fetched_at": "2026-11-14T06:46+08:00",
-  "title": "华泰期货:惜售情绪升温,猪价维持震荡",
-  "summary": "",
-  "source": "新浪财经",
-  "type": "价格行情",
-  "url": "https://finance.sina.cn/futuremarket/qsyw/2026-11-13/detail-iniypzqm3708801.d.html",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "猪价"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_26f9e4d88bae65f23c44",
-  "date": "2026-11-14",
-  "published_at": "2026-11-14T01:51+08:00",
-  "fetched_at": "2026-11-14T06:46+08:00",
-  "title": "港股异动丨猪肉股短线走强,中粮家佳康涨4.2%、牧原涨近4%,猪价低位温和修复",
-  "summary": "",
-  "source": "新浪财经_金融信息服务商",
-  "type": "价格行情",
-  "url": "https://finance.sina.cn/2026-11-13/detail-iniypzqk8120561.d.html",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "猪价"
   ],
   "relevance_score": 8
  }
