@@ -1,5 +1,24 @@
 [
  {
+  "id": "news_bb5c83ccb4537ebae78e",
+  "date": "2026-12-15",
+  "published_at": "2026-12-15T13:33+08:00",
+  "fetched_at": "2026-12-15T14:17+08:00",
+  "title": "供需趋于宽松,12月玉米市场价格偏弱_期市动态",
+  "summary": "",
+  "source": "中金在线",
+  "type": "价格行情",
+  "url": "http://futures.cnfol.com/qishidongtai/20261215/32447005.shtml",
+  "company": "",
+  "material_ids": [
+   "C"
+  ],
+  "matched_keywords": [
+   "玉米"
+  ],
+  "relevance_score": 8
+ },
+ {
   "id": "news_2cea7f986159519d36de",
   "date": "2026-12-15",
   "published_at": "2026-12-15T13:05+08:00",
@@ -171,6 +190,25 @@
   ],
   "matched_keywords": [
    "猪价"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_0ddb0db64a6397d4b7a6",
+  "date": "2026-12-15",
+  "published_at": "2026-12-15T01:23+08:00",
+  "fetched_at": "2026-12-15T14:17+08:00",
+  "title": "12月14日华东市场聚酯瓶片价格下滑",
+  "summary": "",
+  "source": "东方财富网",
+  "type": "价格行情",
+  "url": "https://wap.eastmoney.com/a/202612143954551229.html",
+  "company": "",
+  "material_ids": [
+   "PR"
+  ],
+  "matched_keywords": [
+   "聚酯瓶片"
   ],
   "relevance_score": 8
  },
@@ -366,6 +404,25 @@
   "relevance_score": 8
  },
  {
+  "id": "news_8e120521745c7cef890d",
+  "date": "2026-12-14",
+  "published_at": "2026-12-14T10:40+08:00",
+  "fetched_at": "2026-12-15T14:17+08:00",
+  "title": "库存略超预期,棕榈油利空兑现迎反弹",
+  "summary": "",
+  "source": "同花顺",
+  "type": "价格行情",
+  "url": "https://news.10jqka.com.cn/20261214/c682835804.shtml",
+  "company": "",
+  "material_ids": [
+   "P"
+  ],
+  "matched_keywords": [
+   "棕榈油"
+  ],
+  "relevance_score": 8
+ },
+ {
   "id": "news_73133e48d5d98a025a92",
   "date": "2026-12-14",
   "published_at": "2026-12-14T09:39+08:00",
@@ -534,6 +591,25 @@
   ],
   "matched_keywords": [
    "鱼油"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_dcc77e94840923316ec0",
+  "date": "2026-12-13",
+  "published_at": "2026-12-13T19:28+08:00",
+  "fetched_at": "2026-12-15T14:17+08:00",
+  "title": "农林牧渔行业周报:肉奶价格持续上涨,关注牧业景气上行_行业研究_研报",
+  "summary": "",
+  "source": "证券之星",
+  "type": "价格行情",
+  "url": "https://stock.stockstar.com/JC2026121300009923.shtml",
+  "company": "",
+  "material_ids": [
+   "RAW_MILK"
+  ],
+  "matched_keywords": [
+   "奶价"
   ],
   "relevance_score": 8
  },
@@ -9596,83 +9672,5 @@
    "棕榈油"
   ],
   "relevance_score": 8
- },
- {
-  "id": "news_a5b509edafd7019636c4",
-  "date": "2026-11-16",
-  "published_at": "2026-11-16T11:08+08:00",
-  "fetched_at": "2026-11-17T02:05+08:00",
-  "title": "港股异动 | 机构预计合同奶价温和上行,乳业股延续近期涨势,蒙牛乳业涨逾3.5% 港美股资讯",
-  "summary": "",
-  "source": "华盛通",
-  "type": "价格行情",
-  "url": "https://www.hstong.com/news/detail/26111610351404470",
-  "company": "",
-  "material_ids": [
-   "RAW_MILK"
-  ],
-  "matched_keywords": [
-   "奶价"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_e13cb71508a7fe7164aa",
-  "date": "2026-11-16",
-  "published_at": "2026-11-16T10:55+08:00",
-  "fetched_at": "2026-11-16T15:44+08:00",
-  "title": "华泰期货:需求提振支撑,生猪价格宽幅震荡",
-  "summary": "",
-  "source": "新浪财经",
-  "type": "价格行情",
-  "url": "https://finance.sina.cn/2026-11-16/detail-iniywwzf1282486.d.html",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪",
-   "猪价"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_fea948606a5943d5194c",
-  "date": "2026-11-16",
-  "published_at": "2026-11-16T10:54+08:00",
-  "fetched_at": "2026-11-16T15:44+08:00",
-  "title": "全球鱼油原料供应趋紧,UndoAge营养工厂赴秘鲁对接上游供应链",
-  "summary": "",
-  "source": "中国经营网",
-  "type": "供需动态",
-  "url": "http://www.cb.com.cn/index/show/gd/cv/cv1362630331493",
-  "company": "",
-  "material_ids": [
-   "FISHOIL"
-  ],
-  "matched_keywords": [
-   "鱼油"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_50cec3cc21e19bf2425a",
-  "date": "2026-11-16",
-  "published_at": "2026-11-16T10:53+08:00",
-  "fetched_at": "2026-11-16T15:44+08:00",
-  "title": "猪价低位磨底、产能加速去化 生猪产业站上周期十字路口",
-  "summary": "现货创年内新低,期货价格反映远期预期 现货端,11 月生猪价格仍在低位运行。农业农村部监测,11 月 13 日全国农产品批发市场猪肉平均价格为 14.79 元/公斤,较前一日下降 0.4%。",
-  "source": "中国网财经",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611163931647622.html",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪",
-   "猪价"
-  ],
-  "relevance_score": 12
  }
 ]

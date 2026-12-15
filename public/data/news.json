@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-15T13:26+08:00",
+ "updated_at": "2026-12-15T14:17+08:00",
  "refresh_minutes": 30,
  "item_count": 200,
  "source_counts": {
@@ -8,9 +8,9 @@
   "Dairy News Today": 2,
   "DairyNews.today": 1,
   "Dairynews.today": 2,
-  "IndexBox": 9,
+  "IndexBox": 8,
   "Jiemian.com": 1,
-  "Moomoo": 6,
+  "Moomoo": 4,
   "PotatoPro": 1,
   "QQ News": 3,
   "Sohu": 15,
@@ -21,7 +21,7 @@
   "上观新闻": 2,
   "东吴期货": 1,
   "东方财富研究中心": 2,
-  "东方财富网": 2,
+  "东方财富网": 3,
   "东海期货": 1,
   "中华网": 4,
   "中华网财经": 1,
@@ -37,7 +37,7 @@
   "南华期货": 1,
   "南方财经网": 15,
   "南方都市报": 1,
-  "同花顺": 10,
+  "同花顺": 11,
   "同花顺财经": 13,
   "国信期货": 1,
   "国家粮食和物资储备局": 2,
@@ -68,7 +68,7 @@
   "第一财经": 2,
   "腾讯新闻": 3,
   "蓝鲸新闻": 1,
-  "证券之星": 14,
+  "证券之星": 15,
   "证券时报": 1,
   "财联社": 4,
   "阳江新闻网": 1,
@@ -248,6 +248,25 @@
    ],
    "matched_keywords": [
     "猪价"
+   ],
+   "relevance_score": 8
+  },
+  {
+   "id": "news_0ddb0db64a6397d4b7a6",
+   "date": "2026-12-15",
+   "published_at": "2026-12-15T01:23+08:00",
+   "fetched_at": "2026-12-15T14:17+08:00",
+   "title": "12月14日华东市场聚酯瓶片价格下滑",
+   "summary": "",
+   "source": "东方财富网",
+   "type": "价格行情",
+   "url": "https://wap.eastmoney.com/a/202612143954551229.html",
+   "company": "",
+   "material_ids": [
+    "PR"
+   ],
+   "matched_keywords": [
+    "聚酯瓶片"
    ],
    "relevance_score": 8
   },
@@ -443,6 +462,25 @@
    "relevance_score": 8
   },
   {
+   "id": "news_8e120521745c7cef890d",
+   "date": "2026-12-14",
+   "published_at": "2026-12-14T10:40+08:00",
+   "fetched_at": "2026-12-15T14:17+08:00",
+   "title": "库存略超预期,棕榈油利空兑现迎反弹",
+   "summary": "",
+   "source": "同花顺",
+   "type": "价格行情",
+   "url": "https://news.10jqka.com.cn/20261214/c682835804.shtml",
+   "company": "",
+   "material_ids": [
+    "P"
+   ],
+   "matched_keywords": [
+    "棕榈油"
+   ],
+   "relevance_score": 8
+  },
+  {
    "id": "news_73133e48d5d98a025a92",
    "date": "2026-12-14",
    "published_at": "2026-12-14T09:39+08:00",
@@ -573,6 +611,25 @@
    ],
    "matched_keywords": [
     "鱼油"
+   ],
+   "relevance_score": 8
+  },
+  {
+   "id": "news_dcc77e94840923316ec0",
+   "date": "2026-12-13",
+   "published_at": "2026-12-13T19:28+08:00",
+   "fetched_at": "2026-12-15T14:17+08:00",
+   "title": "农林牧渔行业周报:肉奶价格持续上涨,关注牧业景气上行_行业研究_研报",
+   "summary": "",
+   "source": "证券之星",
+   "type": "价格行情",
+   "url": "https://stock.stockstar.com/JC2026121300009923.shtml",
+   "company": "",
+   "material_ids": [
+    "RAW_MILK"
+   ],
+   "matched_keywords": [
+    "奶价"
    ],
    "relevance_score": 8
   },
@@ -3877,63 +3934,6 @@
     "大豆"
    ],
    "relevance_score": 12
-  },
-  {
-   "id": "news_3d2840fe637ef2a0572e",
-   "date": "2026-12-02",
-   "published_at": "2026-12-02T01:30+08:00",
-   "fetched_at": "2026-12-03T08:55+08:00",
-   "title": "美国农业部2026年12月1日晨间生猪报告:采购量、胴体价格及各州数据 - 新闻和统计",
-   "summary": "",
-   "source": "IndexBox",
-   "type": "价格行情",
-   "url": "https://www.indexbox.io/zh-hans/blog/usda-daily-direct-morning-hog-report-for-december-1-2026-mixed-purchase-volumes-and-negotiated-carcass-pricing/",
-   "company": "",
-   "material_ids": [
-    "LH"
-   ],
-   "matched_keywords": [
-    "生猪"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_ff2eac63065ec6b2d888",
-   "date": "2026-12-02",
-   "published_at": "2026-12-02T00:00+08:00",
-   "fetched_at": "2026-12-05T20:30+08:00",
-   "title": "豆油跨期2801/2901 (ZL2801-ZL2901) 期货",
-   "summary": "",
-   "source": "Moomoo",
-   "type": "价格行情",
-   "url": "https://www.moomoo.com/hans/futures/ZL2801-ZL2901-US",
-   "company": "",
-   "material_ids": [
-    "Y"
-   ],
-   "matched_keywords": [
-    "豆油"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_d426d0ab13166e6e0cf7",
-   "date": "2026-12-02",
-   "published_at": "2026-12-02T00:00+08:00",
-   "fetched_at": "2026-12-06T19:31+08:00",
-   "title": "豆油跨期2709/2903 (ZL2709-ZL2903) 期货",
-   "summary": "",
-   "source": "Moomoo",
-   "type": "价格行情",
-   "url": "https://www.moomoo.com/hans/futures/ZL2709-ZL2903-US",
-   "company": "",
-   "material_ids": [
-    "Y"
-   ],
-   "matched_keywords": [
-    "豆油"
-   ],
-   "relevance_score": 8
   }
  ]
 }
