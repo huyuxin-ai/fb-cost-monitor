@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14T16:41+08:00",
+ "updated_at": "2026-12-15T13:26+08:00",
  "refresh_minutes": 30,
  "item_count": 200,
  "source_counts": {
@@ -8,9 +8,9 @@
   "Dairy News Today": 2,
   "DairyNews.today": 1,
   "Dairynews.today": 2,
-  "IndexBox": 10,
+  "IndexBox": 9,
   "Jiemian.com": 1,
-  "Moomoo": 9,
+  "Moomoo": 6,
   "PotatoPro": 1,
   "QQ News": 3,
   "Sohu": 15,
@@ -23,12 +23,13 @@
   "东方财富研究中心": 2,
   "东方财富网": 2,
   "东海期货": 1,
-  "中华网": 3,
+  "中华网": 4,
   "中华网财经": 1,
   "中国证券报·中证网": 1,
   "中国金融信息网": 2,
   "中州期货": 1,
   "中新经纬": 2,
+  "中财网": 1,
   "五矿期货": 1,
   "凤凰网": 2,
   "创业邦": 1,
@@ -37,13 +38,17 @@
   "南方财经网": 15,
   "南方都市报": 1,
   "同花顺": 10,
-  "同花顺财经": 14,
+  "同花顺财经": 13,
   "国信期货": 1,
+  "国家粮食和物资储备局": 2,
   "国际金融报": 1,
+  "大河财立方": 1,
   "央视新闻客户端": 1,
   "央视财经": 1,
   "安粮期货": 1,
   "导油网": 1,
+  "广州日报新花城": 1,
+  "弘业期货": 1,
   "新京报": 1,
   "新华财经": 5,
   "新浪网": 3,
@@ -51,21 +56,19 @@
   "新浪财经_金融信息服务商": 4,
   "旅日侨网": 1,
   "时代周报": 2,
-  "期货日报": 6,
+  "期货日报": 7,
   "母婴行业观察": 1,
-  "每日印尼": 1,
   "每日经济新闻": 6,
   "永安期货": 1,
   "海报新闻": 2,
   "深圳商报·读创": 1,
   "温州新闻网": 1,
   "澎湃新闻": 1,
-  "申银万国期货": 1,
   "界面新闻": 1,
   "第一财经": 2,
   "腾讯新闻": 3,
   "蓝鲸新闻": 1,
-  "证券之星": 15,
+  "证券之星": 14,
   "证券时报": 1,
   "财联社": 4,
   "阳江新闻网": 1,
@@ -73,6 +76,200 @@
   "马来西亚东方日报": 1
  },
  "items": [
+  {
+   "id": "news_2cea7f986159519d36de",
+   "date": "2026-12-15",
+   "published_at": "2026-12-15T13:05+08:00",
+   "fetched_at": "2026-12-15T13:26+08:00",
+   "title": "预计12月底油厂豆粕库存在110万吨左右",
+   "summary": "11月进口大豆到港量减少,12月国内油厂开机率较前期小幅下滑,大豆周度压榨量降至190万吨左右,豆粕产出略有减少。下游养殖行业仍处于亏损区间,饲料厂节前备货需求有限,预计12月底油厂豆粕库存维持当前水平,在110万吨左右,同比变化不大。",
+   "source": "国家粮食和物资储备局",
+   "type": "供需动态",
+   "url": "https://finance.eastmoney.com/a/202612153955627967.html",
+   "company": "",
+   "material_ids": [
+    "M"
+   ],
+   "matched_keywords": [
+    "豆粕"
+   ],
+   "relevance_score": 12
+  },
+  {
+   "id": "news_78584383dfecd3081a95",
+   "date": "2026-12-15",
+   "published_at": "2026-12-15T12:42+08:00",
+   "fetched_at": "2026-12-15T13:26+08:00",
+   "title": "PTA期货二十年:厚植产业根基,链接全球市场",
+   "summary": "",
+   "source": "大河财立方",
+   "type": "价格行情",
+   "url": "https://www.dahecube.com/article/295893.html",
+   "company": "",
+   "material_ids": [
+    "TA"
+   ],
+   "matched_keywords": [
+    "pta"
+   ],
+   "relevance_score": 8
+  },
+  {
+   "id": "news_174fc2f47a10ffba0710",
+   "date": "2026-12-15",
+   "published_at": "2026-12-15T11:44+08:00",
+   "fetched_at": "2026-12-15T13:26+08:00",
+   "title": "【现货】12月15日马来西亚棕榈油现货价格汇总",
+   "summary": "",
+   "source": "同花顺",
+   "type": "价格行情",
+   "url": "https://news.10jqka.com.cn/20261215/c682885956.shtml",
+   "company": "",
+   "material_ids": [
+    "P"
+   ],
+   "matched_keywords": [
+    "棕榈油"
+   ],
+   "relevance_score": 8
+  },
+  {
+   "id": "news_07281bac41ac8c2dc5dd",
+   "date": "2026-12-15",
+   "published_at": "2026-12-15T11:19+08:00",
+   "fetched_at": "2026-12-15T13:26+08:00",
+   "title": "上周国内大豆商业库存上升 豆粕稳定",
+   "summary": "监测显示,12月11日,全国主要油厂进口大豆库存880万吨,周环比上升37万吨,月环比上升83万吨,同比上升201万吨,较过去三年均值上升261万吨;豆粕库存112万吨,周环比基本持平,月环比下降9万吨,同比上升2万吨,较过去三年同期均值上升25万吨。",
+   "source": "国家粮食和物资储备局",
+   "type": "供需动态",
+   "url": "https://finance.eastmoney.com/a/202612153955604350.html",
+   "company": "",
+   "material_ids": [
+    "M",
+    "A"
+   ],
+   "matched_keywords": [
+    "豆粕",
+    "大豆"
+   ],
+   "relevance_score": 12
+  },
+  {
+   "id": "news_d3d3ed9560da07a06814",
+   "date": "2026-12-15",
+   "published_at": "2026-12-15T10:53+08:00",
+   "fetched_at": "2026-12-15T13:26+08:00",
+   "title": "鱼油价格暴涨近80%:厄尔尼诺致原料供应持续承压",
+   "summary": "",
+   "source": "广州日报新花城",
+   "type": "价格行情",
+   "url": "https://huacheng.gz-cmc.com/pages/2026/12/15/5cf2f782763d4a959f1cc2130f3fe618.html",
+   "company": "",
+   "material_ids": [
+    "FISHOIL"
+   ],
+   "matched_keywords": [
+    "鱼油"
+   ],
+   "relevance_score": 8
+  },
+  {
+   "id": "news_3129080791a053ee11e1",
+   "date": "2026-12-15",
+   "published_at": "2026-12-15T09:32+08:00",
+   "fetched_at": "2026-12-15T13:26+08:00",
+   "title": "猪价下跌“猛抬头” 12月15日价格 供需变化引跌势",
+   "summary": "",
+   "source": "中华网",
+   "type": "价格行情",
+   "url": "https://news.china.com/socialgd/10000169/20261215/50043603.html",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "猪价"
+   ],
+   "relevance_score": 8
+  },
+  {
+   "id": "news_55c9c54ab2ac248d1afe",
+   "date": "2026-12-15",
+   "published_at": "2026-12-15T08:56+08:00",
+   "fetched_at": "2026-12-15T13:26+08:00",
+   "title": "阶段性需求好转 猪价短期有望回升",
+   "summary": "在此背景下,生猪需求大概率回升,并提振期现货价格。但需求旺季提振作用或有限,生猪价格趋势性上涨仍需供需基本面出现实质改善。后期不排除因预期落空带来猪价回调的风险。 阶段性供给压力不容忽视 供应端压力主要体现在两个方面。一方面,出栏均重或继续高于去年同期。",
+   "source": "期货日报",
+   "type": "价格行情",
+   "url": "https://finance.eastmoney.com/a/202612153955456321.html",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "猪价",
+    "生猪"
+   ],
+   "relevance_score": 12
+  },
+  {
+   "id": "news_9600f1327cd61f83ed95",
+   "date": "2026-12-15",
+   "published_at": "2026-12-15T08:36+08:00",
+   "fetched_at": "2026-12-15T13:26+08:00",
+   "title": "农产品 | 猪价低迷 养殖亏损严重",
+   "summary": "豆粕/菜粕:隔夜美豆跌近1%,南美天气良好及美元走强不利。连粕跌近1%,国内大豆进口回落,油厂开机率回落。豆粕库存增。 玉米:隔夜美盘反弹小涨,连盘反弹小涨。国内新粮购销偏慢,东北严重惜售。寒潮影响物流,压力后移。 生猪:猪价低迷,养殖亏损严重。",
+   "source": "弘业期货",
+   "type": "价格行情",
+   "url": "https://finance.eastmoney.com/a/202612153955329856.html",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "猪价",
+    "生猪"
+   ],
+   "relevance_score": 12
+  },
+  {
+   "id": "news_e375b09c829c01b3bab1",
+   "date": "2026-12-15",
+   "published_at": "2026-12-15T06:22+08:00",
+   "fetched_at": "2026-12-15T13:26+08:00",
+   "title": "12月15日猪价:180°大变!猪价“雷霆”下跌,跌回“原价”?",
+   "summary": "",
+   "source": "Sohu",
+   "type": "价格行情",
+   "url": "https://m.sohu.com/a/1114714800_120238851",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "猪价"
+   ],
+   "relevance_score": 8
+  },
+  {
+   "id": "news_f59ba112b7403f0eb740",
+   "date": "2026-12-14",
+   "published_at": "2026-12-14T22:24+08:00",
+   "fetched_at": "2026-12-15T13:26+08:00",
+   "title": "立华股份(300761):2027年度开展原料、生猪套期保值业务",
+   "summary": "",
+   "source": "中财网",
+   "type": "供需动态",
+   "url": "https://www.cfi.net.cn/p20261214003058.html",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "生猪"
+   ],
+   "relevance_score": 8
+  },
   {
    "id": "news_4638d1b7b3f8b4384b59",
    "date": "2026-12-14",
@@ -110,6 +307,26 @@
     "生猪"
    ],
    "relevance_score": 11
+  },
+  {
+   "id": "news_19b9354da26254842973",
+   "date": "2026-12-14",
+   "published_at": "2026-12-14T14:40+08:00",
+   "fetched_at": "2026-12-15T13:26+08:00",
+   "title": "农业行业周报:本周生猪价格环比下滑,持续关注产能去化_行业研究_研报",
+   "summary": "",
+   "source": "证券之星",
+   "type": "价格行情",
+   "url": "https://stock.stockstar.com/JC2026121400019022.shtml",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "生猪",
+    "猪价"
+   ],
+   "relevance_score": 8
   },
   {
    "id": "news_3749a8f26d7e02116d9e",
@@ -3715,217 +3932,6 @@
    ],
    "matched_keywords": [
     "豆油"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_a6b719186a53bc9569fc",
-   "date": "2026-12-02",
-   "published_at": "2026-12-02T00:00+08:00",
-   "fetched_at": "2026-12-03T08:55+08:00",
-   "title": "豆油跨期2812/2908 (ZL2812-ZL2908) 期货",
-   "summary": "",
-   "source": "Moomoo",
-   "type": "价格行情",
-   "url": "https://www.moomoo.com/hans/futures/ZL2812-ZL2908-US",
-   "company": "",
-   "material_ids": [
-    "Y"
-   ],
-   "matched_keywords": [
-    "豆油"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_5c890d525802ccfc756a",
-   "date": "2026-12-02",
-   "published_at": "2026-12-02T00:00+08:00",
-   "fetched_at": "2026-12-04T09:50+08:00",
-   "title": "豆油跨期2808/2905 (ZL2808-ZL2905) 期货",
-   "summary": "",
-   "source": "Moomoo",
-   "type": "价格行情",
-   "url": "https://www.moomoo.com/hans/futures/ZL2808-ZL2905-US",
-   "company": "",
-   "material_ids": [
-    "Y"
-   ],
-   "matched_keywords": [
-    "豆油"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_4f6c7a6fa1bf78f641ea",
-   "date": "2026-12-02",
-   "published_at": "2026-12-02T00:00+08:00",
-   "fetched_at": "2026-12-04T21:40+08:00",
-   "title": "豆油跨期2805/2909 (ZL2805-ZL2909) 期货",
-   "summary": "",
-   "source": "Moomoo",
-   "type": "价格行情",
-   "url": "https://www.moomoo.com/hans/futures/ZL2805-ZL2909-US",
-   "company": "",
-   "material_ids": [
-    "Y"
-   ],
-   "matched_keywords": [
-    "豆油"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_8d9b4c09c121114e10af",
-   "date": "2026-12-01",
-   "published_at": "2026-12-01T22:31+08:00",
-   "fetched_at": "2026-12-02T10:03+08:00",
-   "title": "小丽逛菜场|猪肉价格持续下跌,对消费者是好事吗?",
-   "summary": "",
-   "source": "Sohu",
-   "type": "价格行情",
-   "url": "https://m.sohu.com/a/1109018440_121448078",
-   "company": "",
-   "material_ids": [
-    "LH"
-   ],
-   "matched_keywords": [
-    "猪肉价格"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_cd094bbddf99c1ac0494",
-   "date": "2026-12-01",
-   "published_at": "2026-12-01T22:30+08:00",
-   "fetched_at": "2026-12-03T08:55+08:00",
-   "title": "美国农业部生猪报告:2026年12月1日每日直接采购量与价格 - 新闻和统计",
-   "summary": "",
-   "source": "IndexBox",
-   "type": "价格行情",
-   "url": "https://www.indexbox.io/zh-hans/blog/usda-daily-direct-prior-day-hog-report-for-december-1-2026/",
-   "company": "",
-   "material_ids": [
-    "LH"
-   ],
-   "matched_keywords": [
-    "生猪"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_9332f13cd401312d3ae2",
-   "date": "2026-12-01",
-   "published_at": "2026-12-01T21:15+08:00",
-   "fetched_at": "2026-12-02T10:03+08:00",
-   "title": "生猪:市场整体供需平衡维持 部分市场价格支撑性强",
-   "summary": "近期各省仔猪价格继续上调,涨幅10-20元每头,断奶苗主流80-120元每头,南方普遍偏高,整体补栏积极性有所提升。各地来看,辽宁散户补栏一般,河南猪苗充足,山东、四川补栏增加,两广补栏未大幅增量。",
-   "source": "申银万国期货",
-   "type": "价格行情",
-   "url": "https://finance.eastmoney.com/a/202612013944332855.html",
-   "company": "",
-   "material_ids": [
-    "LH"
-   ],
-   "matched_keywords": [
-    "生猪",
-    "猪价",
-    "仔猪"
-   ],
-   "relevance_score": 12
-  },
-  {
-   "id": "news_54c9fea8ef83ce4a12df",
-   "date": "2026-12-01",
-   "published_at": "2026-12-01T20:22+08:00",
-   "fetched_at": "2026-12-02T10:03+08:00",
-   "title": "齐峰新材(002521.SZ):持续跟踪木浆、钛白粉等核心原材料价格走势_公司新闻",
-   "summary": "",
-   "source": "证券之星",
-   "type": "价格行情",
-   "url": "https://finance.stockstar.com/IG2026120100037834.shtml",
-   "company": "",
-   "material_ids": [
-    "SP"
-   ],
-   "matched_keywords": [
-    "木浆"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_88eb1859207fffc48b37",
-   "date": "2026-12-01",
-   "published_at": "2026-12-01T15:33+08:00",
-   "fetched_at": "2026-12-03T18:33+08:00",
-   "title": "【收评】棕榈油日内下跌0.77% 机构称马棕产量环比下滑 短期油脂价格仍面临压力",
-   "summary": "",
-   "source": "同花顺财经",
-   "type": "价格行情",
-   "url": "https://m.10jqka.com.cn/20261201/c682404169.shtml",
-   "company": "",
-   "material_ids": [
-    "P"
-   ],
-   "matched_keywords": [
-    "棕榈油"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_119b5cdb1299784860f0",
-   "date": "2026-12-01",
-   "published_at": "2026-12-01T15:33+08:00",
-   "fetched_at": "2026-12-02T10:03+08:00",
-   "title": "【收评】生猪日内下跌1.87% 机构称生猪期现底部或已出现,反弹持续性有待考证",
-   "summary": "",
-   "source": "同花顺",
-   "type": "价格行情",
-   "url": "https://m.10jqka.com.cn/20261201/c682404120.shtml",
-   "company": "",
-   "material_ids": [
-    "LH"
-   ],
-   "matched_keywords": [
-    "生猪"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_da663abf7df013a1db21",
-   "date": "2026-12-01",
-   "published_at": "2026-12-01T15:31+08:00",
-   "fetched_at": "2026-12-02T14:03+08:00",
-   "title": "12月1日PTA期货收盘上涨0.03%,报6060元_综合资讯",
-   "summary": "",
-   "source": "证券之星",
-   "type": "价格行情",
-   "url": "https://futures.stockstar.com/RB2026120100021150.shtml",
-   "company": "",
-   "material_ids": [
-    "TA"
-   ],
-   "matched_keywords": [
-    "pta"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_00c52930bb5138ccf6ef",
-   "date": "2026-12-01",
-   "published_at": "2026-12-01T14:56+08:00",
-   "fetched_at": "2026-12-02T10:03+08:00",
-   "title": "中国棕榈油进口冲高库存高企现反转",
-   "summary": "",
-   "source": "每日印尼",
-   "type": "供需动态",
-   "url": "https://www.indonesia-daily.com/page_53418.html",
-   "company": "",
-   "material_ids": [
-    "P"
-   ],
-   "matched_keywords": [
-    "棕榈油"
    ],
    "relevance_score": 8
   }
