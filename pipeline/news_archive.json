@@ -1,5 +1,44 @@
 [
  {
+  "id": "news_a1e8684d1c3aa6e615fc",
+  "date": "2026-12-16",
+  "published_at": "2026-12-16T10:37+08:00",
+  "fetched_at": "2026-12-16T11:50+08:00",
+  "title": "2连跌,猪价下跌“跌猛了”!供应增加需求减退",
+  "summary": "",
+  "source": "中华网",
+  "type": "价格行情",
+  "url": "https://news.china.com/socialgd/10000169/20261216/50048785.html",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "猪价"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_33d35d760e57bbac031c",
+  "date": "2026-12-16",
+  "published_at": "2026-12-16T10:34+08:00",
+  "fetched_at": "2026-12-16T11:50+08:00",
+  "title": "肥标价差提升缓慢,淘汰母猪价格上涨空间有限",
+  "summary": "卓创资讯生猪市场分析师王亚男 【导语】12月份属于需求旺季,常规情况下大猪或带动淘汰母猪走货情况好转,对淘汰母猪价格有一定支撑作用。",
+  "source": "新浪财经",
+  "type": "价格行情",
+  "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-16/doc-inkehukt1900284.shtml",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "猪价",
+   "生猪"
+  ],
+  "relevance_score": 12
+ },
+ {
   "id": "news_1f15133022b9c5d3a2c1",
   "date": "2026-12-16",
   "published_at": "2026-12-16T10:24+08:00",
@@ -9624,45 +9663,5 @@
    "生猪"
   ],
   "relevance_score": 12
- },
- {
-  "id": "news_ea6399c9d3fe643147d8",
-  "date": "2026-11-16",
-  "published_at": "2026-11-16T20:26+08:00",
-  "fetched_at": "2026-11-17T09:57+08:00",
-  "title": "11月第2周生猪价格环比跌3.0% 猪肉价格环比跌1.2%",
-  "summary": "专家分析认为,上周气温下降带动猪肉消费增加,但市场供应总体宽松,生猪和猪肉价格有所下跌。展望后市,预计本周生猪和猪肉价格窄幅震荡、有望企稳。",
-  "source": "财联社",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611163932018637.html",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪",
-   "猪价",
-   "猪肉价格"
-  ],
-  "relevance_score": 12
- },
- {
-  "id": "news_f5a0c3f4625e3976b51c",
-  "date": "2026-11-16",
-  "published_at": "2026-11-16T20:26+08:00",
-  "fetched_at": "2026-11-17T02:05+08:00",
-  "title": "日本原奶增产2.5%,脱脂奶粉库存达8万吨",
-  "summary": "",
-  "source": "Dairynews.today",
-  "type": "供需动态",
-  "url": "https://dairynews.today/cn/news/jap_n_produce_m_s_leche_y_acumula_80_000_toneladas_de_leche_desnatada_en_polvo_4673981.html",
-  "company": "",
-  "material_ids": [
-   "RAW_MILK"
-  ],
-  "matched_keywords": [
-   "原奶"
-  ],
-  "relevance_score": 8
  }
 ]

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T10:32+08:00",
+ "updated_at": "2026-12-16T11:50+08:00",
  "refresh_minutes": 30,
  "item_count": 200,
  "source_counts": {
@@ -24,7 +24,7 @@
   "东方财富研究中心": 2,
   "东方财富网": 3,
   "东海期货": 1,
-  "中华网": 4,
+  "中华网": 5,
   "中华网财经": 1,
   "中国证券报·中证网": 1,
   "中国金融信息网": 2,
@@ -39,7 +39,7 @@
   "南方财经网": 15,
   "南方都市报": 1,
   "同花顺": 12,
-  "同花顺财经": 13,
+  "同花顺财经": 11,
   "国信期货": 1,
   "国家粮食和物资储备局": 2,
   "国际金融报": 1,
@@ -53,7 +53,7 @@
   "新京报": 1,
   "新华财经": 5,
   "新浪网": 3,
-  "新浪财经": 11,
+  "新浪财经": 12,
   "新浪财经_金融信息服务商": 3,
   "旅日侨网": 1,
   "时代周报": 2,
@@ -78,6 +78,45 @@
   "马来西亚东方日报": 1
  },
  "items": [
+  {
+   "id": "news_a1e8684d1c3aa6e615fc",
+   "date": "2026-12-16",
+   "published_at": "2026-12-16T10:37+08:00",
+   "fetched_at": "2026-12-16T11:50+08:00",
+   "title": "2连跌,猪价下跌“跌猛了”!供应增加需求减退",
+   "summary": "",
+   "source": "中华网",
+   "type": "价格行情",
+   "url": "https://news.china.com/socialgd/10000169/20261216/50048785.html",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "猪价"
+   ],
+   "relevance_score": 8
+  },
+  {
+   "id": "news_33d35d760e57bbac031c",
+   "date": "2026-12-16",
+   "published_at": "2026-12-16T10:34+08:00",
+   "fetched_at": "2026-12-16T11:50+08:00",
+   "title": "肥标价差提升缓慢,淘汰母猪价格上涨空间有限",
+   "summary": "卓创资讯生猪市场分析师王亚男 【导语】12月份属于需求旺季,常规情况下大猪或带动淘汰母猪走货情况好转,对淘汰母猪价格有一定支撑作用。",
+   "source": "新浪财经",
+   "type": "价格行情",
+   "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-16/doc-inkehukt1900284.shtml",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "猪价",
+    "生猪"
+   ],
+   "relevance_score": 12
+  },
   {
    "id": "news_1f15133022b9c5d3a2c1",
    "date": "2026-12-16",
@@ -3902,44 +3941,6 @@
     "生猪"
    ],
    "relevance_score": 11
-  },
-  {
-   "id": "news_cba4fe6af3a58d166dbf",
-   "date": "2026-12-02",
-   "published_at": "2026-12-02T15:29+08:00",
-   "fetched_at": "2026-12-03T18:33+08:00",
-   "title": "【收评】豆油日内上涨1.42% 机构称原油带动美豆反弹,油脂强于蛋白粕",
-   "summary": "",
-   "source": "同花顺财经",
-   "type": "价格行情",
-   "url": "https://m.10jqka.com.cn/20261202/c682453207.shtml",
-   "company": "",
-   "material_ids": [
-    "Y"
-   ],
-   "matched_keywords": [
-    "豆油"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_309ba17c83126afd6edc",
-   "date": "2026-12-02",
-   "published_at": "2026-12-02T15:29+08:00",
-   "fetched_at": "2026-12-05T05:52+08:00",
-   "title": "【收评】生猪日内下跌0.26% 机构称生猪鸡蛋期价近弱远强,维持谨慎看多",
-   "summary": "",
-   "source": "同花顺财经",
-   "type": "价格行情",
-   "url": "https://m.10jqka.com.cn/20261202/c682453499.shtml",
-   "company": "",
-   "material_ids": [
-    "LH"
-   ],
-   "matched_keywords": [
-    "生猪"
-   ],
-   "relevance_score": 8
   }
  ]
 }
