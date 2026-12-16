@@ -1,5 +1,25 @@
 [
  {
+  "id": "news_0353b52a55b0f7475205",
+  "date": "2026-12-17",
+  "published_at": "2026-12-17T06:02+08:00",
+  "fetched_at": "2026-12-17T06:16+08:00",
+  "title": "猪价持续低位运行,养殖端承压明显—— 生猪行业寒冬谋突围",
+  "summary": "接下来他准备扩大代养规模,采用豆粕减量技术降低饲养成本。 遂川县生猪养殖传统悠久,目前有大中小规模养猪场43家、散养户346个。在众多养猪场里,大汾华丰牧业养殖场并不起眼。场主彭文求打算改养小黑猪,另寻出路。 直面行业压力,头部企业积极响应产能调控。",
+  "source": "经济日报",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/a/202612173957275325.html",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "生猪",
+   "猪价"
+  ],
+  "relevance_score": 12
+ },
+ {
   "id": "news_54acfbf08f227a58c765",
   "date": "2026-12-17",
   "published_at": "2026-12-17T01:57+08:00",
@@ -648,6 +668,25 @@
   "source": "中财网",
   "type": "供需动态",
   "url": "https://www.cfi.net.cn/p20261214003058.html",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "生猪"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_f40ff774a7b82bac2d8f",
+  "date": "2026-12-14",
+  "published_at": "2026-12-14T16:00+08:00",
+  "fetched_at": "2026-12-17T06:16+08:00",
+  "title": "【仓单】12月14日大商所生猪期货仓单较上一日增长675手",
+  "summary": "",
+  "source": "同花顺",
+  "type": "价格行情",
+  "url": "https://news.10jqka.com.cn/20261214/c682858229.shtml",
   "company": "",
   "material_ids": [
    "LH"
@@ -9621,45 +9660,6 @@
   ],
   "matched_keywords": [
    "生猪"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_4dc2094f8d2247d1d485",
-  "date": "2026-11-17",
-  "published_at": "2026-11-17T22:00+08:00",
-  "fetched_at": "2026-11-17T02:05+08:00",
-  "title": "美国农业部生猪报告2026年11月17日:采购量涨跌互现,胴体价格 - 新闻和统计",
-  "summary": "",
-  "source": "IndexBox",
-  "type": "价格行情",
-  "url": "https://www.indexbox.io/zh-hans/blog/usda-daily-direct-prior-day-hog-report-for-november-17-2026-shows-mixed-purchase-volumes/",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_aa98a86aed79a29750f7",
-  "date": "2026-11-17",
-  "published_at": "2026-11-17T18:16+08:00",
-  "fetched_at": "2026-11-17T18:31+08:00",
-  "title": "原奶价格转正,C端还在过冬:乳企的下一战在茶饮店后厨?-36氪",
-  "summary": "",
-  "source": "36kr",
-  "type": "价格行情",
-  "url": "https://www.36kr.com/p/4073482794833031",
-  "company": "",
-  "material_ids": [
-   "RAW_MILK"
-  ],
-  "matched_keywords": [
-   "原奶",
-   "奶价"
   ],
   "relevance_score": 8
  }

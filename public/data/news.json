@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T03:02+08:00",
+ "updated_at": "2026-12-17T06:16+08:00",
  "refresh_minutes": 30,
  "item_count": 200,
  "source_counts": {
@@ -25,7 +25,7 @@
   "东吴期货": 1,
   "东方财富研究中心": 2,
   "东方财富网": 4,
-  "中华网": 5,
+  "中华网": 4,
   "中国证券报·中证网": 1,
   "中国金融信息网": 1,
   "中州期货": 1,
@@ -39,8 +39,8 @@
   "南华期货": 1,
   "南方财经网": 16,
   "南方都市报": 1,
-  "同花顺": 12,
-  "同花顺财经": 11,
+  "同花顺": 13,
+  "同花顺财经": 10,
   "国信期货": 1,
   "国家粮食和物资储备局": 2,
   "国际金融报": 1,
@@ -69,6 +69,7 @@
   "澎湃新闻": 1,
   "界面新闻": 1,
   "第一财经": 1,
+  "经济日报": 1,
   "网易新闻客户端": 1,
   "腾讯新闻": 2,
   "蓝鲸新闻": 1,
@@ -81,6 +82,26 @@
   "아시아경제": 1
  },
  "items": [
+  {
+   "id": "news_0353b52a55b0f7475205",
+   "date": "2026-12-17",
+   "published_at": "2026-12-17T06:02+08:00",
+   "fetched_at": "2026-12-17T06:16+08:00",
+   "title": "猪价持续低位运行,养殖端承压明显—— 生猪行业寒冬谋突围",
+   "summary": "接下来他准备扩大代养规模,采用豆粕减量技术降低饲养成本。 遂川县生猪养殖传统悠久,目前有大中小规模养猪场43家、散养户346个。在众多养猪场里,大汾华丰牧业养殖场并不起眼。场主彭文求打算改养小黑猪,另寻出路。 直面行业压力,头部企业积极响应产能调控。",
+   "source": "经济日报",
+   "type": "价格行情",
+   "url": "https://finance.eastmoney.com/a/202612173957275325.html",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "生猪",
+    "猪价"
+   ],
+   "relevance_score": 12
+  },
   {
    "id": "news_54acfbf08f227a58c765",
    "date": "2026-12-17",
@@ -692,6 +713,25 @@
    "source": "中财网",
    "type": "供需动态",
    "url": "https://www.cfi.net.cn/p20261214003058.html",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "生猪"
+   ],
+   "relevance_score": 8
+  },
+  {
+   "id": "news_f40ff774a7b82bac2d8f",
+   "date": "2026-12-14",
+   "published_at": "2026-12-14T16:00+08:00",
+   "fetched_at": "2026-12-17T06:16+08:00",
+   "title": "【仓单】12月14日大商所生猪期货仓单较上一日增长675手",
+   "summary": "",
+   "source": "同花顺",
+   "type": "价格行情",
+   "url": "https://news.10jqka.com.cn/20261214/c682858229.shtml",
    "company": "",
    "material_ids": [
     "LH"
@@ -3908,44 +3948,6 @@
     "猪价"
    ],
    "relevance_score": 12
-  },
-  {
-   "id": "news_e79be970bb1dcddddb33",
-   "date": "2026-12-03",
-   "published_at": "2026-12-03T15:06+08:00",
-   "fetched_at": "2026-12-03T18:33+08:00",
-   "title": "猪价上涨“如火如荼” 柳暗花明?新一轮上涨拐点来临",
-   "summary": "",
-   "source": "中华网",
-   "type": "价格行情",
-   "url": "https://news.china.com/socialgd/10000169/20261203/49933934.html",
-   "company": "",
-   "material_ids": [
-    "LH"
-   ],
-   "matched_keywords": [
-    "猪价"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_11b3feba3d8d68a9f86d",
-   "date": "2026-12-03",
-   "published_at": "2026-12-03T11:51+08:00",
-   "fetched_at": "2026-12-03T18:33+08:00",
-   "title": "【现货】12月3日马来西亚棕榈油现货价格汇总",
-   "summary": "",
-   "source": "同花顺财经",
-   "type": "价格行情",
-   "url": "https://news.10jqka.com.cn/20261203/c682492803.shtml",
-   "company": "",
-   "material_ids": [
-    "P"
-   ],
-   "matched_keywords": [
-    "棕榈油"
-   ],
-   "relevance_score": 8
   }
  ]
 }
