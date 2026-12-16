@@ -1,5 +1,122 @@
 [
  {
+  "id": "news_1f15133022b9c5d3a2c1",
+  "date": "2026-12-16",
+  "published_at": "2026-12-16T10:24+08:00",
+  "fetched_at": "2026-12-16T10:32+08:00",
+  "title": "华泰期货:挺价情绪渐起,猪价维持震荡",
+  "summary": "来源:华泰期货 作者: 薛钧元 生猪观点 市场要闻与重要数据 期货方面,昨日收盘生猪 2703 合约8920元/吨,较前交易日变动-45.00元/吨,幅度-0.50%。",
+  "source": "新浪财经",
+  "type": "价格行情",
+  "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-16/doc-inkehuky1290488.shtml",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "猪价",
+   "生猪"
+  ],
+  "relevance_score": 12
+ },
+ {
+  "id": "news_858031ee7c69dd6fcd56",
+  "date": "2026-12-16",
+  "published_at": "2026-12-16T08:28+08:00",
+  "fetched_at": "2026-12-16T10:32+08:00",
+  "title": "农产品 | 生猪:现货反弹受限 市场偏弱震荡",
+  "summary": "策略方面:长期来看,对猪价底部反转的可能性保持充分警惕,唯有当产能去化红利逐步显现,并通过多维度指标予以验证,譬如仔猪价格领先指数、期货期限结构及出栏均重等关键信号形成共振之时,方可考虑对既有判断框架进行系统性修正。短期来看,低温与腌腊季共振或存短线支撑,但反弹空间有限。",
+  "source": "正信期货",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/a/202612163956420463.html",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "生猪",
+   "猪价",
+   "仔猪"
+  ],
+  "relevance_score": 12
+ },
+ {
+  "id": "news_330cc9f21662282d691a",
+  "date": "2026-12-15",
+  "published_at": "2026-12-15T20:39+08:00",
+  "fetched_at": "2026-12-16T10:32+08:00",
+  "title": "每日猪讯12.15(反弹遇阻,支撑收窄,猪价窄幅偏弱运行。)",
+  "summary": "",
+  "source": "Sohu",
+  "type": "价格行情",
+  "url": "https://m.sohu.com/a/1115252968_122014422",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "猪价"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_7f8244a211fb5baa9e58",
+  "date": "2026-12-15",
+  "published_at": "2026-12-15T15:32+08:00",
+  "fetched_at": "2026-12-16T10:32+08:00",
+  "title": "【收评】棕榈油日内上涨0.24% 机构称马棕增库利空出尽,棕榈油前低附近获支撑",
+  "summary": "",
+  "source": "同花顺",
+  "type": "价格行情",
+  "url": "https://m.10jqka.com.cn/20261215/c682893987.shtml",
+  "company": "",
+  "material_ids": [
+   "P"
+  ],
+  "matched_keywords": [
+   "棕榈油"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_7173fab204d0c0adf56d",
+  "date": "2026-12-15",
+  "published_at": "2026-12-15T15:13+08:00",
+  "fetched_at": "2026-12-16T10:32+08:00",
+  "title": "鱼油价格上涨原因 原料供应受厄尔尼诺影响",
+  "summary": "",
+  "source": "中华网",
+  "type": "价格行情",
+  "url": "https://news.china.com/socialgd/10000169/20261215/50045762.html",
+  "company": "",
+  "material_ids": [
+   "FISHOIL"
+  ],
+  "matched_keywords": [
+   "鱼油"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_5260354bac31b3faefb8",
+  "date": "2026-12-15",
+  "published_at": "2026-12-15T13:34+08:00",
+  "fetched_at": "2026-12-16T10:32+08:00",
+  "title": "豆油:南美产区天气良好,豆油承压回落_期市动态",
+  "summary": "",
+  "source": "中金在线",
+  "type": "价格行情",
+  "url": "http://futures.cnfol.com/qishidongtai/20261215/32447020.shtml",
+  "company": "",
+  "material_ids": [
+   "Y"
+  ],
+  "matched_keywords": [
+   "豆油"
+  ],
+  "relevance_score": 8
+ },
+ {
   "id": "news_bb5c83ccb4537ebae78e",
   "date": "2026-12-15",
   "published_at": "2026-12-15T13:33+08:00",
@@ -38,15 +155,15 @@
   "relevance_score": 12
  },
  {
-  "id": "news_78584383dfecd3081a95",
+  "id": "news_4a924a81184d345ccbf1",
   "date": "2026-12-15",
   "published_at": "2026-12-15T12:42+08:00",
   "fetched_at": "2026-12-15T13:26+08:00",
   "title": "PTA期货二十年:厚植产业根基,链接全球市场",
-  "summary": "",
+  "summary": "2025年我国PTA、短纤出口约占全球贸易量的40%,瓶片出口占比更是达到50%。 中国聚酯产业链庞大的产业体量与活跃的跨境贸易也让PTA期货价格随着中国企业的贸易流、资金流逐步走向全球。",
   "source": "大河财立方",
   "type": "价格行情",
-  "url": "https://www.dahecube.com/article/295893.html",
+  "url": "https://finance.eastmoney.com/a/202612153956107526.html",
   "company": "",
   "material_ids": [
    "TA"
@@ -54,7 +171,7 @@
   "matched_keywords": [
    "pta"
   ],
-  "relevance_score": 8
+  "relevance_score": 12
  },
  {
   "id": "news_174fc2f47a10ffba0710",
@@ -116,6 +233,25 @@
   "relevance_score": 8
  },
  {
+  "id": "news_314902d18d0f60cb0ff4",
+  "date": "2026-12-15",
+  "published_at": "2026-12-15T09:42+08:00",
+  "fetched_at": "2026-12-16T10:32+08:00",
+  "title": "生意社2026年12月15日PTA行情观点:震荡",
+  "summary": "",
+  "source": "新浪财经",
+  "type": "价格行情",
+  "url": "https://finance.sina.com.cn/money/future/nyzx/2026-12-15/doc-inkeemcw7544113.shtml",
+  "company": "",
+  "material_ids": [
+   "TA"
+  ],
+  "matched_keywords": [
+   "pta"
+  ],
+  "relevance_score": 8
+ },
+ {
   "id": "news_3129080791a053ee11e1",
   "date": "2026-12-15",
   "published_at": "2026-12-15T09:32+08:00",
@@ -173,25 +309,6 @@
    "生猪"
   ],
   "relevance_score": 12
- },
- {
-  "id": "news_e375b09c829c01b3bab1",
-  "date": "2026-12-15",
-  "published_at": "2026-12-15T06:22+08:00",
-  "fetched_at": "2026-12-15T13:26+08:00",
-  "title": "12月15日猪价:180°大变!猪价“雷霆”下跌,跌回“原价”?",
-  "summary": "",
-  "source": "Sohu",
-  "type": "价格行情",
-  "url": "https://m.sohu.com/a/1114714800_120238851",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "猪价"
-  ],
-  "relevance_score": 8
  },
  {
   "id": "news_0ddb0db64a6397d4b7a6",
@@ -268,6 +385,25 @@
    "生猪"
   ],
   "relevance_score": 11
+ },
+ {
+  "id": "news_040623cacf059be519a5",
+  "date": "2026-12-14",
+  "published_at": "2026-12-14T15:32+08:00",
+  "fetched_at": "2026-12-16T10:32+08:00",
+  "title": "【期权排行榜】热门商品期权合约涨幅TOP10:豆油2701沽8500大涨533.33%勇夺榜首",
+  "summary": "",
+  "source": "同花顺财经",
+  "type": "供需动态",
+  "url": "https://m.10jqka.com.cn/20261215/c682893700.shtml",
+  "company": "",
+  "material_ids": [
+   "Y"
+  ],
+  "matched_keywords": [
+   "豆油"
+  ],
+  "relevance_score": 8
  },
  {
   "id": "news_19b9354da26254842973",
@@ -381,6 +517,25 @@
   ],
   "matched_keywords": [
    "棕榈油"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_a667b46f1186fe72ceab",
+  "date": "2026-12-14",
+  "published_at": "2026-12-14T11:27+08:00",
+  "fetched_at": "2026-12-16T10:32+08:00",
+  "title": "玉米年末磨底:供应变量主导行情 价格幅度决定购销",
+  "summary": "",
+  "source": "新浪财经",
+  "type": "价格行情",
+  "url": "https://finance.sina.com.cn/money/future/2026-12-14/doc-inkeannr4644096.shtml?froms=ggmp",
+  "company": "",
+  "material_ids": [
+   "C"
+  ],
+  "matched_keywords": [
+   "玉米"
   ],
   "relevance_score": 8
  },
@@ -614,6 +769,25 @@
   "relevance_score": 8
  },
  {
+  "id": "news_a42d302a16d74472598b",
+  "date": "2026-12-13",
+  "published_at": "2026-12-13T16:59+08:00",
+  "fetched_at": "2026-12-16T10:32+08:00",
+  "title": "农林牧渔行业周报:冬至前屠宰量回升,供给压力制约猪价反弹_行业研究_研报",
+  "summary": "",
+  "source": "证券之星",
+  "type": "价格行情",
+  "url": "https://stock.stockstar.com/JC2026121300009532.shtml",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "猪价"
+  ],
+  "relevance_score": 8
+ },
+ {
   "id": "news_7d68f541c97a18559aba",
   "date": "2026-12-13",
   "published_at": "2026-12-13T15:11+08:00",
@@ -728,6 +902,27 @@
    "猪价"
   ],
   "relevance_score": 12
+ },
+ {
+  "id": "news_0b0fe5717b106e234369",
+  "date": "2026-12-12",
+  "published_at": "2026-12-12T04:02+08:00",
+  "fetched_at": "2026-12-16T10:32+08:00",
+  "title": "芝加哥期市:CBOT大豆下跌,因技术性抛售及豆油价格走低",
+  "summary": "",
+  "source": "TradingView",
+  "type": "价格行情",
+  "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6S47M13H:0/",
+  "company": "",
+  "material_ids": [
+   "A",
+   "Y"
+  ],
+  "matched_keywords": [
+   "大豆",
+   "豆油"
+  ],
+  "relevance_score": 8
  },
  {
   "id": "news_5a1cb20c17c7bd1da99a",
@@ -9467,209 +9662,6 @@
   ],
   "matched_keywords": [
    "原奶"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_e78f8bec003e1932271c",
-  "date": "2026-11-16",
-  "published_at": "2026-11-16T19:17+08:00",
-  "fetched_at": "2026-11-17T02:05+08:00",
-  "title": "猪肉价格创十年新低!部分已低于蔬菜价",
-  "summary": "11月9日,全国外三元生猪均价报8.63元/公斤,跌至今年最低,也是近10年的国内最低猪价,此前低点为今年4月中旬的8.77元/公斤;4月中旬触底后,5月、6月猪价在9元至10元/公斤附近横盘,7月反弹,7至8月内三元高点升至11.5元/公斤上方,8月底以来再度回落,国庆后至今不涨反跌",
-  "source": "界面新闻",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611163931950193.html",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "猪肉价格",
-   "生猪",
-   "猪价"
-  ],
-  "relevance_score": 12
- },
- {
-  "id": "news_a2ab1be44d4c7e59fb82",
-  "date": "2026-11-16",
-  "published_at": "2026-11-16T17:09+08:00",
-  "fetched_at": "2026-11-17T02:05+08:00",
-  "title": "“鸡蛋都4.3元,猪肉才4.9元”,猪肉价格跌到近10年最低 “鸡蛋都4.3元,猪肉才4.9元,这个价格对吗?”在菜市场买菜的顾客拿起一块猪肉,感叹道,“现在猪肉价格太便宜了”。11月9日,全国外三元生猪均价报8.63元/公斤,创下今年最低价,也是近10年的最低猪价。普通猪",
-  "summary": "",
-  "source": "Sohu",
-  "type": "价格行情",
-  "url": "https://m.sohu.com/a/1102289824_116062",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪",
-   "猪价",
-   "猪肉价格"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_e8e67a537cfe457b91f1",
-  "date": "2026-11-16",
-  "published_at": "2026-11-16T17:07+08:00",
-  "fetched_at": "2026-11-17T09:57+08:00",
-  "title": "内地猪肉平过蔬菜生猪价格创近10年新低|即时新闻|中港台|on.cc东网",
-  "summary": "",
-  "source": "on.cc東網",
-  "type": "价格行情",
-  "url": "https://hk.on.cc/hk/bkn/cnt/news/20261116/bkn-20261116170338537-1116_00822_001_cn.html",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪",
-   "猪价"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_9e567a2418d1bf96425e",
-  "date": "2026-11-16",
-  "published_at": "2026-11-16T16:02+08:00",
-  "fetched_at": "2026-11-17T18:31+08:00",
-  "title": "生猪养殖成本持续改善_公司研究_研报",
-  "summary": "",
-  "source": "证券之星",
-  "type": "供需动态",
-  "url": "https://stock.stockstar.com/JC2026111600024713.shtml",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_521ad3c118ff9d85e956",
-  "date": "2026-11-16",
-  "published_at": "2026-11-16T15:23+08:00",
-  "fetched_at": "2026-11-16T15:44+08:00",
-  "title": "生猪期货阶段性反弹 产能去化效果预期升温",
-  "summary": "国家统计局数据显示,11月上旬流通领域重要生产资料中生猪(外三元)价格为8.7元/千克,环比下降6.5%。 从上市猪企10月份销售情况来看,部分企业虽然减少了出栏量,但市场价格仍然缺乏支撑。",
-  "source": "新华财经",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611163931765380.html",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪"
-  ],
-  "relevance_score": 12
- },
- {
-  "id": "news_2cd539c8a6e5009454fb",
-  "date": "2026-11-16",
-  "published_at": "2026-11-16T14:52+08:00",
-  "fetched_at": "2026-11-16T15:44+08:00",
-  "title": "猪肉价格跌至近十年新低,行业产能加速出清猪价拐点或将至丨盘中雷达",
-  "summary": "一、猪价深跌产能加速去化,机构预计猪价拐点将在4Q2026出现 生猪产业链包括上游饲料与种猪繁育、中游商品猪养殖、下游屠宰加工及肉制品流通。当前猪价持续下行,养殖端深度亏损,能繁母猪存栏连续去化。 (1)生猪养殖龙头企业业绩集体亏损 生猪养殖龙头企业业绩集体亏损。",
-  "source": "21世纪经济报道",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611163931753686.html",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "猪价",
-   "猪肉价格",
-   "生猪",
-   "能繁母猪"
-  ],
-  "relevance_score": 12
- },
- {
-  "id": "news_8eb3a20fd977d848b403",
-  "date": "2026-11-16",
-  "published_at": "2026-11-16T14:40+08:00",
-  "fetched_at": "2026-11-23T00:57+08:00",
-  "title": "国信证券农产品研究跟踪系列报告:天然橡胶与棕榈油价格蓄力上行 原奶价格拐点向上",
-  "summary": "",
-  "source": "新浪财经",
-  "type": "价格行情",
-  "url": "https://finance.sina.cn/2026-11-15/detail-iniyuuaf2069090.d.html",
-  "company": "",
-  "material_ids": [
-   "P",
-   "RAW_MILK"
-  ],
-  "matched_keywords": [
-   "棕榈油",
-   "原奶",
-   "奶价"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_590933c5393622159fa0",
-  "date": "2026-11-16",
-  "published_at": "2026-11-16T14:25+08:00",
-  "fetched_at": "2026-11-21T14:11+08:00",
-  "title": "供应宽松预期升温 菜籽粕跟随豆粕运行为主",
-  "summary": "",
-  "source": "新浪财经",
-  "type": "供需动态",
-  "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-16/doc-iniyxirc2400614.shtml",
-  "company": "",
-  "material_ids": [
-   "M",
-   "RM"
-  ],
-  "matched_keywords": [
-   "豆粕",
-   "菜籽粕"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_36c96fbc97cc8f5c217f",
-  "date": "2026-11-16",
-  "published_at": "2026-11-16T12:01+08:00",
-  "fetched_at": "2026-11-17T02:05+08:00",
-  "title": "港股异动丨乳制品股拉升,蒙牛涨4.3%、现代牧业涨3.8%,机构看好原奶涨价周期",
-  "summary": "",
-  "source": "Sohu",
-  "type": "价格行情",
-  "url": "https://m.sohu.com/a/1102142398_122014422",
-  "company": "",
-  "material_ids": [
-   "RAW_MILK"
-  ],
-  "matched_keywords": [
-   "原奶"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_82d1233f9c79ba074b11",
-  "date": "2026-11-16",
-  "published_at": "2026-11-16T11:41+08:00",
-  "fetched_at": "2026-11-16T15:44+08:00",
-  "title": "【现货】11月16日马来西亚棕榈油现货价格汇总",
-  "summary": "",
-  "source": "同花顺",
-  "type": "价格行情",
-  "url": "https://news.10jqka.com.cn/20261116/c681846870.shtml",
-  "company": "",
-  "material_ids": [
-   "P"
-  ],
-  "matched_keywords": [
-   "棕榈油"
   ],
   "relevance_score": 8
  }
