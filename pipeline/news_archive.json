@@ -1,5 +1,64 @@
 [
  {
+  "id": "news_87c5ff601bf42c15bdf3",
+  "date": "2026-12-17",
+  "published_at": "2026-12-17T21:29+08:00",
+  "fetched_at": "2026-12-17T23:15+08:00",
+  "title": "猪肉进口连跌5年,国内猪价磨底,“二师兄”被谁替代?",
+  "summary": "按农业农村部对全国500个县集贸市场周度监测口径,2026年第1周至第50周,生猪均价为11.10元/公斤,较2025年下跌23.8%,猪肉均价下跌16.8%,仔猪均价下跌33.1%。",
+  "source": "第一财经",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/a/202612173958180790.html",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "猪价",
+   "生猪",
+   "仔猪"
+  ],
+  "relevance_score": 12
+ },
+ {
+  "id": "news_0ef86e4a2ab6778ed31f",
+  "date": "2026-12-17",
+  "published_at": "2026-12-17T20:32+08:00",
+  "fetched_at": "2026-12-17T23:15+08:00",
+  "title": "生猪产业步入微利时代:面向消费端寻找突围路径",
+  "summary": "没有优质生猪原料做基础,空谈消费端品牌,本质上是欺骗消费者。” 铁骑力士食品有限公司总裁邓先锋结合铁骑力士食品事业部9年运营实践提醒,消费端是完全独立的新战场,品牌运营、渠道管理、食品合规是一套完全不同于养殖的全新能力。",
+  "source": "中国经营报",
+  "type": "供需动态",
+  "url": "https://finance.eastmoney.com/a/202612173958117726.html",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "生猪"
+  ],
+  "relevance_score": 11
+ },
+ {
+  "id": "news_9eb76cc3da8cfc536cb0",
+  "date": "2026-12-17",
+  "published_at": "2026-12-17T18:41+08:00",
+  "fetched_at": "2026-12-17T23:15+08:00",
+  "title": "豆油:相关品带动价格走高",
+  "summary": "",
+  "source": "导油网",
+  "type": "价格行情",
+  "url": "https://www.oilcn.com/article/2026/12/12_99742.html",
+  "company": "",
+  "material_ids": [
+   "Y"
+  ],
+  "matched_keywords": [
+   "豆油"
+  ],
+  "relevance_score": 8
+ },
+ {
   "id": "news_0e67bdd638cfe6bf98e3",
   "date": "2026-12-17",
   "published_at": "2026-12-17T16:06+08:00",
@@ -270,6 +329,25 @@
   "relevance_score": 8
  },
  {
+  "id": "news_768fa07b893ea3329d3a",
+  "date": "2026-12-16",
+  "published_at": "2026-12-16T21:31+08:00",
+  "fetched_at": "2026-12-17T23:15+08:00",
+  "title": "猪肉进口连跌5年,国内猪价磨底,“二师兄”被谁替代?",
+  "summary": "",
+  "source": "第一财经",
+  "type": "供需动态",
+  "url": "https://m.yicai.com/news/103495623.html",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "猪价"
+  ],
+  "relevance_score": 8
+ },
+ {
   "id": "news_42e57209ccee9a02cc24",
   "date": "2026-12-16",
   "published_at": "2026-12-16T21:18+08:00",
@@ -524,6 +602,25 @@
   "relevance_score": 8
  },
  {
+  "id": "news_8fc13243ff6eebfaa896",
+  "date": "2026-12-15",
+  "published_at": "2026-12-15T18:33+08:00",
+  "fetched_at": "2026-12-16T10:32+08:00",
+  "title": "豆油:南美产区天气良好,豆油承压回落",
+  "summary": "",
+  "source": "导油网",
+  "type": "价格行情",
+  "url": "https://www.oilcn.com/article/2026/12/12_99725.html",
+  "company": "",
+  "material_ids": [
+   "Y"
+  ],
+  "matched_keywords": [
+   "豆油"
+  ],
+  "relevance_score": 8
+ },
+ {
   "id": "news_10291eea2bad754abc71",
   "date": "2026-12-15",
   "published_at": "2026-12-15T16:42+08:00",
@@ -577,25 +674,6 @@
   ],
   "matched_keywords": [
    "鱼油"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_5260354bac31b3faefb8",
-  "date": "2026-12-15",
-  "published_at": "2026-12-15T13:34+08:00",
-  "fetched_at": "2026-12-16T10:32+08:00",
-  "title": "豆油:南美产区天气良好,豆油承压回落_期市动态",
-  "summary": "",
-  "source": "中金在线",
-  "type": "价格行情",
-  "url": "http://futures.cnfol.com/qishidongtai/20261215/32447020.shtml",
-  "company": "",
-  "material_ids": [
-   "Y"
-  ],
-  "matched_keywords": [
-   "豆油"
   ],
   "relevance_score": 8
  },
@@ -1299,6 +1377,25 @@
   "source": "IndexBox",
   "type": "供需动态",
   "url": "https://www.indexbox.io/zh-hans/blog/malaysias-palm-oil-output-rises-as-inventories-climb/",
+  "company": "",
+  "material_ids": [
+   "P"
+  ],
+  "matched_keywords": [
+   "棕榈油"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_fca08fbc2aa9d4aa1fea",
+  "date": "2026-12-13",
+  "published_at": "2026-12-13T20:00+08:00",
+  "fetched_at": "2026-12-17T23:15+08:00",
+  "title": "棕榈油价格要涨?看看这处能看风景的居家空间|朱利安·康威·麦吉尔|格莱诺克经济研究|棕榈油_新浪新闻",
+  "summary": "",
+  "source": "手机新浪网",
+  "type": "价格行情",
+  "url": "https://www.sina.cn/news/detail/5375754489565982.html",
   "company": "",
   "material_ids": [
    "P"
@@ -9563,102 +9660,5 @@
    "菜粕"
   ],
   "relevance_score": 8
- },
- {
-  "id": "news_bcf515c82e1c8e0ab54f",
-  "date": "2026-11-18",
-  "published_at": "2026-11-18T15:43+08:00",
-  "fetched_at": "2026-11-18T18:31+08:00",
-  "title": "生猪主力合约收跌2.68%",
-  "summary": "21财经11月18日电,盘后期货数据显示,大连商品交易所的生猪主力合约收跌2.68%,收盘报9455.0元/吨,日内资金流出4.02亿元。其他相关指标见下表:",
-  "source": "南方财经网",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611183933967112.html",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪"
-  ],
-  "relevance_score": 11
- },
- {
-  "id": "news_1185b166a0aed9f031d5",
-  "date": "2026-11-18",
-  "published_at": "2026-11-18T15:40+08:00",
-  "fetched_at": "2026-11-18T18:31+08:00",
-  "title": "玉米主力合约收涨0.51%",
-  "summary": "21财经11月18日电,盘后期货数据显示,大连商品交易所的玉米主力合约收涨0.51%,收盘报2189.0元/吨,日内资金流出1.3亿元。其他相关指标见下表:",
-  "source": "南方财经网",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611183933969844.html",
-  "company": "",
-  "material_ids": [
-   "C"
-  ],
-  "matched_keywords": [
-   "玉米"
-  ],
-  "relevance_score": 11
- },
- {
-  "id": "news_b95ed7b475579578dca7",
-  "date": "2026-11-18",
-  "published_at": "2026-11-18T14:17+08:00",
-  "fetched_at": "2026-11-20T16:57+08:00",
-  "title": "一夜升温,猪价上涨“六亲不认”!附:11月19日猪价",
-  "summary": "",
-  "source": "腾讯新闻",
-  "type": "价格行情",
-  "url": "https://news.qq.com/rain/a/20261118A0AERC00",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "猪价"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_14037f94a276423bf99f",
-  "date": "2026-11-18",
-  "published_at": "2026-11-18T13:46+08:00",
-  "fetched_at": "2026-11-25T03:37+08:00",
-  "title": "2026年11月18日大豆豆油价格:东北豆价集体松动,豆油高位回调",
-  "summary": "",
-  "source": "腾讯新闻",
-  "type": "价格行情",
-  "url": "https://news.qq.com/rain/a/20261118A09Y3Z00",
-  "company": "",
-  "material_ids": [
-   "A",
-   "Y"
-  ],
-  "matched_keywords": [
-   "大豆",
-   "豆油"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_bd8b2a06fb2560d40f8c",
-  "date": "2026-11-18",
-  "published_at": "2026-11-18T13:20+08:00",
-  "fetched_at": "2026-11-18T18:31+08:00",
-  "title": "海关总署:中国10月玉米及玉米粉进口量为49万吨 同比增加36.8%",
-  "summary": "海关总署11月18日公布的最新数据显示,中国10月玉米及玉米粉进口量为49万吨,同比增加36.8%,1-10月玉米及玉米粉累计进口量为260万吨,同比增加101.2%。",
-  "source": "海关总署",
-  "type": "供需动态",
-  "url": "https://finance.eastmoney.com/a/202611183933874880.html",
-  "company": "",
-  "material_ids": [
-   "C"
-  ],
-  "matched_keywords": [
-   "玉米"
-  ],
-  "relevance_score": 12
  }
 ]
