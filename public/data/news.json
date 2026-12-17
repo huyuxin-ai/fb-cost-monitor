@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T04:28+08:00",
+ "updated_at": "2026-12-18T07:48+08:00",
  "refresh_minutes": 30,
  "item_count": 200,
  "source_counts": {
@@ -12,10 +12,10 @@
   "IndexBox": 6,
   "Jiemian.com": 1,
   "Lesprom Network": 1,
-  "Moomoo": 4,
+  "Moomoo": 3,
   "PotatoPro": 1,
   "QQ News": 4,
-  "Sohu": 14,
+  "Sohu": 15,
   "ThePaper.cn": 1,
   "TradingView": 1,
   "VOI.ID": 1,
@@ -38,7 +38,7 @@
   "华人头条": 1,
   "华声在线": 1,
   "南华期货": 1,
-  "南方财经网": 14,
+  "南方财经网": 13,
   "南方都市报": 1,
   "同花顺": 12,
   "同花顺财经": 7,
@@ -72,7 +72,7 @@
   "澎湃新闻": 1,
   "界面新闻": 1,
   "第一财经": 3,
-  "经济日报": 2,
+  "经济日报": 3,
   "网易新闻客户端": 1,
   "腾讯新闻": 2,
   "蓝鲸新闻": 1,
@@ -85,6 +85,44 @@
   "아시아경제": 1
  },
  "items": [
+  {
+   "id": "news_cf9a660d5a5a0dc50d47",
+   "date": "2026-12-18",
+   "published_at": "2026-12-18T06:03+08:00",
+   "fetched_at": "2026-12-18T07:48+08:00",
+   "title": "二十年磨一“价” —PTA期货二十年成长之路",
+   "summary": "某聚酯龙头企业2026年半年报提及,“受主要原材料PTA&MEG价格变动影响,期货端确认投资收益37,980.69万元,结合现货端原材料采购价格和销售订单收益测算,相应数量的现货价格变动对公司净利润影响额为-27,491.66万元,两者合计影响10,489.03万元,从套期保值效果上看",
+   "source": "经济日报",
+   "type": "价格行情",
+   "url": "https://finance.eastmoney.com/a/202612183958348422.html",
+   "company": "",
+   "material_ids": [
+    "TA"
+   ],
+   "matched_keywords": [
+    "pta"
+   ],
+   "relevance_score": 12
+  },
+  {
+   "id": "news_9c0b25c7b62d8af98a75",
+   "date": "2026-12-18",
+   "published_at": "2026-12-18T05:11+08:00",
+   "fetched_at": "2026-12-18T07:48+08:00",
+   "title": "12月18日猪价:火力全开!猪价“突然”上涨,冬至前“破位”上涨?",
+   "summary": "",
+   "source": "Sohu",
+   "type": "价格行情",
+   "url": "https://m.sohu.com/a/1116242936_120238851",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "猪价"
+   ],
+   "relevance_score": 8
+  },
   {
    "id": "news_87c5ff601bf42c15bdf3",
    "date": "2026-12-17",
@@ -3910,44 +3948,6 @@
     "玉米"
    ],
    "relevance_score": 12
-  },
-  {
-   "id": "news_c9304706278ffed7edc5",
-   "date": "2026-12-04",
-   "published_at": "2026-12-04T16:00+08:00",
-   "fetched_at": "2026-12-06T10:35+08:00",
-   "title": "豆油跨期2903/2905 (ZL2903-ZL2905) 期货",
-   "summary": "",
-   "source": "Moomoo",
-   "type": "价格行情",
-   "url": "https://www.moomoo.com/hans/futures/ZL2903-ZL2905-US",
-   "company": "",
-   "material_ids": [
-    "Y"
-   ],
-   "matched_keywords": [
-    "豆油"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_fd222467a8a1480b7fa3",
-   "date": "2026-12-04",
-   "published_at": "2026-12-04T15:42+08:00",
-   "fetched_at": "2026-12-04T21:40+08:00",
-   "title": "玉米主力合约收跌0.51%",
-   "summary": "21财经12月4日电,盘后期货数据显示,大连商品交易所的玉米主力合约收跌0.51%,收盘报2162.0元/吨,日内资金流出2969.26万元。其他相关指标见下表:",
-   "source": "南方财经网",
-   "type": "价格行情",
-   "url": "https://finance.eastmoney.com/a/202612043947663822.html",
-   "company": "",
-   "material_ids": [
-    "C"
-   ],
-   "matched_keywords": [
-    "玉米"
-   ],
-   "relevance_score": 11
   }
  ]
 }

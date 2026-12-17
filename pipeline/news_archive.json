@@ -1,5 +1,43 @@
 [
  {
+  "id": "news_cf9a660d5a5a0dc50d47",
+  "date": "2026-12-18",
+  "published_at": "2026-12-18T06:03+08:00",
+  "fetched_at": "2026-12-18T07:48+08:00",
+  "title": "二十年磨一“价” —PTA期货二十年成长之路",
+  "summary": "某聚酯龙头企业2026年半年报提及,“受主要原材料PTA&MEG价格变动影响,期货端确认投资收益37,980.69万元,结合现货端原材料采购价格和销售订单收益测算,相应数量的现货价格变动对公司净利润影响额为-27,491.66万元,两者合计影响10,489.03万元,从套期保值效果上看",
+  "source": "经济日报",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/a/202612183958348422.html",
+  "company": "",
+  "material_ids": [
+   "TA"
+  ],
+  "matched_keywords": [
+   "pta"
+  ],
+  "relevance_score": 12
+ },
+ {
+  "id": "news_9c0b25c7b62d8af98a75",
+  "date": "2026-12-18",
+  "published_at": "2026-12-18T05:11+08:00",
+  "fetched_at": "2026-12-18T07:48+08:00",
+  "title": "12月18日猪价:火力全开!猪价“突然”上涨,冬至前“破位”上涨?",
+  "summary": "",
+  "source": "Sohu",
+  "type": "价格行情",
+  "url": "https://m.sohu.com/a/1116242936_120238851",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "猪价"
+  ],
+  "relevance_score": 8
+ },
+ {
   "id": "news_87c5ff601bf42c15bdf3",
   "date": "2026-12-17",
   "published_at": "2026-12-17T21:29+08:00",
@@ -9618,45 +9656,5 @@
    "猪价"
   ],
   "relevance_score": 11
- },
- {
-  "id": "news_6fc83105cdac07927b2d",
-  "date": "2026-11-18",
-  "published_at": "2026-11-18T16:11+08:00",
-  "fetched_at": "2026-11-25T03:37+08:00",
-  "title": "【收评】棕榈油日内下跌3.02% 机构称棕榈油领跌油脂期货,库存高企短期偏弱",
-  "summary": "",
-  "source": "同花顺",
-  "type": "价格行情",
-  "url": "https://m.10jqka.com.cn/20261118/c681949452.shtml",
-  "company": "",
-  "material_ids": [
-   "P"
-  ],
-  "matched_keywords": [
-   "棕榈油"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_42ae7fa557c802338584",
-  "date": "2026-11-18",
-  "published_at": "2026-11-18T16:11+08:00",
-  "fetched_at": "2026-11-21T14:11+08:00",
-  "title": "【收评】豆粕日内下跌0.10% 机构称油料低位震荡,豆粕菜粕供需暂无新增驱动",
-  "summary": "",
-  "source": "同花顺",
-  "type": "价格行情",
-  "url": "https://m.10jqka.com.cn/20261118/c681949451.shtml",
-  "company": "",
-  "material_ids": [
-   "M",
-   "RM"
-  ],
-  "matched_keywords": [
-   "豆粕",
-   "菜粕"
-  ],
-  "relevance_score": 8
  }
 ]
