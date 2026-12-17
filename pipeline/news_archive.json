@@ -79,6 +79,25 @@
   "relevance_score": 12
  },
  {
+  "id": "news_f1c1aac66f324421ca82",
+  "date": "2026-12-17",
+  "published_at": "2026-12-17T15:31+08:00",
+  "fetched_at": "2026-12-18T04:28+08:00",
+  "title": "12月17日豆油期货收盘上涨1.85%,报8299元_综合资讯",
+  "summary": "",
+  "source": "证券之星",
+  "type": "价格行情",
+  "url": "https://futures.stockstar.com/RB2026121700019923.shtml",
+  "company": "",
+  "material_ids": [
+   "Y"
+  ],
+  "matched_keywords": [
+   "豆油"
+  ],
+  "relevance_score": 8
+ },
+ {
   "id": "news_c3f76793aabc5b36a650",
   "date": "2026-12-17",
   "published_at": "2026-12-17T13:19+08:00",
@@ -9629,27 +9648,6 @@
   "source": "同花顺",
   "type": "价格行情",
   "url": "https://m.10jqka.com.cn/20261118/c681949451.shtml",
-  "company": "",
-  "material_ids": [
-   "M",
-   "RM"
-  ],
-  "matched_keywords": [
-   "豆粕",
-   "菜粕"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_33fd964a7c4b000f2a59",
-  "date": "2026-11-18",
-  "published_at": "2026-11-18T16:11+08:00",
-  "fetched_at": "2026-11-21T14:11+08:00",
-  "title": "【收评】菜粕日内下跌1.15% 机构称油料低位震荡,豆粕菜粕供需暂无新增驱动",
-  "summary": "",
-  "source": "同花顺",
-  "type": "价格行情",
-  "url": "https://m.10jqka.com.cn/20261118/c681949407.shtml",
   "company": "",
   "material_ids": [
    "M",
