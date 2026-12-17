@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T06:16+08:00",
+ "updated_at": "2026-12-17T10:41+08:00",
  "refresh_minutes": 30,
  "item_count": 200,
  "source_counts": {
@@ -11,6 +11,7 @@
   "Dairynews.today": 2,
   "IndexBox": 9,
   "Jiemian.com": 1,
+  "Lesprom Network": 1,
   "Moomoo": 4,
   "PotatoPro": 1,
   "QQ News": 4,
@@ -22,7 +23,7 @@
   "rceo.cn": 1,
   "上海中期期货": 1,
   "上观新闻": 1,
-  "东吴期货": 1,
+  "东吴期货": 2,
   "东方财富研究中心": 2,
   "东方财富网": 4,
   "中华网": 4,
@@ -32,17 +33,17 @@
   "中新经纬": 2,
   "中财网": 1,
   "五矿期货": 1,
-  "凤凰网": 2,
+  "凤凰网": 3,
   "创业邦": 1,
   "华人头条": 1,
   "华声在线": 1,
   "南华期货": 1,
-  "南方财经网": 16,
+  "南方财经网": 15,
   "南方都市报": 1,
-  "同花顺": 13,
-  "同花顺财经": 10,
+  "同花顺": 12,
+  "同花顺财经": 8,
   "国信期货": 1,
-  "国家粮食和物资储备局": 2,
+  "国家粮食和物资储备局": 3,
   "国际金融报": 1,
   "大河财立方": 1,
   "央视新闻客户端": 1,
@@ -52,10 +53,10 @@
   "广州日报新花城": 1,
   "弘业期货": 1,
   "新京报": 1,
-  "新华财经": 5,
+  "新华财经": 4,
   "新浪网": 2,
   "新浪财经": 11,
-  "新浪财经_金融信息服务商": 2,
+  "新浪财经_金融信息服务商": 1,
   "旅日侨网": 1,
   "时代周报": 2,
   "期货日报": 6,
@@ -65,11 +66,12 @@
   "永安期货": 1,
   "海报新闻": 2,
   "深圳商报·读创": 1,
+  "混沌天成期货": 1,
   "温州新闻网": 1,
   "澎湃新闻": 1,
   "界面新闻": 1,
   "第一财经": 1,
-  "经济日报": 1,
+  "经济日报": 2,
   "网易新闻客户端": 1,
   "腾讯新闻": 2,
   "蓝鲸新闻": 1,
@@ -82,6 +84,82 @@
   "아시아경제": 1
  },
  "items": [
+  {
+   "id": "news_2ff28d2a99d87c0dc9c7",
+   "date": "2026-12-17",
+   "published_at": "2026-12-17T10:30+08:00",
+   "fetched_at": "2026-12-17T10:41+08:00",
+   "title": "本周我国棕榈油进口成本明显增加",
+   "summary": "本周我国进口马来西亚棕榈油CNF价格上涨,进口成本明显增加。12月16日,2、3月船期24度棕榈油进口CNF报价分别为1102美元/吨、1121美元/吨,较上周同期上涨46~47美元/吨;折合华南地区到港完税成本分别为8840元/吨、8970元/吨,均上涨410元/吨。",
+   "source": "国家粮食和物资储备局",
+   "type": "价格行情",
+   "url": "https://finance.eastmoney.com/a/202612173957772238.html",
+   "company": "",
+   "material_ids": [
+    "P"
+   ],
+   "matched_keywords": [
+    "棕榈油"
+   ],
+   "relevance_score": 12
+  },
+  {
+   "id": "news_acd366d24de6bc42200c",
+   "date": "2026-12-17",
+   "published_at": "2026-12-17T08:59+08:00",
+   "fetched_at": "2026-12-17T10:41+08:00",
+   "title": "农产品 | 生猪:散户出栏状态一般 压栏观望情绪存在 后续预计年前出栏增加后价格会回调",
+   "summary": "若参考生猪和红枣的本周不断新低,并非来自新增利空,更多是资金博弈打止损为目的。关注3-5月差止跌的时间点能否与农产品指数超跌反弹重回。隔夜豆一快速反弹也是一个提前信号。 生猪:主力宽幅震荡,收盘9075。现货涨价乏力9.3。",
+   "source": "东吴期货",
+   "type": "价格行情",
+   "url": "https://finance.eastmoney.com/a/202612173957499038.html",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "生猪"
+   ],
+   "relevance_score": 12
+  },
+  {
+   "id": "news_b4dd3fa18a6f371dc67f",
+   "date": "2026-12-17",
+   "published_at": "2026-12-17T08:46+08:00",
+   "fetched_at": "2026-12-17T10:41+08:00",
+   "title": "生猪行业寒冬谋突围",
+   "summary": "接下来他准备扩大代养规模,采用豆粕减量技术降低饲养成本。 遂川县生猪养殖传统悠久,目前有大中小规模养猪场43家、散养户346个。在众多养猪场里,大汾华丰牧业养殖场并不起眼。场主彭文求打算改养小黑猪,另寻出路。 直面行业压力,头部企业积极响应产能调控。",
+   "source": "经济日报",
+   "type": "供需动态",
+   "url": "https://finance.eastmoney.com/a/202612173957497080.html",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "生猪"
+   ],
+   "relevance_score": 11
+  },
+  {
+   "id": "news_e13b1c8b2ea81ee85ae1",
+   "date": "2026-12-17",
+   "published_at": "2026-12-17T08:38+08:00",
+   "fetched_at": "2026-12-17T10:41+08:00",
+   "title": "豆粕现货和01合约继续下跌 近端供需仍偏宽松",
+   "summary": "广东豆粕现货连续五个交易日下跌,累计跌70元。降价后采购从华东扩展到更多地区,但近九成成交增量来自远月,油厂短期仍有出货压力。昨日豆粕05合约反弹,现货和01合约继续下跌,近端供需仍偏宽松。若饲料厂加快补库,提货量连续回升,带动油厂库存下降,豆粕基差才有望企稳。",
+   "source": "混沌天成期货",
+   "type": "价格行情",
+   "url": "https://finance.eastmoney.com/a/202612173957471453.html",
+   "company": "",
+   "material_ids": [
+    "M"
+   ],
+   "matched_keywords": [
+    "豆粕"
+   ],
+   "relevance_score": 12
+  },
   {
    "id": "news_0353b52a55b0f7475205",
    "date": "2026-12-17",
@@ -101,6 +179,25 @@
     "猪价"
    ],
    "relevance_score": 12
+  },
+  {
+   "id": "news_94b10f059c7a9ab1f8c9",
+   "date": "2026-12-17",
+   "published_at": "2026-12-17T04:22+08:00",
+   "fetched_at": "2026-12-17T10:41+08:00",
+   "title": "第三季度瑞典纸浆出口量微降0.6%,价格下跌2.9%",
+   "summary": "",
+   "source": "Lesprom Network",
+   "type": "价格行情",
+   "url": "https://www.lesprom.com/zh/news/Swedens_wood_pulp_exports_edge_down_0_6_in_third_quarter_as_prices_fall_2_9_125880/",
+   "company": "",
+   "material_ids": [
+    "SP"
+   ],
+   "matched_keywords": [
+    "纸浆"
+   ],
+   "relevance_score": 8
   },
   {
    "id": "news_54acfbf08f227a58c765",
@@ -719,6 +816,25 @@
    ],
    "matched_keywords": [
     "生猪"
+   ],
+   "relevance_score": 8
+  },
+  {
+   "id": "news_529dbcf90115752aa30f",
+   "date": "2026-12-14",
+   "published_at": "2026-12-14T18:48+08:00",
+   "fetched_at": "2026-12-17T10:41+08:00",
+   "title": "新闻联播 ▏绥哈大齐玉米生物发酵产业链供需对接会在我市举行",
+   "summary": "",
+   "source": "凤凰网",
+   "type": "供需动态",
+   "url": "https://feng.ifeng.com/c/8yr1eFO1b6W",
+   "company": "",
+   "material_ids": [
+    "C"
+   ],
+   "matched_keywords": [
+    "玉米"
    ],
    "relevance_score": 8
   },
@@ -3829,125 +3945,6 @@
     "猪价"
    ],
    "relevance_score": 8
-  },
-  {
-   "id": "news_313daf5a1b4bafcc2d05",
-   "date": "2026-12-03",
-   "published_at": "2026-12-03T17:48+08:00",
-   "fetched_at": "2026-12-04T09:50+08:00",
-   "title": "印度11月棕榈油进口量创15个月新高,价格下跌刺激采购",
-   "summary": "",
-   "source": "新浪财经_金融信息服务商",
-   "type": "价格行情",
-   "url": "https://finance.sina.cn/2026-12-02/detail-inkatvve9334623.d.html",
-   "company": "",
-   "material_ids": [
-    "P"
-   ],
-   "matched_keywords": [
-    "棕榈油"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_dbdbe8472ffb46694be3",
-   "date": "2026-12-03",
-   "published_at": "2026-12-03T15:52+08:00",
-   "fetched_at": "2026-12-04T09:50+08:00",
-   "title": "期货收评:钯金飙涨超11%!地缘避险引爆贵金属 燃油纸浆重挫",
-   "summary": "",
-   "source": "同花顺",
-   "type": "价格行情",
-   "url": "https://m.10jqka.com.cn/20261203/c682499919.shtml",
-   "company": "",
-   "material_ids": [
-    "SP"
-   ],
-   "matched_keywords": [
-    "纸浆"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_98921664429d830f8a6d",
-   "date": "2026-12-03",
-   "published_at": "2026-12-03T15:42+08:00",
-   "fetched_at": "2026-12-03T18:33+08:00",
-   "title": "生猪主力合约收跌0.74%",
-   "summary": "21财经12月3日电,盘后期货数据显示,大连商品交易所的生猪主力合约收跌0.74%,收盘报9335.0元/吨,日内资金流入2.17亿元。其他相关指标见下表:",
-   "source": "南方财经网",
-   "type": "价格行情",
-   "url": "https://finance.eastmoney.com/a/202612033946515466.html",
-   "company": "",
-   "material_ids": [
-    "LH"
-   ],
-   "matched_keywords": [
-    "生猪"
-   ],
-   "relevance_score": 11
-  },
-  {
-   "id": "news_c45a69b429ac516cffe3",
-   "date": "2026-12-03",
-   "published_at": "2026-12-03T15:28+08:00",
-   "fetched_at": "2026-12-05T11:26+08:00",
-   "title": "【收评】豆油日内上涨0.17% 机构称棕榈油补涨,油脂期价维持区间震荡",
-   "summary": "",
-   "source": "同花顺财经",
-   "type": "价格行情",
-   "url": "https://m.10jqka.com.cn/20261203/c682500484.shtml",
-   "company": "",
-   "material_ids": [
-    "P",
-    "Y"
-   ],
-   "matched_keywords": [
-    "棕榈油",
-    "豆油"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_258b3caab01c6d74c48d",
-   "date": "2026-12-03",
-   "published_at": "2026-12-03T15:28+08:00",
-   "fetched_at": "2026-12-05T05:52+08:00",
-   "title": "【收评】鸡蛋日内上涨0.67% 机构称生猪、鸡蛋期价日内偏强震荡,维持谨慎看多",
-   "summary": "",
-   "source": "同花顺财经",
-   "type": "价格行情",
-   "url": "https://m.10jqka.com.cn/20261203/c682500559.shtml",
-   "company": "",
-   "material_ids": [
-    "LH"
-   ],
-   "matched_keywords": [
-    "生猪"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_3b5e798446ea2a32d91e",
-   "date": "2026-12-03",
-   "published_at": "2026-12-03T15:09+08:00",
-   "fetched_at": "2026-12-03T18:33+08:00",
-   "title": "农业农村部:11月第4周生猪产品价格环比上涨 鸡蛋玉米价格环比下跌",
-   "summary": "全国生猪平均价格10.26元/公斤,比前一周上涨3.1%,同比下跌16.8%。北京、上海、河南、山西、山东等28个省份生猪价格上涨,青海、云南生猪价格下跌。西南地区价格较高,为11.00元/公斤;东北地区价格较低,为9.77元/公斤。",
-   "source": "新华财经",
-   "type": "价格行情",
-   "url": "https://finance.eastmoney.com/a/202612033946486943.html",
-   "company": "",
-   "material_ids": [
-    "C",
-    "LH"
-   ],
-   "matched_keywords": [
-    "玉米",
-    "生猪",
-    "猪价"
-   ],
-   "relevance_score": 12
   }
  ]
 }
