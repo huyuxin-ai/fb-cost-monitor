@@ -1,5 +1,24 @@
 [
  {
+  "id": "news_f584e11b0beb5fac9357",
+  "date": "2026-12-18",
+  "published_at": "2026-12-18T22:37+08:00",
+  "fetched_at": "2026-12-19T00:42+08:00",
+  "title": "生意社:成本塌陷拖累 涤纶短纤价格弱势调整",
+  "summary": "",
+  "source": "新浪财经",
+  "type": "价格行情",
+  "url": "https://finance.sina.com.cn/money/future/nyzx/2026-12-18/doc-inkeqqkh0553014.shtml",
+  "company": "",
+  "material_ids": [
+   "PF"
+  ],
+  "matched_keywords": [
+   "涤纶短纤"
+  ],
+  "relevance_score": 8
+ },
+ {
   "id": "news_cb0ad8f0adb3252fc0b3",
   "date": "2026-12-18",
   "published_at": "2026-12-18T19:05+08:00",
@@ -9630,24 +9649,5 @@
    "菜油"
   ],
   "relevance_score": 8
- },
- {
-  "id": "news_960a082b26f8da7e5ed0",
-  "date": "2026-11-19",
-  "published_at": "2026-11-19T15:44+08:00",
-  "fetched_at": "2026-11-19T17:14+08:00",
-  "title": "生猪主力合约收跌2.03%",
-  "summary": "21财经11月19日电,盘后期货数据显示,大连商品交易所的生猪主力合约收跌2.03%,收盘报9405.0元/吨,日内资金流出1.28亿元。其他相关指标见下表:",
-  "source": "南方财经网",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611193935026054.html",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪"
-  ],
-  "relevance_score": 11
  }
 ]

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T23:10+08:00",
+ "updated_at": "2026-12-19T00:42+08:00",
  "refresh_minutes": 30,
  "item_count": 200,
  "source_counts": {
@@ -20,7 +20,7 @@
   "VOI.ID": 1,
   "news.qq.com": 1,
   "rceo.cn": 1,
-  "东吴期货": 3,
+  "东吴期货": 2,
   "东方财富Choice数据": 1,
   "东方财富研究中心": 1,
   "东方财富网": 4,
@@ -57,7 +57,7 @@
   "新京报": 1,
   "新华财经": 3,
   "新浪网": 1,
-  "新浪财经": 14,
+  "新浪财经": 15,
   "新浪财经_金融信息服务商": 2,
   "旅日侨网": 1,
   "时代周报": 2,
@@ -86,6 +86,25 @@
   "아시아경제": 1
  },
  "items": [
+  {
+   "id": "news_f584e11b0beb5fac9357",
+   "date": "2026-12-18",
+   "published_at": "2026-12-18T22:37+08:00",
+   "fetched_at": "2026-12-19T00:42+08:00",
+   "title": "生意社:成本塌陷拖累 涤纶短纤价格弱势调整",
+   "summary": "",
+   "source": "新浪财经",
+   "type": "价格行情",
+   "url": "https://finance.sina.com.cn/money/future/nyzx/2026-12-18/doc-inkeqqkh0553014.shtml",
+   "company": "",
+   "material_ids": [
+    "PF"
+   ],
+   "matched_keywords": [
+    "涤纶短纤"
+   ],
+   "relevance_score": 8
+  },
   {
    "id": "news_cb0ad8f0adb3252fc0b3",
    "date": "2026-12-18",
@@ -3926,25 +3945,6 @@
     "棕榈油"
    ],
    "relevance_score": 8
-  },
-  {
-   "id": "news_956e2451d41e13c3c51e",
-   "date": "2026-12-07",
-   "published_at": "2026-12-07T10:33+08:00",
-   "fetched_at": "2026-12-07T19:20+08:00",
-   "title": "农产品 | 玉米:山东收购报价稳中偏强 卖压边际衰减",
-   "summary": "玉米: 山东收购报价稳中偏强。卖压边际衰减,但更多源于前期集中上量后的可卖粮源减少,而非需求主动转强;港口购销依旧清淡,贸易商顺价出货为主。 东北地区近期气温回暖,地趴粮与潮粮的存储窗口期收窄,迫使部分农户心态松动,被动售粮增多。",
-   "source": "东吴期货",
-   "type": "价格行情",
-   "url": "https://finance.eastmoney.com/a/202612073948749014.html",
-   "company": "",
-   "material_ids": [
-    "C"
-   ],
-   "matched_keywords": [
-    "玉米"
-   ],
-   "relevance_score": 12
   }
  ]
 }
