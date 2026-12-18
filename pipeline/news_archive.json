@@ -1,5 +1,101 @@
 [
  {
+  "id": "news_b5b23aef3fc3c9215134",
+  "date": "2026-12-18",
+  "published_at": "2026-12-18T15:44+08:00",
+  "fetched_at": "2026-12-18T18:58+08:00",
+  "title": "生猪主力合约收跌1.14%",
+  "summary": "21财经12月18日电,盘后期货数据显示,大连商品交易所的生猪主力合约收跌1.14%,收盘报8655.0元/吨,日内资金流入1.63亿元。其他相关指标见下表:",
+  "source": "南方财经网",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/a/202612183959011141.html",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "生猪"
+  ],
+  "relevance_score": 11
+ },
+ {
+  "id": "news_7d87fabe16deb383e5e4",
+  "date": "2026-12-18",
+  "published_at": "2026-12-18T15:42+08:00",
+  "fetched_at": "2026-12-18T18:58+08:00",
+  "title": "玉米主力合约收跌0.55%",
+  "summary": "21财经12月18日电,盘后期货数据显示,大连商品交易所的玉米主力合约收跌0.55%,收盘报2153.0元/吨,日内资金流入1.2亿元。其他相关指标见下表:",
+  "source": "南方财经网",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/a/202612183959011415.html",
+  "company": "",
+  "material_ids": [
+   "C"
+  ],
+  "matched_keywords": [
+   "玉米"
+  ],
+  "relevance_score": 11
+ },
+ {
+  "id": "news_8bd690e835b8aea9b821",
+  "date": "2026-12-18",
+  "published_at": "2026-12-18T15:19+08:00",
+  "fetched_at": "2026-12-18T18:58+08:00",
+  "title": "农业农村部:12月7-13日 生猪定点屠宰企业生猪平均收购价格同比下降14.3%",
+  "summary": "据农业农村部监测,2026年12月7-13日,生猪定点屠宰企业生猪平均收购价格为11.13元/公斤,环比下降0.8%,同比下降14.3%。白条肉平均出厂价格为14.70元/公斤,环比下降0.7%,同比下降13.4%。",
+  "source": "界面新闻",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/a/202612183958990378.html",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "生猪"
+  ],
+  "relevance_score": 12
+ },
+ {
+  "id": "news_68cb29785ad736126a28",
+  "date": "2026-12-18",
+  "published_at": "2026-12-18T15:04+08:00",
+  "fetched_at": "2026-12-18T18:58+08:00",
+  "title": "【券商聚焦】方正证券:原奶价格回暖深加工景气领先给予推荐评级_滚动新闻_财经",
+  "summary": "",
+  "source": "证券之星",
+  "type": "价格行情",
+  "url": "https://wap.stockstar.com/detail/IG2026121800020049",
+  "company": "",
+  "material_ids": [
+   "RAW_MILK"
+  ],
+  "matched_keywords": [
+   "原奶",
+   "奶价"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_2872667dbaf5b2e0bb6b",
+  "date": "2026-12-18",
+  "published_at": "2026-12-18T13:40+08:00",
+  "fetched_at": "2026-12-18T18:58+08:00",
+  "title": "2026/27年度新季玉米上市后的供应与需求",
+  "summary": "",
+  "source": "新浪财经",
+  "type": "供需动态",
+  "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-18/doc-inkepten6003141.shtml",
+  "company": "",
+  "material_ids": [
+   "C"
+  ],
+  "matched_keywords": [
+   "玉米"
+  ],
+  "relevance_score": 8
+ },
+ {
   "id": "news_f1fa77d82698a6e87a19",
   "date": "2026-12-18",
   "published_at": "2026-12-18T11:55+08:00",
@@ -74,6 +170,25 @@
    "大豆"
   ],
   "relevance_score": 12
+ },
+ {
+  "id": "news_603bc8bab5f8c8193059",
+  "date": "2026-12-18",
+  "published_at": "2026-12-18T09:23+08:00",
+  "fetched_at": "2026-12-18T18:58+08:00",
+  "title": "生意社2026年12月18日PTA行情观点:震荡",
+  "summary": "",
+  "source": "新浪财经",
+  "type": "价格行情",
+  "url": "https://finance.sina.com.cn/money/future/nyzx/2026-12-18/doc-inkephqr1273121.shtml",
+  "company": "",
+  "material_ids": [
+   "TA"
+  ],
+  "matched_keywords": [
+   "pta"
+  ],
+  "relevance_score": 8
  },
  {
   "id": "news_34b62ae40368d1e4468d",
@@ -212,6 +327,25 @@
   "relevance_score": 8
  },
  {
+  "id": "news_26311a1e6f9958b150b3",
+  "date": "2026-12-17",
+  "published_at": "2026-12-17T22:00+08:00",
+  "fetched_at": "2026-12-18T18:58+08:00",
+  "title": "猪肉进口连跌5年,国内猪价磨底,“二师兄”被谁替代?",
+  "summary": "",
+  "source": "第一财经",
+  "type": "供需动态",
+  "url": "https://www.yicai.com/news/103495623.html",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "猪价"
+  ],
+  "relevance_score": 8
+ },
+ {
   "id": "news_0ef86e4a2ab6778ed31f",
   "date": "2026-12-17",
   "published_at": "2026-12-17T20:32+08:00",
@@ -285,6 +419,25 @@
   ],
   "matched_keywords": [
    "豆油"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_be86a8fa2cf6780dedda",
+  "date": "2026-12-17",
+  "published_at": "2026-12-17T14:48+08:00",
+  "fetched_at": "2026-12-18T18:58+08:00",
+  "title": "宏观方面存压制 预计棕榈油期货价格上方空间有限",
+  "summary": "",
+  "source": "新浪财经",
+  "type": "价格行情",
+  "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-17/doc-inkemqfm1552748.shtml",
+  "company": "",
+  "material_ids": [
+   "P"
+  ],
+  "matched_keywords": [
+   "棕榈油"
   ],
   "relevance_score": 8
  },
@@ -9496,162 +9649,5 @@
    "生猪"
   ],
   "relevance_score": 8
- },
- {
-  "id": "news_c06290694cd845be60d8",
-  "date": "2026-11-19",
-  "published_at": "2026-11-19T14:49+08:00",
-  "fetched_at": "2026-11-20T01:30+08:00",
-  "title": "光大期货:供应压力持续 猪价持续下行",
-  "summary": "",
-  "source": "第一财经",
-  "type": "价格行情",
-  "url": "https://www.yicai.com/video/103446591.html",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "猪价"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_00eb4b736b3edb991763",
-  "date": "2026-11-19",
-  "published_at": "2026-11-19T12:35+08:00",
-  "fetched_at": "2026-11-20T01:30+08:00",
-  "title": "生猪价格跌至近十年低位 记者探访济南市场:前腿肉5.7元/斤,排骨跌破9元 | 新黄河探市",
-  "summary": "",
-  "source": "凤凰网",
-  "type": "价格行情",
-  "url": "https://feng.ifeng.com/c/8yB5KD5Geea",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪",
-   "猪价"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_b44166fb96953e7d298e",
-  "date": "2026-11-19",
-  "published_at": "2026-11-19T11:43+08:00",
-  "fetched_at": "2026-11-19T17:14+08:00",
-  "title": "【现货】11月19日马来西亚棕榈油现货价格汇总",
-  "summary": "",
-  "source": "同花顺",
-  "type": "价格行情",
-  "url": "https://news.10jqka.com.cn/20261119/c681989224.shtml",
-  "company": "",
-  "material_ids": [
-   "P"
-  ],
-  "matched_keywords": [
-   "棕榈油"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_83d9c8276cbd8774918a",
-  "date": "2026-11-19",
-  "published_at": "2026-11-19T11:40+08:00",
-  "fetched_at": "2026-11-20T01:30+08:00",
-  "title": "反弹,出现!猪价跌势不止,国家再度出手!",
-  "summary": "",
-  "source": "Sohu",
-  "type": "价格行情",
-  "url": "https://m.sohu.com/a/1103569669_121118712",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "猪价"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_2c6c9fec4d1e62dd5d51",
-  "date": "2026-11-19",
-  "published_at": "2026-11-19T11:40+08:00",
-  "fetched_at": "2026-11-20T01:30+08:00",
-  "title": "市场条件、时间动态与短期预测:基于动态回归方法的泰国育肥猪价格研究",
-  "summary": "",
-  "source": "生物通",
-  "type": "价格行情",
-  "url": "https://www.ebiotrade.com/newsf/2026-11/20261119062735289.htm",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "猪价"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_b3e5db3a08c018e8a750",
-  "date": "2026-11-19",
-  "published_at": "2026-11-19T09:20+08:00",
-  "fetched_at": "2026-11-19T09:22+08:00",
-  "title": "降雨不均叠加高温蒸散,巴西大豆种植窗口面临考验?",
-  "summary": "来源:华尔街见闻 据报道,巴西帕拉州和托坎廷斯州2026/27年度大豆播种进入11月下半月,主要产区进展分化。Conab监测显示,沿BR-163公路的农业带约60%面积已完成播种...",
-  "source": "新浪财经",
-  "type": "供需动态",
-  "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-19/doc-inizfqem1090734.shtml",
-  "company": "",
-  "material_ids": [
-   "A"
-  ],
-  "matched_keywords": [
-   "大豆"
-  ],
-  "relevance_score": 12
- },
- {
-  "id": "news_7f8a5792385d6f78bec3",
-  "date": "2026-11-19",
-  "published_at": "2026-11-19T09:03+08:00",
-  "fetched_at": "2026-11-19T09:22+08:00",
-  "title": "中信证券:散奶价格同比上涨超30% 预计2028年原奶供需最紧张",
-  "summary": "",
-  "source": "观点网",
-  "type": "价格行情",
-  "url": "https://www.guandian.cn/article/20261119/629789.html",
-  "company": "",
-  "material_ids": [
-   "RAW_MILK"
-  ],
-  "matched_keywords": [
-   "原奶",
-   "奶价"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_fcd67e7e4c7ff81b14bd",
-  "date": "2026-11-19",
-  "published_at": "2026-11-19T09:00+08:00",
-  "fetched_at": "2026-11-19T09:22+08:00",
-  "title": "长江证券:建议把握本轮生猪养殖大周期",
-  "summary": "生猪价格、断奶仔猪价格下跌,淘汰母猪价格同样大幅回落,持续低迷的猪价叠加日益增加的现金流压力或带动市场化出清明显加速。 长江证券预计,本轮产能去化周期或延续到明年上半年,能繁母猪的累计去化幅度或达到15%以上。",
-  "source": "中国证券报·中证金牛座",
-  "type": "价格行情",
-  "url": "https://stock.eastmoney.com/a/202611193934796795.html",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪",
-   "猪价",
-   "仔猪",
-   "能繁母猪"
-  ],
-  "relevance_score": 12
  }
 ]
