@@ -1,5 +1,24 @@
 [
  {
+  "id": "news_cb0ad8f0adb3252fc0b3",
+  "date": "2026-12-18",
+  "published_at": "2026-12-18T19:05+08:00",
+  "fetched_at": "2026-12-18T23:10+08:00",
+  "title": "PTA期货上市20年:期现结合基本覆盖全行业,成为企业经营“稳定器”",
+  "summary": "对外开放方面,2018年郑商所PTA期货获批成为首批引入境外交易者的特定期货品种;2022至今,合格境外投资者(QFI)可交易品种不断扩容,覆盖了PTA、短纤、PX、瓶片期货期权合约交易,提升聚酯全产业链期货价格影响力。",
+  "source": "第一财经",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/a/202612183959187737.html",
+  "company": "",
+  "material_ids": [
+   "TA"
+  ],
+  "matched_keywords": [
+   "pta"
+  ],
+  "relevance_score": 12
+ },
+ {
   "id": "news_b5b23aef3fc3c9215134",
   "date": "2026-12-18",
   "published_at": "2026-12-18T15:44+08:00",
@@ -36,6 +55,25 @@
    "玉米"
   ],
   "relevance_score": 11
+ },
+ {
+  "id": "news_6259e6e3f4b02dfa0006",
+  "date": "2026-12-18",
+  "published_at": "2026-12-18T15:31+08:00",
+  "fetched_at": "2026-12-18T23:10+08:00",
+  "title": "12月18日豆油期货收盘上涨0.05%,报8263元_综合资讯",
+  "summary": "",
+  "source": "证券之星",
+  "type": "价格行情",
+  "url": "https://futures.stockstar.com/RB2026121800020381.shtml",
+  "company": "",
+  "material_ids": [
+   "Y"
+  ],
+  "matched_keywords": [
+   "豆油"
+  ],
+  "relevance_score": 8
  },
  {
   "id": "news_8bd690e835b8aea9b821",
@@ -9611,43 +9649,5 @@
    "生猪"
   ],
   "relevance_score": 11
- },
- {
-  "id": "news_65e128a0edc4f2fd4e19",
-  "date": "2026-11-19",
-  "published_at": "2026-11-19T15:40+08:00",
-  "fetched_at": "2026-11-19T17:14+08:00",
-  "title": "玉米主力合约收平",
-  "summary": "21财经11月19日电,盘后期货数据显示,大连商品交易所的玉米主力合约收平,收盘报2182.0元/吨,日内资金流出5667.18万元。其他相关指标见下表:",
-  "source": "南方财经网",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611193935027998.html",
-  "company": "",
-  "material_ids": [
-   "C"
-  ],
-  "matched_keywords": [
-   "玉米"
-  ],
-  "relevance_score": 11
- },
- {
-  "id": "news_ee15e723c17b440aeb59",
-  "date": "2026-11-19",
-  "published_at": "2026-11-19T15:31+08:00",
-  "fetched_at": "2026-11-19T17:14+08:00",
-  "title": "11月19日生猪期货收盘下跌2.03%,报9405元_综合资讯",
-  "summary": "",
-  "source": "证券之星",
-  "type": "价格行情",
-  "url": "https://futures.stockstar.com/RB2026111900022979.shtml",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪"
-  ],
-  "relevance_score": 8
  }
 ]
