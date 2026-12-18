@@ -1,5 +1,179 @@
 [
  {
+  "id": "news_f1fa77d82698a6e87a19",
+  "date": "2026-12-18",
+  "published_at": "2026-12-18T11:55+08:00",
+  "fetched_at": "2026-12-18T12:32+08:00",
+  "title": "油价上涨“猛抬头”!猪市“起飞”?猪价逆势反弹",
+  "summary": "",
+  "source": "中华网",
+  "type": "价格行情",
+  "url": "https://news.china.com/socialgd/10000169/20261218/50058975.html",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "猪价"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_ceea1d123c183c666d39",
+  "date": "2026-12-18",
+  "published_at": "2026-12-18T11:48+08:00",
+  "fetched_at": "2026-12-18T12:32+08:00",
+  "title": "【现货】12月18日马来西亚棕榈油现货价格汇总",
+  "summary": "",
+  "source": "同花顺财经",
+  "type": "价格行情",
+  "url": "https://news.10jqka.com.cn/20261218/c683027634.shtml",
+  "company": "",
+  "material_ids": [
+   "P"
+  ],
+  "matched_keywords": [
+   "棕榈油"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_bcd03adf55628715185c",
+  "date": "2026-12-18",
+  "published_at": "2026-12-18T10:33+08:00",
+  "fetched_at": "2026-12-18T12:32+08:00",
+  "title": "本周菜籽粕现货价格下跌",
+  "summary": "12月17日,沿海地区普通蛋白菜籽粕现货价格2280~2330元/吨,较上周同期下跌10~80元/吨。",
+  "source": "国家粮食和物资储备局",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/a/202612183958857182.html",
+  "company": "",
+  "material_ids": [
+   "RM"
+  ],
+  "matched_keywords": [
+   "菜籽粕"
+  ],
+  "relevance_score": 12
+ },
+ {
+  "id": "news_6f9f1923ce090e31962d",
+  "date": "2026-12-18",
+  "published_at": "2026-12-18T09:57+08:00",
+  "fetched_at": "2026-12-18T12:32+08:00",
+  "title": "零毁林大豆供应链试点打通从农场到餐桌全过程",
+  "summary": "据中粮集团介绍,此次来自巴西的“零毁林及零植被破坏”(DCF)大豆在通过《中粮国际负责任农业标准》认证后,经集团旗下中粮国际采购并运抵中国,由中粮油脂进行压榨加工,生产所得豆粕用于正大中国旗下正大投资股份有限公司的饲料生产和家禽养殖业务,其禽类产品进一步供应给中国市场的主要餐饮品牌",
+  "source": "人民网",
+  "type": "供需动态",
+  "url": "https://finance.eastmoney.com/a/202612183958844463.html",
+  "company": "",
+  "material_ids": [
+   "A"
+  ],
+  "matched_keywords": [
+   "大豆"
+  ],
+  "relevance_score": 12
+ },
+ {
+  "id": "news_34b62ae40368d1e4468d",
+  "date": "2026-12-18",
+  "published_at": "2026-12-18T09:19+08:00",
+  "fetched_at": "2026-12-18T12:32+08:00",
+  "title": "豆粕主力合约日内涨幅达2.00%",
+  "summary": "豆粕主力合约日内涨幅达2.00%,现报2905元/吨。",
+  "source": "东方财富Choice数据",
+  "type": "供需动态",
+  "url": "https://finance.eastmoney.com/a/202612183958783035.html",
+  "company": "",
+  "material_ids": [
+   "M"
+  ],
+  "matched_keywords": [
+   "豆粕"
+  ],
+  "relevance_score": 12
+ },
+ {
+  "id": "news_87c5ff601bf42c15bdf3",
+  "date": "2026-12-18",
+  "published_at": "2026-12-18T09:09+08:00",
+  "fetched_at": "2026-12-17T23:15+08:00",
+  "title": "猪肉进口连跌5年 国内猪价磨底 “二师兄”被谁替代?",
+  "summary": "按农业农村部对全国500个县集贸市场周度监测口径,2026年第1周至第50周,生猪均价为11.10元/公斤,较2025年下跌23.8%,猪肉均价下跌16.8%,仔猪均价下跌33.1%。",
+  "source": "第一财经",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/a/202612173958180790.html",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "猪价",
+   "生猪",
+   "仔猪"
+  ],
+  "relevance_score": 12
+ },
+ {
+  "id": "news_4eecc96df239ab73ea0e",
+  "date": "2026-12-18",
+  "published_at": "2026-12-18T08:57+08:00",
+  "fetched_at": "2026-12-18T12:32+08:00",
+  "title": "能化 | 国内纸浆进口量总体平稳 下游纸厂利润不佳 且原纸需求持续一般",
+  "summary": "我们认为原油的底部虽然有所松动,可中东问题尚未解决,且未来存在全球大范围补库的预期,因此短期认为之前判断的底部支撑仍然存在,目前整体来看Q4季度剩下的时间以及明年年初原油受冲突影响将继续区间震荡,部分时间段将受今日类似的地缘政治因素短期脉冲波动,当前原油低库存支撑,且受战争影响持续较高位的海峡战争险和原油运价",
+  "source": "东吴期货",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/a/202612183958644117.html",
+  "company": "",
+  "material_ids": [
+   "SP"
+  ],
+  "matched_keywords": [
+   "纸浆"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_f07b1ac6ebc50d8d8faa",
+  "date": "2026-12-18",
+  "published_at": "2026-12-18T08:45+08:00",
+  "fetched_at": "2026-12-18T12:32+08:00",
+  "title": "农产品 | 猪价震荡磨底 短期难以构成反转的条件 现货猪价上涨关注生猪期价能否持续跟涨",
+  "summary": "整体来看,生猪主力2703合约跌至26年3月前期低点,主连合约期价创新低,猪价震荡磨底,短期难以构成反转的条件,现货猪价上涨关注生猪期价能否持续跟涨 鸡蛋: 周四,鸡蛋期货震荡,主力2702合约盘中震荡,尾盘小幅反弹,日收涨0.43%,报收2833元/500千克,2701合约收跌",
+  "source": "光大期货",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/a/202612183958604272.html",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "生猪",
+   "猪价"
+  ],
+  "relevance_score": 12
+ },
+ {
+  "id": "news_c0f85b2c87df2749b0e0",
+  "date": "2026-12-18",
+  "published_at": "2026-12-18T08:42+08:00",
+  "fetched_at": "2026-12-18T12:32+08:00",
+  "title": "农产品 | 玉米:国内新粮购销偏慢 东北严重惜售 压力后移 寒潮影响物流",
+  "summary": "豆粕&菜粕:隔夜美豆反弹近2%,受能源反弹提振。连粕反弹超1%,国内油厂开机率回落,豆粕库存回落。 玉米:隔夜美盘反弹近1%,受能源反弹提振。连盘小跌,国内新粮购销偏慢,东北严重惜售,压力后移,寒潮影响物流。 生猪:生猪跌出新低,现货价格企稳,养殖亏损严重。",
+  "source": "弘业期货",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/a/202612183958603376.html",
+  "company": "",
+  "material_ids": [
+   "C"
+  ],
+  "matched_keywords": [
+   "玉米"
+  ],
+  "relevance_score": 11
+ },
+ {
   "id": "news_cf9a660d5a5a0dc50d47",
   "date": "2026-12-18",
   "published_at": "2026-12-18T06:03+08:00",
@@ -36,27 +210,6 @@
    "猪价"
   ],
   "relevance_score": 8
- },
- {
-  "id": "news_87c5ff601bf42c15bdf3",
-  "date": "2026-12-17",
-  "published_at": "2026-12-17T21:29+08:00",
-  "fetched_at": "2026-12-17T23:15+08:00",
-  "title": "猪肉进口连跌5年,国内猪价磨底,“二师兄”被谁替代?",
-  "summary": "按农业农村部对全国500个县集贸市场周度监测口径,2026年第1周至第50周,生猪均价为11.10元/公斤,较2025年下跌23.8%,猪肉均价下跌16.8%,仔猪均价下跌33.1%。",
-  "source": "第一财经",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202612173958180790.html",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "猪价",
-   "生猪",
-   "仔猪"
-  ],
-  "relevance_score": 12
  },
  {
   "id": "news_0ef86e4a2ab6778ed31f",
@@ -9500,161 +9653,5 @@
    "能繁母猪"
   ],
   "relevance_score": 12
- },
- {
-  "id": "news_162f163751e36554829a",
-  "date": "2026-11-19",
-  "published_at": "2026-11-19T08:30+08:00",
-  "fetched_at": "2026-11-19T09:22+08:00",
-  "title": "农产品 | 生猪:年底供需对决下上方或依旧承压 只是短期情绪加持下预计偏强震荡持续",
-  "summary": "生猪 【行情资讯】 昨日国内猪价主流继续上涨,部分稳定,局部小落,河南均价涨0.02元至9.12元/公斤,四川均价涨0.13元至9.47元/公斤,湖南均价涨0.07元至9.26元/公斤,贵州均价涨0.14元至8.82元/公斤;大猪价格偏高,二次育肥补栏持续,但标猪供应充沛,",
-  "source": "五矿期货",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611193934647892.html",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪",
-   "猪价"
-  ],
-  "relevance_score": 12
- },
- {
-  "id": "news_21700a15fd6b648d6a21",
-  "date": "2026-11-19",
-  "published_at": "2026-11-19T06:54+08:00",
-  "fetched_at": "2026-11-19T09:22+08:00",
-  "title": "生猪市场仍处磨底阶段 业内人士称趋势性反转尚待时日",
-  "summary": "11月中下旬,随着南方腌腊逐步启动、屠宰订单回暖,生猪价格仍有小幅修复机会,但反弹高度受限,不宜过早判定周期反转。 在姜振飞看来,本轮生猪价格反弹的核心仍在于市场预期变化。",
-  "source": "中国证券报",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611193934415019.html",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪",
-   "猪价"
-  ],
-  "relevance_score": 12
- },
- {
-  "id": "news_10039910f6c3af960131",
-  "date": "2026-11-19",
-  "published_at": "2026-11-19T04:30+08:00",
-  "fetched_at": "2026-11-23T00:57+08:00",
-  "title": "全球棕油价格上涨 下游棕油工业或将面临压力",
-  "summary": "",
-  "source": "Shangbao Indonesia",
-  "type": "价格行情",
-  "url": "https://www.shangbaoindonesia.com/read/2026/11/19/economy-1795037366",
-  "company": "",
-  "material_ids": [
-   "P"
-  ],
-  "matched_keywords": [
-   "棕油"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_149131535b010b987cfa",
-  "date": "2026-11-18",
-  "published_at": "2026-11-18T21:51+08:00",
-  "fetched_at": "2026-11-19T01:25+08:00",
-  "title": "乌部长:黑海航运停摆或令乌克兰玉米种植面积减半",
-  "summary": "乌克兰农业部长塔拉斯・维索茨基表示,受俄罗斯打击黑海港口、粮食出口受阻影响,明年乌克兰玉米种植面积或将减半,农户不得不重新规划种植品类。",
-  "source": "新浪财经",
-  "type": "供需动态",
-  "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-18/doc-inizenst0912238.shtml",
-  "company": "",
-  "material_ids": [
-   "C"
-  ],
-  "matched_keywords": [
-   "玉米"
-  ],
-  "relevance_score": 12
- },
- {
-  "id": "news_1a3b439b42dcb5386bad",
-  "date": "2026-11-18",
-  "published_at": "2026-11-18T17:55+08:00",
-  "fetched_at": "2026-11-18T18:31+08:00",
-  "title": "猪价低位磨底、产能加速去化 生猪产业站上周期十字路口",
-  "summary": "",
-  "source": "ThePaper.cn",
-  "type": "供需动态",
-  "url": "https://www.thepaper.cn/newsDetail_forward_34503391",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪",
-   "猪价"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_1d4e23cb670ba7e50587",
-  "date": "2026-11-18",
-  "published_at": "2026-11-18T17:37+08:00",
-  "fetched_at": "2026-11-18T18:31+08:00",
-  "title": "铝材涨价推高易拉罐成本,青岛啤酒预判明年行业整体仍会承压",
-  "summary": "对此,青岛啤酒相关负责人表示,第三季度公司整体产品结构持续向好;由于部分原材料价格上涨,对毛利率产生一定影响,其中受铝材涨价影响,公司易拉罐成本同比上升。公司将继续通过集中采购模式,根据原材料价格变化趋势,动态优化产品包装结构,对冲包装成本上涨影响。",
-  "source": "深圳商报·读创",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611183934067926.html",
-  "company": "",
-  "material_ids": [
-   "AL"
-  ],
-  "matched_keywords": [
-   "易拉罐"
-  ],
-  "relevance_score": 13
- },
- {
-  "id": "news_c2bf50b9d280b81c2d7e",
-  "date": "2026-11-18",
-  "published_at": "2026-11-18T17:18+08:00",
-  "fetched_at": "2026-11-18T18:31+08:00",
-  "title": "光大期货1118热点追踪:猪价又跌回来了,后市怎么看?",
-  "summary": "光大期货1118热点追踪:猪价又跌回来了,后市怎么看?",
-  "source": "新浪财经",
-  "type": "价格行情",
-  "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-18/doc-inizeaaz4807464.shtml",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "猪价"
-  ],
-  "relevance_score": 12
- },
- {
-  "id": "news_7e650d8836e086ad48a0",
-  "date": "2026-11-18",
-  "published_at": "2026-11-18T17:04+08:00",
-  "fetched_at": "2026-11-18T18:31+08:00",
-  "title": "生猪:情绪修复,隐忧尚存",
-  "summary": "大地期货研究院 观点小结 核心观点:反弹存压 猪价低位连涨后显稳,需求预期下目前市场惜售压栏情绪仍在,短期现货或稳中小强;而存量压力问题没有效解决-量重及冻品的消化...",
-  "source": "新浪财经",
-  "type": "价格行情",
-  "url": "https://finance.sina.com.cn/money/future/2026-11-18/doc-inizeacc1577214.shtml",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪",
-   "猪价"
-  ],
-  "relevance_score": 11
  }
 ]

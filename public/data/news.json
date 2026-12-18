@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T07:48+08:00",
+ "updated_at": "2026-12-18T12:32+08:00",
  "refresh_minutes": 30,
  "item_count": 200,
  "source_counts": {
@@ -12,20 +12,21 @@
   "IndexBox": 6,
   "Jiemian.com": 1,
   "Lesprom Network": 1,
-  "Moomoo": 3,
+  "Moomoo": 1,
   "PotatoPro": 1,
   "QQ News": 4,
-  "Sohu": 15,
+  "Sohu": 13,
   "ThePaper.cn": 1,
   "TradingView": 1,
   "VOI.ID": 1,
   "news.qq.com": 1,
   "rceo.cn": 1,
   "上观新闻": 1,
-  "东吴期货": 2,
+  "东吴期货": 3,
+  "东方财富Choice数据": 1,
   "东方财富研究中心": 2,
   "东方财富网": 4,
-  "中华网": 3,
+  "中华网": 4,
   "中国经营报": 1,
   "中国证券报·中证网": 1,
   "中国金融信息网": 1,
@@ -33,6 +34,8 @@
   "中新经纬": 1,
   "中财网": 1,
   "五矿期货": 1,
+  "人民网": 1,
+  "光大期货": 1,
   "凤凰网": 3,
   "创业邦": 1,
   "华人头条": 1,
@@ -43,7 +46,7 @@
   "同花顺": 12,
   "同花顺财经": 7,
   "国信期货": 1,
-  "国家粮食和物资储备局": 3,
+  "国家粮食和物资储备局": 4,
   "国际金融报": 1,
   "大河财立方": 1,
   "央视新闻客户端": 1,
@@ -51,16 +54,16 @@
   "安粮期货": 1,
   "导油网": 3,
   "广州日报新花城": 1,
-  "弘业期货": 1,
+  "弘业期货": 2,
   "手机新浪网": 1,
   "新京报": 1,
-  "新华财经": 4,
+  "新华财经": 3,
   "新浪网": 2,
   "新浪财经": 11,
   "新浪财经_金融信息服务商": 2,
   "旅日侨网": 1,
   "时代周报": 2,
-  "期货日报": 5,
+  "期货日报": 4,
   "正信期货": 1,
   "母婴行业观察": 1,
   "每日经济新闻": 4,
@@ -79,12 +82,186 @@
   "证券之星": 18,
   "证券时报": 2,
   "证券时报网": 1,
-  "财联社": 5,
+  "财联社": 4,
   "阳江新闻网": 1,
   "马来西亚东方日报": 1,
   "아시아경제": 1
  },
  "items": [
+  {
+   "id": "news_f1fa77d82698a6e87a19",
+   "date": "2026-12-18",
+   "published_at": "2026-12-18T11:55+08:00",
+   "fetched_at": "2026-12-18T12:32+08:00",
+   "title": "油价上涨“猛抬头”!猪市“起飞”?猪价逆势反弹",
+   "summary": "",
+   "source": "中华网",
+   "type": "价格行情",
+   "url": "https://news.china.com/socialgd/10000169/20261218/50058975.html",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "猪价"
+   ],
+   "relevance_score": 8
+  },
+  {
+   "id": "news_ceea1d123c183c666d39",
+   "date": "2026-12-18",
+   "published_at": "2026-12-18T11:48+08:00",
+   "fetched_at": "2026-12-18T12:32+08:00",
+   "title": "【现货】12月18日马来西亚棕榈油现货价格汇总",
+   "summary": "",
+   "source": "同花顺财经",
+   "type": "价格行情",
+   "url": "https://news.10jqka.com.cn/20261218/c683027634.shtml",
+   "company": "",
+   "material_ids": [
+    "P"
+   ],
+   "matched_keywords": [
+    "棕榈油"
+   ],
+   "relevance_score": 8
+  },
+  {
+   "id": "news_bcd03adf55628715185c",
+   "date": "2026-12-18",
+   "published_at": "2026-12-18T10:33+08:00",
+   "fetched_at": "2026-12-18T12:32+08:00",
+   "title": "本周菜籽粕现货价格下跌",
+   "summary": "12月17日,沿海地区普通蛋白菜籽粕现货价格2280~2330元/吨,较上周同期下跌10~80元/吨。",
+   "source": "国家粮食和物资储备局",
+   "type": "价格行情",
+   "url": "https://finance.eastmoney.com/a/202612183958857182.html",
+   "company": "",
+   "material_ids": [
+    "RM"
+   ],
+   "matched_keywords": [
+    "菜籽粕"
+   ],
+   "relevance_score": 12
+  },
+  {
+   "id": "news_6f9f1923ce090e31962d",
+   "date": "2026-12-18",
+   "published_at": "2026-12-18T09:57+08:00",
+   "fetched_at": "2026-12-18T12:32+08:00",
+   "title": "零毁林大豆供应链试点打通从农场到餐桌全过程",
+   "summary": "据中粮集团介绍,此次来自巴西的“零毁林及零植被破坏”(DCF)大豆在通过《中粮国际负责任农业标准》认证后,经集团旗下中粮国际采购并运抵中国,由中粮油脂进行压榨加工,生产所得豆粕用于正大中国旗下正大投资股份有限公司的饲料生产和家禽养殖业务,其禽类产品进一步供应给中国市场的主要餐饮品牌",
+   "source": "人民网",
+   "type": "供需动态",
+   "url": "https://finance.eastmoney.com/a/202612183958844463.html",
+   "company": "",
+   "material_ids": [
+    "A"
+   ],
+   "matched_keywords": [
+    "大豆"
+   ],
+   "relevance_score": 12
+  },
+  {
+   "id": "news_34b62ae40368d1e4468d",
+   "date": "2026-12-18",
+   "published_at": "2026-12-18T09:19+08:00",
+   "fetched_at": "2026-12-18T12:32+08:00",
+   "title": "豆粕主力合约日内涨幅达2.00%",
+   "summary": "豆粕主力合约日内涨幅达2.00%,现报2905元/吨。",
+   "source": "东方财富Choice数据",
+   "type": "供需动态",
+   "url": "https://finance.eastmoney.com/a/202612183958783035.html",
+   "company": "",
+   "material_ids": [
+    "M"
+   ],
+   "matched_keywords": [
+    "豆粕"
+   ],
+   "relevance_score": 12
+  },
+  {
+   "id": "news_87c5ff601bf42c15bdf3",
+   "date": "2026-12-18",
+   "published_at": "2026-12-18T09:09+08:00",
+   "fetched_at": "2026-12-17T23:15+08:00",
+   "title": "猪肉进口连跌5年 国内猪价磨底 “二师兄”被谁替代?",
+   "summary": "按农业农村部对全国500个县集贸市场周度监测口径,2026年第1周至第50周,生猪均价为11.10元/公斤,较2025年下跌23.8%,猪肉均价下跌16.8%,仔猪均价下跌33.1%。",
+   "source": "第一财经",
+   "type": "价格行情",
+   "url": "https://finance.eastmoney.com/a/202612173958180790.html",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "猪价",
+    "生猪",
+    "仔猪"
+   ],
+   "relevance_score": 12
+  },
+  {
+   "id": "news_4eecc96df239ab73ea0e",
+   "date": "2026-12-18",
+   "published_at": "2026-12-18T08:57+08:00",
+   "fetched_at": "2026-12-18T12:32+08:00",
+   "title": "能化 | 国内纸浆进口量总体平稳 下游纸厂利润不佳 且原纸需求持续一般",
+   "summary": "我们认为原油的底部虽然有所松动,可中东问题尚未解决,且未来存在全球大范围补库的预期,因此短期认为之前判断的底部支撑仍然存在,目前整体来看Q4季度剩下的时间以及明年年初原油受冲突影响将继续区间震荡,部分时间段将受今日类似的地缘政治因素短期脉冲波动,当前原油低库存支撑,且受战争影响持续较高位的海峡战争险和原油运价",
+   "source": "东吴期货",
+   "type": "价格行情",
+   "url": "https://finance.eastmoney.com/a/202612183958644117.html",
+   "company": "",
+   "material_ids": [
+    "SP"
+   ],
+   "matched_keywords": [
+    "纸浆"
+   ],
+   "relevance_score": 8
+  },
+  {
+   "id": "news_f07b1ac6ebc50d8d8faa",
+   "date": "2026-12-18",
+   "published_at": "2026-12-18T08:45+08:00",
+   "fetched_at": "2026-12-18T12:32+08:00",
+   "title": "农产品 | 猪价震荡磨底 短期难以构成反转的条件 现货猪价上涨关注生猪期价能否持续跟涨",
+   "summary": "整体来看,生猪主力2703合约跌至26年3月前期低点,主连合约期价创新低,猪价震荡磨底,短期难以构成反转的条件,现货猪价上涨关注生猪期价能否持续跟涨 鸡蛋: 周四,鸡蛋期货震荡,主力2702合约盘中震荡,尾盘小幅反弹,日收涨0.43%,报收2833元/500千克,2701合约收跌",
+   "source": "光大期货",
+   "type": "价格行情",
+   "url": "https://finance.eastmoney.com/a/202612183958604272.html",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "生猪",
+    "猪价"
+   ],
+   "relevance_score": 12
+  },
+  {
+   "id": "news_c0f85b2c87df2749b0e0",
+   "date": "2026-12-18",
+   "published_at": "2026-12-18T08:42+08:00",
+   "fetched_at": "2026-12-18T12:32+08:00",
+   "title": "农产品 | 玉米:国内新粮购销偏慢 东北严重惜售 压力后移 寒潮影响物流",
+   "summary": "豆粕&菜粕:隔夜美豆反弹近2%,受能源反弹提振。连粕反弹超1%,国内油厂开机率回落,豆粕库存回落。 玉米:隔夜美盘反弹近1%,受能源反弹提振。连盘小跌,国内新粮购销偏慢,东北严重惜售,压力后移,寒潮影响物流。 生猪:生猪跌出新低,现货价格企稳,养殖亏损严重。",
+   "source": "弘业期货",
+   "type": "价格行情",
+   "url": "https://finance.eastmoney.com/a/202612183958603376.html",
+   "company": "",
+   "material_ids": [
+    "C"
+   ],
+   "matched_keywords": [
+    "玉米"
+   ],
+   "relevance_score": 11
+  },
   {
    "id": "news_cf9a660d5a5a0dc50d47",
    "date": "2026-12-18",
@@ -122,27 +299,6 @@
     "猪价"
    ],
    "relevance_score": 8
-  },
-  {
-   "id": "news_87c5ff601bf42c15bdf3",
-   "date": "2026-12-17",
-   "published_at": "2026-12-17T21:29+08:00",
-   "fetched_at": "2026-12-17T23:15+08:00",
-   "title": "猪肉进口连跌5年,国内猪价磨底,“二师兄”被谁替代?",
-   "summary": "按农业农村部对全国500个县集贸市场周度监测口径,2026年第1周至第50周,生猪均价为11.10元/公斤,较2025年下跌23.8%,猪肉均价下跌16.8%,仔猪均价下跌33.1%。",
-   "source": "第一财经",
-   "type": "价格行情",
-   "url": "https://finance.eastmoney.com/a/202612173958180790.html",
-   "company": "",
-   "material_ids": [
-    "LH"
-   ],
-   "matched_keywords": [
-    "猪价",
-    "生猪",
-    "仔猪"
-   ],
-   "relevance_score": 12
   },
   {
    "id": "news_0ef86e4a2ab6778ed31f",
@@ -3792,162 +3948,6 @@
     "猪价"
    ],
    "relevance_score": 8
-  },
-  {
-   "id": "news_1f0109ab297713b1a05b",
-   "date": "2026-12-06",
-   "published_at": "2026-12-06T06:44+08:00",
-   "fetched_at": "2026-12-06T19:31+08:00",
-   "title": "油价“跌猛了”!12月6日调价后全国92,95号汽油价格,猪价“3连跌”,枯木逢春?",
-   "summary": "",
-   "source": "Sohu",
-   "type": "价格行情",
-   "url": "https://m.sohu.com/a/1110832912_120238851",
-   "company": "",
-   "material_ids": [
-    "LH"
-   ],
-   "matched_keywords": [
-    "猪价"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_ce0a267cc5f7e678be8e",
-   "date": "2026-12-05",
-   "published_at": "2026-12-05T16:44+08:00",
-   "fetched_at": "2026-12-05T20:30+08:00",
-   "title": "豆油跨期2805/2901 (ZL2805-ZL2901) 期货",
-   "summary": "",
-   "source": "Moomoo",
-   "type": "价格行情",
-   "url": "https://www.moomoo.com/hans/futures/ZL2805-ZL2901-US",
-   "company": "",
-   "material_ids": [
-    "Y"
-   ],
-   "matched_keywords": [
-    "豆油"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_5b69cbf90f55ba4c4373",
-   "date": "2026-12-05",
-   "published_at": "2026-12-05T05:59+08:00",
-   "fetched_at": "2026-12-05T11:26+08:00",
-   "title": "12月5日猪价:跌猛了!猪价“滑坡”下跌,跌跌不休?",
-   "summary": "",
-   "source": "Sohu",
-   "type": "价格行情",
-   "url": "https://m.sohu.com/a/1110487097_120238851",
-   "company": "",
-   "material_ids": [
-    "LH"
-   ],
-   "matched_keywords": [
-    "猪价"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_74638c5e35105bdb8a08",
-   "date": "2026-12-05",
-   "published_at": "2026-12-05T05:44+08:00",
-   "fetched_at": "2026-12-05T20:30+08:00",
-   "title": "行业追踪|农业生猪养殖市场(11月28日-12月4日):猪料比价格环比小幅上涨",
-   "summary": "",
-   "source": "同花顺财经",
-   "type": "价格行情",
-   "url": "https://m.10jqka.com.cn/20261204/c682559691.shtml",
-   "company": "",
-   "material_ids": [
-    "LH"
-   ],
-   "matched_keywords": [
-    "生猪"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_0f06c9574e7ef17a0a77",
-   "date": "2026-12-05",
-   "published_at": "2026-12-05T04:25+08:00",
-   "fetched_at": "2026-12-05T11:26+08:00",
-   "title": "豆油跨期2705/2909 (ZL2705-ZL2909) 期货",
-   "summary": "",
-   "source": "Moomoo",
-   "type": "价格行情",
-   "url": "https://www.moomoo.com/hans/futures/ZL2705-ZL2909-US",
-   "company": "",
-   "material_ids": [
-    "Y"
-   ],
-   "matched_keywords": [
-    "豆油"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_b224bc6038506a670208",
-   "date": "2026-12-04",
-   "published_at": "2026-12-04T18:52+08:00",
-   "fetched_at": "2026-12-05T01:20+08:00",
-   "title": "【环球财经】棕榈油生产国理事会预计2027年全球棕榈油供应趋紧",
-   "summary": "与此同时,全球清洁能源需求增长推动生物柴油计划扩大,棕榈油作为生物燃料原料的国内消费增加,将压缩可供出口的供应量。",
-   "source": "新华财经",
-   "type": "供需动态",
-   "url": "https://finance.eastmoney.com/a/202612043948007166.html",
-   "company": "",
-   "material_ids": [
-    "P"
-   ],
-   "matched_keywords": [
-    "棕榈油"
-   ],
-   "relevance_score": 12
-  },
-  {
-   "id": "news_1194d7fc643d6f0f70c9",
-   "date": "2026-12-04",
-   "published_at": "2026-12-04T18:18+08:00",
-   "fetched_at": "2026-12-05T01:20+08:00",
-   "title": "事关黄大豆2号、棕榈油、焦煤、玉米淀粉期货,大商所作出调整",
-   "summary": "根据公告,本次调整主要包括两方面:一是将玉米淀粉期货的基准交割地由吉林省调整到黑龙江省绥化市;二是对玉米淀粉期货的交割区域升贴水设置进行调整。",
-   "source": "期货日报",
-   "type": "价格行情",
-   "url": "https://finance.eastmoney.com/a/202612043948087322.html",
-   "company": "",
-   "material_ids": [
-    "P",
-    "C",
-    "A"
-   ],
-   "matched_keywords": [
-    "棕榈油",
-    "玉米",
-    "大豆"
-   ],
-   "relevance_score": 12
-  },
-  {
-   "id": "news_3c759483a8f664d9419e",
-   "date": "2026-12-04",
-   "published_at": "2026-12-04T16:16+08:00",
-   "fetched_at": "2026-12-04T21:40+08:00",
-   "title": "大商所调整玉米淀粉期货基准交割地和交割区域升贴水",
-   "summary": "大商所公告,经研究决定,将玉米淀粉期货基准交割地由吉林省调整到黑龙江省绥化市。",
-   "source": "财联社",
-   "type": "价格行情",
-   "url": "https://finance.eastmoney.com/a/202612043947749097.html",
-   "company": "",
-   "material_ids": [
-    "C"
-   ],
-   "matched_keywords": [
-    "玉米"
-   ],
-   "relevance_score": 12
   }
  ]
 }
