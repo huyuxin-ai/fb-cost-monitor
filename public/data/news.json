@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T08:17+08:00",
+ "updated_at": "2026-12-19T13:37+08:00",
  "refresh_minutes": 30,
  "item_count": 200,
  "source_counts": {
@@ -13,8 +13,8 @@
   "Lesprom Network": 1,
   "Moomoo": 1,
   "PotatoPro": 1,
-  "QQ News": 4,
-  "Sohu": 13,
+  "QQ News": 3,
+  "Sohu": 14,
   "ThePaper.cn": 1,
   "TradingView": 1,
   "VOI.ID": 1,
@@ -24,7 +24,7 @@
   "东方财富Choice数据": 1,
   "东方财富研究中心": 1,
   "东方财富网": 4,
-  "中华网": 4,
+  "中华网": 5,
   "中国经营报": 1,
   "中国证券报·中证网": 1,
   "中国金融信息网": 1,
@@ -82,10 +82,28 @@
   "证券时报网": 1,
   "财联社": 3,
   "阳江新闻网": 1,
-  "马来西亚东方日报": 1,
   "아시아경제": 1
  },
  "items": [
+  {
+   "id": "news_b3742974f0eba1d12b96",
+   "date": "2026-12-19",
+   "published_at": "2026-12-19T05:34+08:00",
+   "fetched_at": "2026-12-19T13:37+08:00",
+   "title": "12月19日猪价:高歌猛进!猪价上涨“涨猛了”,发生了啥?1个新变化!",
+   "summary": "",
+   "source": "Sohu",
+   "type": "价格行情",
+   "url": "https://m.sohu.com/a/1116747629_120238851",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "猪价"
+   ],
+   "relevance_score": 8
+  },
   {
    "id": "news_f584e11b0beb5fac9357",
    "date": "2026-12-18",
@@ -563,6 +581,25 @@
    ],
    "matched_keywords": [
     "豆油"
+   ],
+   "relevance_score": 8
+  },
+  {
+   "id": "news_82ad4b918bc230610a84",
+   "date": "2026-12-17",
+   "published_at": "2026-12-17T15:04+08:00",
+   "fetched_at": "2026-12-19T13:37+08:00",
+   "title": "玉米涨价翻红压不住?今日价格 增储消息提振市场",
+   "summary": "",
+   "source": "中华网",
+   "type": "价格行情",
+   "url": "https://3g.china.com/act/redian/13004758/20261217/50055559.html",
+   "company": "",
+   "material_ids": [
+    "C"
+   ],
+   "matched_keywords": [
+    "玉米"
    ],
    "relevance_score": 8
   },
@@ -3897,46 +3934,6 @@
    "source": "news.qq.com",
    "type": "价格行情",
    "url": "https://news.qq.com/rain/a/20261207A08HKJ00",
-   "company": "",
-   "material_ids": [
-    "LH"
-   ],
-   "matched_keywords": [
-    "猪价"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_cc9b2677eafc53a5815b",
-   "date": "2026-12-07",
-   "published_at": "2026-12-07T14:21+08:00",
-   "fetched_at": "2026-12-12T19:44+08:00",
-   "title": "2026年12月7日大豆豆油价格豆价局部反弹,豆油涨多跌少",
-   "summary": "",
-   "source": "QQ News",
-   "type": "价格行情",
-   "url": "https://news.qq.com/rain/a/20261207V08FYO00",
-   "company": "",
-   "material_ids": [
-    "A",
-    "Y"
-   ],
-   "matched_keywords": [
-    "大豆",
-    "豆油"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_977105c2a61060a063b3",
-   "date": "2026-12-07",
-   "published_at": "2026-12-07T13:12+08:00",
-   "fetched_at": "2026-12-07T19:20+08:00",
-   "title": "四反弹讯号乍现 中国猪价终回升?",
-   "summary": "",
-   "source": "马来西亚东方日报",
-   "type": "价格行情",
-   "url": "https://www.orientaldaily.com.my/news/business/2026/12/07/868554",
    "company": "",
    "material_ids": [
     "LH"
