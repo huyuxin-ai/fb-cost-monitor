@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T00:42+08:00",
+ "updated_at": "2026-12-19T08:17+08:00",
  "refresh_minutes": 30,
  "item_count": 200,
  "source_counts": {
@@ -905,6 +905,25 @@
    "source": "21财经",
    "type": "供需动态",
    "url": "https://m.21jingji.com/article/20261216/herald/bb4255f54948ac5f779ccfd64ac23eb8.html",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "生猪"
+   ],
+   "relevance_score": 8
+  },
+  {
+   "id": "news_4468e902398345cd7751",
+   "date": "2026-12-16",
+   "published_at": "2026-12-16T16:00+08:00",
+   "fetched_at": "2026-12-19T08:17+08:00",
+   "title": "行业追踪|农业生猪养殖市场(12月10日-12月16日):猪料比价格环比略有下跌",
+   "summary": "",
+   "source": "同花顺财经",
+   "type": "价格行情",
+   "url": "https://field.10jqka.com.cn/20261216/c682951523.shtml",
    "company": "",
    "material_ids": [
     "LH"
@@ -3924,25 +3943,6 @@
    ],
    "matched_keywords": [
     "猪价"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_7af9eb94437787f7ad35",
-   "date": "2026-12-07",
-   "published_at": "2026-12-07T12:43+08:00",
-   "fetched_at": "2026-12-07T19:20+08:00",
-   "title": "【现货】12月7日马来西亚棕榈油现货价格汇总",
-   "summary": "",
-   "source": "同花顺财经",
-   "type": "价格行情",
-   "url": "https://news.10jqka.com.cn/20261207/c682596303.shtml",
-   "company": "",
-   "material_ids": [
-    "P"
-   ],
-   "matched_keywords": [
-    "棕榈油"
    ],
    "relevance_score": 8
   }

@@ -828,6 +828,25 @@
   "relevance_score": 8
  },
  {
+  "id": "news_4468e902398345cd7751",
+  "date": "2026-12-16",
+  "published_at": "2026-12-16T16:00+08:00",
+  "fetched_at": "2026-12-19T08:17+08:00",
+  "title": "行业追踪|农业生猪养殖市场(12月10日-12月16日):猪料比价格环比略有下跌",
+  "summary": "",
+  "source": "同花顺财经",
+  "type": "价格行情",
+  "url": "https://field.10jqka.com.cn/20261216/c682951523.shtml",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "生猪"
+  ],
+  "relevance_score": 8
+ },
+ {
   "id": "news_bd623c86b9a52049f95e",
   "date": "2026-12-16",
   "published_at": "2026-12-16T15:43+08:00",
@@ -9628,26 +9647,5 @@
    "大豆"
   ],
   "relevance_score": 12
- },
- {
-  "id": "news_afdd94f369bbcfec042e",
-  "date": "2026-11-19",
-  "published_at": "2026-11-19T16:09+08:00",
-  "fetched_at": "2026-11-23T00:57+08:00",
-  "title": "【收评】菜油日内下跌1.20% 机构称棕榈油库存继续攀升,油脂期货表现疲软",
-  "summary": "",
-  "source": "同花顺",
-  "type": "价格行情",
-  "url": "https://m.10jqka.com.cn/20261119/c681996789.shtml",
-  "company": "",
-  "material_ids": [
-   "P",
-   "OI"
-  ],
-  "matched_keywords": [
-   "棕榈油",
-   "菜油"
-  ],
-  "relevance_score": 8
  }
 ]
