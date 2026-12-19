@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T04:05+08:00",
+ "updated_at": "2026-12-20T07:18+08:00",
  "refresh_minutes": 30,
  "item_count": 200,
  "source_counts": {
@@ -14,7 +14,7 @@
   "Moomoo": 1,
   "PotatoPro": 1,
   "QQ News": 3,
-  "Sohu": 15,
+  "Sohu": 16,
   "ThePaper.cn": 1,
   "TradingView": 1,
   "VOI.ID": 1,
@@ -39,7 +39,7 @@
   "华人头条": 1,
   "华声在线": 1,
   "南华期货": 1,
-  "南方财经网": 14,
+  "南方财经网": 13,
   "南方都市报": 1,
   "同花顺": 9,
   "同花顺财经": 7,
@@ -85,6 +85,25 @@
   "아시아경제": 1
  },
  "items": [
+  {
+   "id": "news_7562230f61a959d08067",
+   "date": "2026-12-20",
+   "published_at": "2026-12-20T05:51+08:00",
+   "fetched_at": "2026-12-20T07:18+08:00",
+   "title": "12月20日猪价:跌猛了!猪价“画风大变”,超预期下跌?",
+   "summary": "",
+   "source": "Sohu",
+   "type": "价格行情",
+   "url": "https://m.sohu.com/a/1117122343_120238851",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "猪价"
+   ],
+   "relevance_score": 8
+  },
   {
    "id": "news_bca9ec04a3d035986d96",
    "date": "2026-12-19",
@@ -3924,25 +3943,6 @@
     "猪价"
    ],
    "relevance_score": 8
-  },
-  {
-   "id": "news_21eb3f9b464177c8a5b7",
-   "date": "2026-12-07",
-   "published_at": "2026-12-07T15:41+08:00",
-   "fetched_at": "2026-12-07T19:20+08:00",
-   "title": "玉米主力合约收跌1.25%",
-   "summary": "21财经12月7日电,盘后期货数据显示,大连商品交易所的玉米主力合约收跌1.25%,收盘报2138.0元/吨,日内资金流入1.26亿元。其他相关指标见下表:",
-   "source": "南方财经网",
-   "type": "价格行情",
-   "url": "https://finance.eastmoney.com/a/202612073948892256.html",
-   "company": "",
-   "material_ids": [
-    "C"
-   ],
-   "matched_keywords": [
-    "玉米"
-   ],
-   "relevance_score": 11
   }
  ]
 }
