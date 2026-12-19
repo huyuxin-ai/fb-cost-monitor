@@ -1,5 +1,83 @@
 [
  {
+  "id": "news_bca9ec04a3d035986d96",
+  "date": "2026-12-19",
+  "published_at": "2026-12-19T16:56+08:00",
+  "fetched_at": "2026-12-19T19:39+08:00",
+  "title": "鱼油变贵、部分品牌限购,这轮涨价还要持续多久?",
+  "summary": "",
+  "source": "Sohu",
+  "type": "价格行情",
+  "url": "https://m.sohu.com/a/1117073646_118081",
+  "company": "",
+  "material_ids": [
+   "FISHOIL"
+  ],
+  "matched_keywords": [
+   "鱼油"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_02114c2f43358050686e",
+  "date": "2026-12-19",
+  "published_at": "2026-12-19T14:50+08:00",
+  "fetched_at": "2026-12-19T19:39+08:00",
+  "title": "从鱼油依赖到微藻罐体:Umios 45%入股Mara,DHA供给主动权落子",
+  "summary": "",
+  "source": "haijingshe.com",
+  "type": "供需动态",
+  "url": "https://www.haijingshe.com/article/4940/66.html",
+  "company": "",
+  "material_ids": [
+   "FISHOIL"
+  ],
+  "matched_keywords": [
+   "鱼油"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_aa8d3c8158fe7cf9c0e5",
+  "date": "2026-12-19",
+  "published_at": "2026-12-19T14:40+08:00",
+  "fetched_at": "2026-12-19T19:39+08:00",
+  "title": "华润啤酒铝罐成本压力已充分反映 伯恩斯坦上调评级至跑赢大盘",
+  "summary": "",
+  "source": "同花顺",
+  "type": "供需动态",
+  "url": "http://news.10jqka.com.cn/20261219/c683063806.shtml",
+  "company": "",
+  "material_ids": [
+   "AL"
+  ],
+  "matched_keywords": [
+   "铝罐"
+  ],
+  "relevance_score": 9
+ },
+ {
+  "id": "news_6af0aaa040b30d7ac4af",
+  "date": "2026-12-19",
+  "published_at": "2026-12-19T14:32+08:00",
+  "fetched_at": "2026-12-19T19:39+08:00",
+  "title": "价格周报|本周气温继续下降、终端猪肉需求增加 猪价反弹",
+  "summary": "在新年度初期猪价仍待磨底下,养殖亏损继续累积,仍需关注行业减产表现,以及仔猪补栏旺季价格回暖情况。 卓创资讯预计未来一周全国行情或呈先震荡小涨后微跌态势。未来一周生猪均价或环比上涨。未来第二周屠宰量或先减后增,而生猪出栏量或先增后减,猪价不乏先跌后涨的可能。",
+  "source": "澎湃新闻",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/a/202612193959739763.html",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "猪价",
+   "生猪",
+   "仔猪"
+  ],
+  "relevance_score": 12
+ },
+ {
   "id": "news_ceb7ea97246d9ad887c6",
   "date": "2026-12-19",
   "published_at": "2026-12-19T12:14+08:00",
@@ -418,6 +496,26 @@
   ],
   "matched_keywords": [
    "猪价"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_506bb71e7dddc272bef5",
+  "date": "2026-12-18",
+  "published_at": "2026-12-18T02:36+08:00",
+  "fetched_at": "2026-12-19T19:39+08:00",
+  "title": "随时补充营养需求推动全球即饮型运动饮料用热稳定乳清蛋白市场增长至2035年 - 新闻和统计",
+  "summary": "",
+  "source": "IndexBox",
+  "type": "供需动态",
+  "url": "https://www.indexbox.io/zh-hans/blog/heat-stable-whey-for-rtd-performance-drinks-market-expands-as-anytime-nutrition-occasions-grow-through-2035/",
+  "company": "",
+  "material_ids": [
+   "WPC34",
+   "WPC80"
+  ],
+  "matched_keywords": [
+   "乳清蛋白"
   ],
   "relevance_score": 8
  },
@@ -9550,102 +9648,5 @@
    "棕榈油"
   ],
   "relevance_score": 8
- },
- {
-  "id": "news_f232a3f6dcf60a53fbb8",
-  "date": "2026-11-20",
-  "published_at": "2026-11-20T13:57+08:00",
-  "fetched_at": "2026-11-20T16:57+08:00",
-  "title": "生猪期货站上9500元/吨,趋势反转仍待产能持续去化",
-  "summary": "短期生猪价格或延续底部震荡走势,趋势性反转仍需等待产能去化进一步向商品猪供应端传导。 研究机构表示,生猪养殖行业产能去化进程显著加速,能繁母猪存栏量持续大幅回落且降幅超预期,反映出供给端收缩力度增强。这一趋势有望改善行业供需格局,缓解价格下行压力,推动猪价周期逐步反转。",
-  "source": "每日经济新闻",
-  "type": "价格行情",
-  "url": "https://stock.eastmoney.com/a/202611203936027940.html",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪",
-   "猪价",
-   "能繁母猪"
-  ],
-  "relevance_score": 12
- },
- {
-  "id": "news_51d5643686abd30bd059",
-  "date": "2026-11-20",
-  "published_at": "2026-11-20T11:12+08:00",
-  "fetched_at": "2026-11-20T16:57+08:00",
-  "title": "本周菜籽粕现货及基差报价小幅下跌",
-  "summary": "11月19日,沿海地区普通蛋白菜籽粕现货价格2300~2400元/吨,较上周同期下跌30~90元/吨;两广地区现货基差报价RM01+140元/吨,下跌10~20元/吨。",
-  "source": "国家粮食和物资储备局",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611203935954020.html",
-  "company": "",
-  "material_ids": [
-   "RM"
-  ],
-  "matched_keywords": [
-   "菜籽粕"
-  ],
-  "relevance_score": 12
- },
- {
-  "id": "news_bc927784b38e37587ea1",
-  "date": "2026-11-20",
-  "published_at": "2026-11-20T11:01+08:00",
-  "fetched_at": "2026-11-20T16:57+08:00",
-  "title": "原料棕榈油低位宽幅波动,硬脂酸连续阴跌",
-  "summary": "",
-  "source": "同花顺财经",
-  "type": "供需动态",
-  "url": "https://news.10jqka.com.cn/20261120/c682034134.shtml",
-  "company": "",
-  "material_ids": [
-   "P"
-  ],
-  "matched_keywords": [
-   "棕榈油"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_6f59eb78600cf5607b47",
-  "date": "2026-11-20",
-  "published_at": "2026-11-20T10:23+08:00",
-  "fetched_at": "2026-11-21T01:04+08:00",
-  "title": "鱼油供给收缩催化藻油替代空间 相关厂商:下游需求增长明显",
-  "summary": "",
-  "source": "财联社",
-  "type": "供需动态",
-  "url": "https://www.cls.cn/detail/2540389",
-  "company": "",
-  "material_ids": [
-   "FISHOIL"
-  ],
-  "matched_keywords": [
-   "鱼油"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_a89512ced0cb7bf5abcd",
-  "date": "2026-11-20",
-  "published_at": "2026-11-20T08:57+08:00",
-  "fetched_at": "2026-11-20T09:05+08:00",
-  "title": "农产品 | 豆粕库存虽连续三周去化 但去化源于提货节奏而非需求改善 供强需弱格局未改",
-  "summary": "国内豆粕方面,前期大豆到港集中,油厂为消化原料被动维持高开机,豆粕产出充裕;需求端,养殖亏损制约饲料企业采购意愿,下游物理库存维持7天左右滚动、以随采随用为主,油厂成交多为刚需小单。豆粕库存虽连续三周去化,但去化源于提货节奏而非需求改善,供强需弱格局未改。",
-  "source": "瑞达期货",
-  "type": "供需动态",
-  "url": "https://finance.eastmoney.com/a/202611203935756042.html",
-  "company": "",
-  "material_ids": [
-   "M"
-  ],
-  "matched_keywords": [
-   "豆粕"
-  ],
-  "relevance_score": 12
  }
 ]
