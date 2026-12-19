@@ -192,6 +192,25 @@
   "relevance_score": 11
  },
  {
+  "id": "news_e90a274f6ae762242bdd",
+  "date": "2026-12-18",
+  "published_at": "2026-12-18T15:38+08:00",
+  "fetched_at": "2026-12-20T04:05+08:00",
+  "title": "【收评】生猪日内下跌1.14% 机构称生猪期现背离,鸡蛋现货稳中有涨",
+  "summary": "",
+  "source": "同花顺",
+  "type": "价格行情",
+  "url": "https://m.10jqka.com.cn/20261218/c683034957.shtml",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "生猪"
+  ],
+  "relevance_score": 8
+ },
+ {
   "id": "news_6259e6e3f4b02dfa0006",
   "date": "2026-12-18",
   "published_at": "2026-12-18T15:31+08:00",
@@ -9629,24 +9648,5 @@
    "生猪"
   ],
   "relevance_score": 11
- },
- {
-  "id": "news_a6278797a04f9ef29337",
-  "date": "2026-11-20",
-  "published_at": "2026-11-20T15:15+08:00",
-  "fetched_at": "2026-11-20T16:57+08:00",
-  "title": "【市场聚焦】棕榈油:近期预期调整",
-  "summary": "中粮期货研究中心 概要 近期市场一直围绕着马来库存边际调整进行交易,包括库存拐点以及产量拐点,并且在盘面大幅走低后,市场在评估当前是否具备交易价值...",
-  "source": "新浪财经",
-  "type": "价格行情",
-  "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-20/doc-inizkizc5600285.shtml",
-  "company": "",
-  "material_ids": [
-   "P"
-  ],
-  "matched_keywords": [
-   "棕榈油"
-  ],
-  "relevance_score": 8
  }
 ]

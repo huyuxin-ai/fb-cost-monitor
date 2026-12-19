@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-19T19:39+08:00",
+ "updated_at": "2026-12-20T04:05+08:00",
  "refresh_minutes": 30,
  "item_count": 200,
  "source_counts": {
@@ -39,9 +39,9 @@
   "华人头条": 1,
   "华声在线": 1,
   "南华期货": 1,
-  "南方财经网": 15,
+  "南方财经网": 14,
   "南方都市报": 1,
-  "同花顺": 8,
+  "同花顺": 9,
   "同花顺财经": 7,
   "国信期货": 1,
   "国家粮食和物资储备局": 4,
@@ -238,6 +238,25 @@
     "玉米"
    ],
    "relevance_score": 11
+  },
+  {
+   "id": "news_e90a274f6ae762242bdd",
+   "date": "2026-12-18",
+   "published_at": "2026-12-18T15:38+08:00",
+   "fetched_at": "2026-12-20T04:05+08:00",
+   "title": "【收评】生猪日内下跌1.14% 机构称生猪期现背离,鸡蛋现货稳中有涨",
+   "summary": "",
+   "source": "同花顺",
+   "type": "价格行情",
+   "url": "https://m.10jqka.com.cn/20261218/c683034957.shtml",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "生猪"
+   ],
+   "relevance_score": 8
   },
   {
    "id": "news_6259e6e3f4b02dfa0006",
@@ -3922,25 +3941,6 @@
    ],
    "matched_keywords": [
     "玉米"
-   ],
-   "relevance_score": 11
-  },
-  {
-   "id": "news_0020f4bf631627ee38e4",
-   "date": "2026-12-07",
-   "published_at": "2026-12-07T15:41+08:00",
-   "fetched_at": "2026-12-07T19:20+08:00",
-   "title": "生猪主力合约收跌2.11%",
-   "summary": "21财经12月7日电,盘后期货数据显示,大连商品交易所的生猪主力合约收跌2.11%,收盘报9035.0元/吨,日内资金流入4.33亿元。其他相关指标见下表:",
-   "source": "南方财经网",
-   "type": "价格行情",
-   "url": "https://finance.eastmoney.com/a/202612073948893239.html",
-   "company": "",
-   "material_ids": [
-    "LH"
-   ],
-   "matched_keywords": [
-    "生猪"
    ],
    "relevance_score": 11
   }
