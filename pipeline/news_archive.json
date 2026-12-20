@@ -1,5 +1,24 @@
 [
  {
+  "id": "news_bd8b815975604dd920a0",
+  "date": "2026-12-21",
+  "published_at": "2026-12-21T06:00+08:00",
+  "fetched_at": "2026-12-21T06:43+08:00",
+  "title": "油价“垂直”下跌!12月21日调价后92,95号汽油价格,猪价“2连跌”,蓄势待涨?",
+  "summary": "",
+  "source": "搜狐网",
+  "type": "价格行情",
+  "url": "https://m.sohu.com/a/1117450656_120238851",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "猪价"
+  ],
+  "relevance_score": 8
+ },
+ {
   "id": "news_d3e02ab39bb2e87a1262",
   "date": "2026-12-20",
   "published_at": "2026-12-20T20:28+08:00",
@@ -93,6 +112,25 @@
   ],
   "matched_keywords": [
    "猪价"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_14508c469d1cf67c0262",
+  "date": "2026-12-19",
+  "published_at": "2026-12-19T21:51+08:00",
+  "fetched_at": "2026-12-17T03:02+08:00",
+  "title": "《西非华声》 I 多哥:腰果产量超四万吨采购价格为每公斤325西非法郎",
+  "summary": "",
+  "source": "华人头条",
+  "type": "价格行情",
+  "url": "https://www.52hrtt.com/mobileview/news/F1678954724865.html?areaId=125&languageId=1",
+  "company": "",
+  "material_ids": [
+   "CASHEW"
+  ],
+  "matched_keywords": [
+   "腰果"
   ],
   "relevance_score": 8
  },
@@ -1253,25 +1291,6 @@
    "仔猪"
   ],
   "relevance_score": 12
- },
- {
-  "id": "news_14508c469d1cf67c0262",
-  "date": "2026-12-16",
-  "published_at": "2026-12-16T07:54+08:00",
-  "fetched_at": "2026-12-17T03:02+08:00",
-  "title": "《西非华声》 I 多哥:腰果产量超四万吨采购价格为每公斤325西非法郎",
-  "summary": "",
-  "source": "华人头条",
-  "type": "价格行情",
-  "url": "https://www.52hrtt.com/mobileview/news/F1678954724865.html?areaId=125&languageId=1",
-  "company": "",
-  "material_ids": [
-   "CASHEW"
-  ],
-  "matched_keywords": [
-   "腰果"
-  ],
-  "relevance_score": 8
  },
  {
   "id": "news_d24e25012ce7d9d0232d",
@@ -9630,24 +9649,5 @@
    "生鲜乳"
   ],
   "relevance_score": 8
- },
- {
-  "id": "news_a4444a51b6d7fd321fd9",
-  "date": "2026-11-20",
-  "published_at": "2026-11-20T16:51+08:00",
-  "fetched_at": "2026-11-20T16:57+08:00",
-  "title": "农业农村部:从严抓好高标准农田建设突出问题整治 持续推进生猪产能综合调控",
-  "summary": "要着力稳定冬季“菜篮子”产品生产,促进蔬菜产销衔接,持续推进生猪产能综合调控,加强重大动物疫病防控。要强化监测帮扶,及时防范化解返贫致贫风险,保障好农村基本民生。",
-  "source": "财联社",
-  "type": "供需动态",
-  "url": "https://finance.eastmoney.com/a/202611203936140951.html",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪"
-  ],
-  "relevance_score": 12
  }
 ]

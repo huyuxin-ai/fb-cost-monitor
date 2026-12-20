@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T23:06+08:00",
+ "updated_at": "2026-12-21T06:43+08:00",
  "refresh_minutes": 30,
  "item_count": 200,
  "source_counts": {
@@ -56,10 +56,11 @@
   "广州日报新花城": 1,
   "弘业期货": 2,
   "手机新浪网": 1,
+  "搜狐网": 1,
   "新京报": 1,
   "新华财经": 2,
   "新浪网": 1,
-  "新浪财经": 15,
+  "新浪财经": 14,
   "新浪财经_金融信息服务商": 2,
   "旅日侨网": 1,
   "时代周报": 2,
@@ -87,6 +88,25 @@
   "아시아경제": 1
  },
  "items": [
+  {
+   "id": "news_bd8b815975604dd920a0",
+   "date": "2026-12-21",
+   "published_at": "2026-12-21T06:00+08:00",
+   "fetched_at": "2026-12-21T06:43+08:00",
+   "title": "油价“垂直”下跌!12月21日调价后92,95号汽油价格,猪价“2连跌”,蓄势待涨?",
+   "summary": "",
+   "source": "搜狐网",
+   "type": "价格行情",
+   "url": "https://m.sohu.com/a/1117450656_120238851",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "猪价"
+   ],
+   "relevance_score": 8
+  },
   {
    "id": "news_d3e02ab39bb2e87a1262",
    "date": "2026-12-20",
@@ -181,6 +201,25 @@
    ],
    "matched_keywords": [
     "猪价"
+   ],
+   "relevance_score": 8
+  },
+  {
+   "id": "news_14508c469d1cf67c0262",
+   "date": "2026-12-19",
+   "published_at": "2026-12-19T21:51+08:00",
+   "fetched_at": "2026-12-17T03:02+08:00",
+   "title": "《西非华声》 I 多哥:腰果产量超四万吨采购价格为每公斤325西非法郎",
+   "summary": "",
+   "source": "华人头条",
+   "type": "价格行情",
+   "url": "https://www.52hrtt.com/mobileview/news/F1678954724865.html?areaId=125&languageId=1",
+   "company": "",
+   "material_ids": [
+    "CASHEW"
+   ],
+   "matched_keywords": [
+    "腰果"
    ],
    "relevance_score": 8
   },
@@ -1303,25 +1342,6 @@
     "仔猪"
    ],
    "relevance_score": 12
-  },
-  {
-   "id": "news_14508c469d1cf67c0262",
-   "date": "2026-12-16",
-   "published_at": "2026-12-16T07:54+08:00",
-   "fetched_at": "2026-12-17T03:02+08:00",
-   "title": "《西非华声》 I 多哥:腰果产量超四万吨采购价格为每公斤325西非法郎",
-   "summary": "",
-   "source": "华人头条",
-   "type": "价格行情",
-   "url": "https://www.52hrtt.com/mobileview/news/F1678954724865.html?areaId=125&languageId=1",
-   "company": "",
-   "material_ids": [
-    "CASHEW"
-   ],
-   "matched_keywords": [
-    "腰果"
-   ],
-   "relevance_score": 8
   },
   {
    "id": "news_d24e25012ce7d9d0232d",
@@ -3925,25 +3945,6 @@
     "豆油"
    ],
    "relevance_score": 8
-  },
-  {
-   "id": "news_4bee3086b53a7352f36b",
-   "date": "2026-12-07",
-   "published_at": "2026-12-07T17:11+08:00",
-   "fetched_at": "2026-12-07T19:20+08:00",
-   "title": "光大期货1207热点追踪:天冷了,为什么猪价反而越跌越狠?",
-   "summary": "光大期货1207热点追踪:天冷了,为什么猪价反而越跌越狠?",
-   "source": "新浪财经",
-   "type": "价格行情",
-   "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-07/doc-inkchzfi7097609.shtml",
-   "company": "",
-   "material_ids": [
-    "LH"
-   ],
-   "matched_keywords": [
-    "猪价"
-   ],
-   "relevance_score": 12
   }
  ]
 }
