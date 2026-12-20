@@ -1,5 +1,63 @@
 [
  {
+  "id": "news_4ca0361af5a2b1840fff",
+  "date": "2026-12-20",
+  "published_at": "2026-12-20T14:07+08:00",
+  "fetched_at": "2026-12-20T16:37+08:00",
+  "title": "腰果出口收入近 47.6 亿美元,价格上涨 4.4%。",
+  "summary": "",
+  "source": "Vietnam.vn",
+  "type": "价格行情",
+  "url": "https://www.vietnam.vn/zh-cn/xuat-khau-hat-dieu-thu-gan-4-76-ti-usd-gia-tang-4-4",
+  "company": "",
+  "material_ids": [
+   "CASHEW"
+  ],
+  "matched_keywords": [
+   "腰果"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_a7c31e2d08d2f2046c48",
+  "date": "2026-12-20",
+  "published_at": "2026-12-20T11:52+08:00",
+  "fetched_at": "2026-12-20T16:37+08:00",
+  "title": "尼泊尔DDC标准奶每升涨14卢比,原奶收购价涨7卢比",
+  "summary": "",
+  "source": "Dairynews.today",
+  "type": "供需动态",
+  "url": "https://dairynews.today/cn/news/nepal_s_ddc_raises_standard_milk_prices_by_rs14_a_litre_after_rs7_farm_gate_increase_1141473.html",
+  "company": "",
+  "material_ids": [
+   "RAW_MILK"
+  ],
+  "matched_keywords": [
+   "原奶"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_51f346049148ede2067b",
+  "date": "2026-12-20",
+  "published_at": "2026-12-20T08:09+08:00",
+  "fetched_at": "2026-12-20T16:37+08:00",
+  "title": "价格创新低 持仓创新高 生猪怎么走?",
+  "summary": "对于生猪价格底部的确认条件,上述两位分析师均指向同一指标——出栏均重。 “眼下的压力集中在压栏大猪尚未消化完毕、均重居高不下的问题上,当前矛盾已到博弈的最终阶段。”戴鸿绪认为,需重点关注均重见顶回落的信号,只有大体重猪源完成出清,价格底部才算确立。",
+  "source": "期货日报",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/a/202612193959765069.html",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "生猪",
+   "猪价"
+  ],
+  "relevance_score": 12
+ },
+ {
   "id": "news_7562230f61a959d08067",
   "date": "2026-12-20",
   "published_at": "2026-12-20T05:51+08:00",
@@ -171,6 +229,25 @@
    "pta"
   ],
   "relevance_score": 12
+ },
+ {
+  "id": "news_aa9bc9b780936cb130cc",
+  "date": "2026-12-18",
+  "published_at": "2026-12-18T16:00+08:00",
+  "fetched_at": "2026-12-18T07:48+08:00",
+  "title": "行业追踪|农业生猪养殖市场(12月12日-12月18日):猪料比价格环比略有下跌",
+  "summary": "",
+  "source": "同花顺",
+  "type": "价格行情",
+  "url": "https://news.10jqka.com.cn/20261218/c683046213.shtml",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "生猪"
+  ],
+  "relevance_score": 8
  },
  {
   "id": "news_b5b23aef3fc3c9215134",
@@ -517,25 +594,6 @@
    "pta"
   ],
   "relevance_score": 12
- },
- {
-  "id": "news_9c0b25c7b62d8af98a75",
-  "date": "2026-12-18",
-  "published_at": "2026-12-18T05:11+08:00",
-  "fetched_at": "2026-12-18T07:48+08:00",
-  "title": "12月18日猪价:火力全开!猪价“突然”上涨,冬至前“破位”上涨?",
-  "summary": "",
-  "source": "Sohu",
-  "type": "价格行情",
-  "url": "https://m.sohu.com/a/1116242936_120238851",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "猪价"
-  ],
-  "relevance_score": 8
  },
  {
   "id": "news_506bb71e7dddc272bef5",
@@ -9591,62 +9649,5 @@
    "奶价"
   ],
   "relevance_score": 12
- },
- {
-  "id": "news_8a3d32fa9eecc4c46192",
-  "date": "2026-11-20",
-  "published_at": "2026-11-20T16:10+08:00",
-  "fetched_at": "2026-11-23T00:57+08:00",
-  "title": "【收评】棕榈油日内下跌1.40% 机构称棕榈油库存继续攀升 油脂期货偏弱运行",
-  "summary": "",
-  "source": "同花顺",
-  "type": "价格行情",
-  "url": "https://m.10jqka.com.cn/20261120/c682042923.shtml",
-  "company": "",
-  "material_ids": [
-   "P"
-  ],
-  "matched_keywords": [
-   "棕榈油"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_41fdeb0b8f83dd0bac4e",
-  "date": "2026-11-20",
-  "published_at": "2026-11-20T16:10+08:00",
-  "fetched_at": "2026-11-24T08:12+08:00",
-  "title": "【收评】生猪日内上涨1.33% 机构称供应宽松格局未改 生猪期价冲高回落",
-  "summary": "",
-  "source": "同花顺",
-  "type": "价格行情",
-  "url": "https://m.10jqka.com.cn/20261120/c682042922.shtml",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_e421cfbaba6402643567",
-  "date": "2026-11-20",
-  "published_at": "2026-11-20T15:42+08:00",
-  "fetched_at": "2026-11-20T16:57+08:00",
-  "title": "玉米主力合约收跌0.41%",
-  "summary": "21财经11月20日电,盘后期货数据显示,大连商品交易所的玉米主力合约收跌0.41%,收盘报2173.0元/吨,日内资金流入2292.95万元。其他相关指标见下表:",
-  "source": "南方财经网",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611203936094962.html",
-  "company": "",
-  "material_ids": [
-   "C"
-  ],
-  "matched_keywords": [
-   "玉米"
-  ],
-  "relevance_score": 11
  }
 ]

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T07:18+08:00",
+ "updated_at": "2026-12-20T16:37+08:00",
  "refresh_minutes": 30,
  "item_count": 200,
  "source_counts": {
@@ -7,17 +7,18 @@
   "21财经": 1,
   "BT财经": 1,
   "DairyNews.today": 1,
-  "Dairynews.today": 2,
+  "Dairynews.today": 3,
   "IndexBox": 7,
   "Jiemian.com": 1,
   "Lesprom Network": 1,
   "Moomoo": 1,
   "PotatoPro": 1,
   "QQ News": 3,
-  "Sohu": 16,
+  "Sohu": 15,
   "ThePaper.cn": 1,
   "TradingView": 1,
   "VOI.ID": 1,
+  "Vietnam.vn": 1,
   "haijingshe.com": 1,
   "rceo.cn": 1,
   "东吴期货": 2,
@@ -55,13 +56,13 @@
   "弘业期货": 2,
   "手机新浪网": 1,
   "新京报": 1,
-  "新华财经": 3,
+  "新华财经": 2,
   "新浪网": 1,
   "新浪财经": 15,
   "新浪财经_金融信息服务商": 2,
   "旅日侨网": 1,
   "时代周报": 2,
-  "期货日报": 3,
+  "期货日报": 4,
   "正信期货": 1,
   "母婴行业观察": 1,
   "每日经济新闻": 4,
@@ -77,7 +78,7 @@
   "网易新闻客户端": 1,
   "腾讯新闻": 1,
   "蓝鲸新闻": 1,
-  "证券之星": 18,
+  "证券之星": 17,
   "证券时报": 2,
   "证券时报网": 1,
   "财联社": 3,
@@ -85,6 +86,64 @@
   "아시아경제": 1
  },
  "items": [
+  {
+   "id": "news_4ca0361af5a2b1840fff",
+   "date": "2026-12-20",
+   "published_at": "2026-12-20T14:07+08:00",
+   "fetched_at": "2026-12-20T16:37+08:00",
+   "title": "腰果出口收入近 47.6 亿美元,价格上涨 4.4%。",
+   "summary": "",
+   "source": "Vietnam.vn",
+   "type": "价格行情",
+   "url": "https://www.vietnam.vn/zh-cn/xuat-khau-hat-dieu-thu-gan-4-76-ti-usd-gia-tang-4-4",
+   "company": "",
+   "material_ids": [
+    "CASHEW"
+   ],
+   "matched_keywords": [
+    "腰果"
+   ],
+   "relevance_score": 8
+  },
+  {
+   "id": "news_a7c31e2d08d2f2046c48",
+   "date": "2026-12-20",
+   "published_at": "2026-12-20T11:52+08:00",
+   "fetched_at": "2026-12-20T16:37+08:00",
+   "title": "尼泊尔DDC标准奶每升涨14卢比,原奶收购价涨7卢比",
+   "summary": "",
+   "source": "Dairynews.today",
+   "type": "供需动态",
+   "url": "https://dairynews.today/cn/news/nepal_s_ddc_raises_standard_milk_prices_by_rs14_a_litre_after_rs7_farm_gate_increase_1141473.html",
+   "company": "",
+   "material_ids": [
+    "RAW_MILK"
+   ],
+   "matched_keywords": [
+    "原奶"
+   ],
+   "relevance_score": 8
+  },
+  {
+   "id": "news_51f346049148ede2067b",
+   "date": "2026-12-20",
+   "published_at": "2026-12-20T08:09+08:00",
+   "fetched_at": "2026-12-20T16:37+08:00",
+   "title": "价格创新低 持仓创新高 生猪怎么走?",
+   "summary": "对于生猪价格底部的确认条件,上述两位分析师均指向同一指标——出栏均重。 “眼下的压力集中在压栏大猪尚未消化完毕、均重居高不下的问题上,当前矛盾已到博弈的最终阶段。”戴鸿绪认为,需重点关注均重见顶回落的信号,只有大体重猪源完成出清,价格底部才算确立。",
+   "source": "期货日报",
+   "type": "价格行情",
+   "url": "https://finance.eastmoney.com/a/202612193959765069.html",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "生猪",
+    "猪价"
+   ],
+   "relevance_score": 12
+  },
   {
    "id": "news_7562230f61a959d08067",
    "date": "2026-12-20",
@@ -219,6 +278,25 @@
     "pta"
    ],
    "relevance_score": 12
+  },
+  {
+   "id": "news_aa9bc9b780936cb130cc",
+   "date": "2026-12-18",
+   "published_at": "2026-12-18T16:00+08:00",
+   "fetched_at": "2026-12-18T07:48+08:00",
+   "title": "行业追踪|农业生猪养殖市场(12月12日-12月18日):猪料比价格环比略有下跌",
+   "summary": "",
+   "source": "同花顺",
+   "type": "价格行情",
+   "url": "https://news.10jqka.com.cn/20261218/c683046213.shtml",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "生猪"
+   ],
+   "relevance_score": 8
   },
   {
    "id": "news_b5b23aef3fc3c9215134",
@@ -565,25 +643,6 @@
     "pta"
    ],
    "relevance_score": 12
-  },
-  {
-   "id": "news_9c0b25c7b62d8af98a75",
-   "date": "2026-12-18",
-   "published_at": "2026-12-18T05:11+08:00",
-   "fetched_at": "2026-12-18T07:48+08:00",
-   "title": "12月18日猪价:火力全开!猪价“突然”上涨,冬至前“破位”上涨?",
-   "summary": "",
-   "source": "Sohu",
-   "type": "价格行情",
-   "url": "https://m.sohu.com/a/1116242936_120238851",
-   "company": "",
-   "material_ids": [
-    "LH"
-   ],
-   "matched_keywords": [
-    "猪价"
-   ],
-   "relevance_score": 8
   },
   {
    "id": "news_506bb71e7dddc272bef5",
@@ -3875,65 +3934,6 @@
    "source": "Sohu",
    "type": "价格行情",
    "url": "https://m.sohu.com/a/1111495070_122014422",
-   "company": "",
-   "material_ids": [
-    "LH"
-   ],
-   "matched_keywords": [
-    "生猪",
-    "猪价"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_1d1607d3c3332656634f",
-   "date": "2026-12-07",
-   "published_at": "2026-12-07T16:45+08:00",
-   "fetched_at": "2026-12-07T19:20+08:00",
-   "title": "期价逼近前低,股价走势偏强 生猪股期为何分化明显?",
-   "summary": "机构分析指出,生猪期货的疲弱表现主要受到现货价格下跌影响,定价当下过剩现实;而股市则定价未来的猪价反转及相关公司的业绩修复。实质上,生猪期货远月合约表现强于近月也反映了上述预期,尤其是近期生猪现货价格反弹乏力会继续倒逼产能去化,这进一步强化了未来的反转预期。",
-   "source": "新华财经",
-   "type": "价格行情",
-   "url": "https://finance.eastmoney.com/a/202612073948935694.html",
-   "company": "",
-   "material_ids": [
-    "LH"
-   ],
-   "matched_keywords": [
-    "生猪",
-    "猪价"
-   ],
-   "relevance_score": 11
-  },
-  {
-   "id": "news_959c4e87b05ed26c9a5f",
-   "date": "2026-12-07",
-   "published_at": "2026-12-07T16:00+08:00",
-   "fetched_at": "2026-12-10T07:34+08:00",
-   "title": "【现货】12月7日全国生猪现货价格汇总",
-   "summary": "",
-   "source": "同花顺",
-   "type": "价格行情",
-   "url": "https://news.10jqka.com.cn/20261207/c682584972.shtml",
-   "company": "",
-   "material_ids": [
-    "LH"
-   ],
-   "matched_keywords": [
-    "生猪"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_df4086101d4c9fa66953",
-   "date": "2026-12-07",
-   "published_at": "2026-12-07T15:56+08:00",
-   "fetched_at": "2026-12-07T19:20+08:00",
-   "title": "【券商聚焦】兴业证券:生猪价格止涨转弱,鸡苗价格小幅上探_滚动新闻_财经",
-   "summary": "",
-   "source": "证券之星",
-   "type": "价格行情",
-   "url": "https://wap.stockstar.com/detail/IG2026120700021450",
    "company": "",
    "material_ids": [
     "LH"
