@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T16:37+08:00",
+ "updated_at": "2026-12-20T23:06+08:00",
  "refresh_minutes": 30,
  "item_count": 200,
  "source_counts": {
@@ -14,7 +14,7 @@
   "Moomoo": 1,
   "PotatoPro": 1,
   "QQ News": 3,
-  "Sohu": 15,
+  "Sohu": 14,
   "ThePaper.cn": 1,
   "TradingView": 1,
   "VOI.ID": 1,
@@ -37,6 +37,7 @@
   "光大期货": 1,
   "凤凰网": 3,
   "创业邦": 1,
+  "券商中国": 1,
   "华人头条": 1,
   "华声在线": 1,
   "南华期货": 1,
@@ -86,6 +87,26 @@
   "아시아경제": 1
  },
  "items": [
+  {
+   "id": "news_d3e02ab39bb2e87a1262",
+   "date": "2026-12-20",
+   "published_at": "2026-12-20T20:28+08:00",
+   "fetched_at": "2026-12-20T23:06+08:00",
+   "title": "从“中国价格”逐步成为“世界基准”!PTA期货上市20年",
+   "summary": "PTA是精对苯二甲酸的简称,是衣服和饮料瓶的重要基础原料。郑商所数据显示,截至17日收盘,PTA期货20年来累计成交量44.5亿手,成交额125.5万亿元,稳居全球化工期货前列。 产业定价出现范式转换 20年来,PTA期货完成的不只是品种扩容,更是产业定价范式的转换。",
+   "source": "券商中国",
+   "type": "价格行情",
+   "url": "https://finance.eastmoney.com/a/202612203959901536.html",
+   "company": "",
+   "material_ids": [
+    "TA"
+   ],
+   "matched_keywords": [
+    "pta",
+    "精对苯二甲酸"
+   ],
+   "relevance_score": 13
+  },
   {
    "id": "news_4ca0361af5a2b1840fff",
    "date": "2026-12-20",
@@ -3923,26 +3944,6 @@
     "猪价"
    ],
    "relevance_score": 12
-  },
-  {
-   "id": "news_bbd6898282df3f863a04",
-   "date": "2026-12-07",
-   "published_at": "2026-12-07T17:04+08:00",
-   "fetched_at": "2026-12-07T19:20+08:00",
-   "title": "生猪价格环比上涨 11.1%,产业链或迎修复行情",
-   "summary": "",
-   "source": "Sohu",
-   "type": "价格行情",
-   "url": "https://m.sohu.com/a/1111495070_122014422",
-   "company": "",
-   "material_ids": [
-    "LH"
-   ],
-   "matched_keywords": [
-    "生猪",
-    "猪价"
-   ],
-   "relevance_score": 8
   }
  ]
 }

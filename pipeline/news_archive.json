@@ -1,5 +1,25 @@
 [
  {
+  "id": "news_d3e02ab39bb2e87a1262",
+  "date": "2026-12-20",
+  "published_at": "2026-12-20T20:28+08:00",
+  "fetched_at": "2026-12-20T23:06+08:00",
+  "title": "从“中国价格”逐步成为“世界基准”!PTA期货上市20年",
+  "summary": "PTA是精对苯二甲酸的简称,是衣服和饮料瓶的重要基础原料。郑商所数据显示,截至17日收盘,PTA期货20年来累计成交量44.5亿手,成交额125.5万亿元,稳居全球化工期货前列。 产业定价出现范式转换 20年来,PTA期货完成的不只是品种扩容,更是产业定价范式的转换。",
+  "source": "券商中国",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/a/202612203959901536.html",
+  "company": "",
+  "material_ids": [
+   "TA"
+  ],
+  "matched_keywords": [
+   "pta",
+   "精对苯二甲酸"
+  ],
+  "relevance_score": 13
+ },
+ {
   "id": "news_4ca0361af5a2b1840fff",
   "date": "2026-12-20",
   "published_at": "2026-12-20T14:07+08:00",
@@ -9627,26 +9647,6 @@
   ],
   "matched_keywords": [
    "生猪"
-  ],
-  "relevance_score": 12
- },
- {
-  "id": "news_7a2e502aeeaddd1366d9",
-  "date": "2026-11-20",
-  "published_at": "2026-11-20T16:30+08:00",
-  "fetched_at": "2026-11-20T16:57+08:00",
-  "title": "原奶价格反转 畜牧业与乳业的“价格谈判”僵住了",
-  "summary": "在受访牧场看来,奶业下行周期里,乳企并没有做到完全托底,部分卖不掉的原奶只得以低价散奶的方式出售,河北、宁夏散奶价格一度低于1.4元/公斤;而奶价上涨后,“奶企又没有完全跟上市场价格的节奏”。但对于乳企而言,市场奶业消费尚未恢复,压低原奶成本也意味着更小的经营压力。",
-  "source": "第一财经",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611203936132779.html",
-  "company": "",
-  "material_ids": [
-   "RAW_MILK"
-  ],
-  "matched_keywords": [
-   "原奶",
-   "奶价"
   ],
   "relevance_score": 12
  }
