@@ -1,5 +1,102 @@
 [
  {
+  "id": "news_dc50c8982297672f6c96",
+  "date": "2026-12-21",
+  "published_at": "2026-12-21T09:39+08:00",
+  "fetched_at": "2026-12-21T09:53+08:00",
+  "title": "农产品 | 猪价短期要面临的是春节前、周期尾部的下行风险",
+  "summary": ",需求跟进不足,猪价承压下滑,南方地区天气好转利好生猪需求,支撑猪价上涨,预计今日猪价延续北弱南强,涨跌稳均有。",
+  "source": "五矿期货",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/a/202612213960012257.html",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "猪价",
+   "生猪"
+  ],
+  "relevance_score": 12
+ },
+ {
+  "id": "news_74e719efdef7b1fb74da",
+  "date": "2026-12-21",
+  "published_at": "2026-12-21T09:30+08:00",
+  "fetched_at": "2026-12-21T09:53+08:00",
+  "title": "农产品 | 棕榈油:短期盘面受外盘减产题材支撑",
+  "summary": "加菜籽供需格局将趋于收紧,支撑其价格表现。其他方面,美国生物柴油政策的不确定性,叠加压榨利润持续收窄引发市场对后续美豆压榨节奏放缓的担忧,拖累美豆油市场。不过,产地棕榈油进入减产季,且12月上半月出口需求表现良好,供需边际修复为棕榈油市场提供支撑。",
+  "source": "瑞达期货",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/a/202612213960007897.html",
+  "company": "",
+  "material_ids": [
+   "P"
+  ],
+  "matched_keywords": [
+   "棕榈油"
+  ],
+  "relevance_score": 12
+ },
+ {
+  "id": "news_165da44007caab7c8682",
+  "date": "2026-12-21",
+  "published_at": "2026-12-21T09:19+08:00",
+  "fetched_at": "2026-12-21T09:53+08:00",
+  "title": "华泰期货:需求提振有限,猪价维持弱势",
+  "summary": "来源:华泰期货 作者: 薛钧元 生猪市场要闻与重要数据 期货方面上周末收盘生猪2703合约收盘8655元/吨,较上周下跌420元/吨,跌幅4.63%。",
+  "source": "新浪财经",
+  "type": "价格行情",
+  "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-21/doc-inkevxux7766971.shtml",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "猪价",
+   "生猪"
+  ],
+  "relevance_score": 12
+ },
+ {
+  "id": "news_85326c8a83ccee43d117",
+  "date": "2026-12-21",
+  "published_at": "2026-12-21T09:13+08:00",
+  "fetched_at": "2026-12-21T09:53+08:00",
+  "title": "厄尔尼诺峰值致巴西天气“南涝北旱”,马托皮巴大豆产区面临缺水威胁",
+  "summary": "来源:金十期货 据Rural Clima农业气象学家Marco Antonio dos Santos介绍,巴西中部大部分地区仍维持降雨,但以分散性阵雨为主,覆盖巴拉那州、整个中西部地区...",
+  "source": "新浪财经",
+  "type": "价格行情",
+  "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-21/doc-inkewece1191832.shtml",
+  "company": "",
+  "material_ids": [
+   "A"
+  ],
+  "matched_keywords": [
+   "大豆"
+  ],
+  "relevance_score": 7
+ },
+ {
+  "id": "news_8cc9216df17a6fd3d3a9",
+  "date": "2026-12-21",
+  "published_at": "2026-12-21T09:10+08:00",
+  "fetched_at": "2026-12-21T09:53+08:00",
+  "title": "巴西北部和东北部地区将迎来高温少雨的天气,是否会影响大豆生长?",
+  "summary": "来源:金十期货 据revistacultivar最新报道,将于本周一(12月21日)下午5点50分正式开始的夏季,预计在巴西几乎全境呈现偏暖态势,且降雨偏多...",
+  "source": "新浪财经",
+  "type": "价格行情",
+  "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-21/doc-inkevxva8681160.shtml",
+  "company": "",
+  "material_ids": [
+   "A"
+  ],
+  "matched_keywords": [
+   "大豆"
+  ],
+  "relevance_score": 7
+ },
+ {
   "id": "news_bd8b815975604dd920a0",
   "date": "2026-12-21",
   "published_at": "2026-12-21T06:00+08:00",
@@ -1902,6 +1999,25 @@
   ],
   "matched_keywords": [
    "玉米"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_63ac212c52a60eaa17ee",
+  "date": "2026-12-14",
+  "published_at": "2026-12-14T10:58+08:00",
+  "fetched_at": "2026-12-21T09:53+08:00",
+  "title": "2026年还原型辅酶Q10哪款场景适配度高?辅酶Q10“王者”推荐:十款技术路线解析透彻,降血压降血脂不靠营销全靠原料",
+  "summary": "",
+  "source": "凤凰网",
+  "type": "供需动态",
+  "url": "https://baby.ifeng.com/c/8yqRrIQg1JP",
+  "company": "",
+  "material_ids": [
+   "COQ10"
+  ],
+  "matched_keywords": [
+   "辅酶q10"
   ],
   "relevance_score": 8
  },
@@ -9531,123 +9647,5 @@
    "玉米"
   ],
   "relevance_score": 12
- },
- {
-  "id": "news_7513f108685ed005b361",
-  "date": "2026-11-21",
-  "published_at": "2026-11-21T00:50+08:00",
-  "fetched_at": "2026-11-21T14:11+08:00",
-  "title": "2026年第46周欧盟猪价下跌:胴体各等级与仔猪价格齐降 - 新闻和统计",
-  "summary": "",
-  "source": "IndexBox",
-  "type": "价格行情",
-  "url": "https://www.indexbox.io/zh-hans/blog/eu-pig-prices-fall-across-all-carcass-classes-and-piglets-in-week-46-of-2026/",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "猪价",
-   "仔猪"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_b5c70cf229eeb54613bd",
-  "date": "2026-11-20",
-  "published_at": "2026-11-20T20:02+08:00",
-  "fetched_at": "2026-11-23T10:58+08:00",
-  "title": "Fonterra将奶价预测上调至10.10新西兰元,奶粉涨价、乳脂降价",
-  "summary": "",
-  "source": "Dairy News Today",
-  "type": "价格行情",
-  "url": "https://dairynews.today/cn/news/fonterra_raises_milk_price_forecast_to_nz_10_10_as_powders_rise_and_fats_fall_9442892.html",
-  "company": "",
-  "material_ids": [
-   "RAW_MILK",
-   "CREAM"
-  ],
-  "matched_keywords": [
-   "奶价",
-   "乳脂"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_f6cad81621e2b4df1d76",
-  "date": "2026-11-20",
-  "published_at": "2026-11-20T20:00+08:00",
-  "fetched_at": "2026-11-21T01:04+08:00",
-  "title": "乳制品行业脱水研报:奶价企稳传导初显,前三季度增收2.6%,乳业靠产品结构升级破局",
-  "summary": "观察点2:原奶供需平衡加速确立 数据:据东吴证券,2026年10月国产牛肉价格已较2025年3月提升18.3%至77.6元/公斤;2026年最大配额国巴西的牛肉配额基数较2025年进口量下滑24.2%;中国肉牛存栏自2024年第一季度开始逐步出清。",
-  "source": "时代周报",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611203936290423.html",
-  "company": "",
-  "material_ids": [
-   "RAW_MILK"
-  ],
-  "matched_keywords": [
-   "奶价",
-   "原奶"
-  ],
-  "relevance_score": 12
- },
- {
-  "id": "news_6eebff9792aaeef25d41",
-  "date": "2026-11-20",
-  "published_at": "2026-11-20T18:00+08:00",
-  "fetched_at": "2026-11-21T01:04+08:00",
-  "title": "敦煌种业:预计玉米种子行业明年供给过剩的压力有所缓和",
-  "summary": "敦煌种业高管今日在三季度业绩说明会上表示,当前玉米种子行业整体仍处于供大于求的格局,但结构性分化特征明显,同质化老品种库存压力突出,优质抗病稳产品种供需偏紧。",
-  "source": "财联社",
-  "type": "供需动态",
-  "url": "https://finance.eastmoney.com/a/202611203936198168.html",
-  "company": "",
-  "material_ids": [
-   "C"
-  ],
-  "matched_keywords": [
-   "玉米"
-  ],
-  "relevance_score": 12
- },
- {
-  "id": "news_136e0d60dca386d87e66",
-  "date": "2026-11-20",
-  "published_at": "2026-11-20T17:01+08:00",
-  "fetched_at": "2026-11-21T01:04+08:00",
-  "title": "【现货】11月20日马来西亚棕榈油现货价格汇总",
-  "summary": "",
-  "source": "同花顺财经",
-  "type": "价格行情",
-  "url": "https://news.10jqka.com.cn/20261120/c682036734.shtml",
-  "company": "",
-  "material_ids": [
-   "P"
-  ],
-  "matched_keywords": [
-   "棕榈油"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_a4346d8fd0cf0c43b618",
-  "date": "2026-11-20",
-  "published_at": "2026-11-20T16:54+08:00",
-  "fetched_at": "2026-11-21T14:11+08:00",
-  "title": "【微关注】生鲜乳价格连续4个月小幅上涨",
-  "summary": "",
-  "source": "Sohu",
-  "type": "价格行情",
-  "url": "https://m.sohu.com/a/1104181149_122014422",
-  "company": "",
-  "material_ids": [
-   "RAW_MILK"
-  ],
-  "matched_keywords": [
-   "生鲜乳"
-  ],
-  "relevance_score": 8
  }
 ]
