@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T09:13+08:00",
+ "updated_at": "2026-12-22T15:49+08:00",
  "refresh_minutes": 30,
  "item_count": 200,
  "source_counts": {
@@ -23,6 +23,7 @@
   "rceo.cn": 1,
   "东吴期货": 2,
   "东方财富Choice数据": 1,
+  "东方财富研究中心": 1,
   "东方财富网": 4,
   "中华网": 5,
   "中国经营报": 1,
@@ -34,7 +35,6 @@
   "人民网": 1,
   "光大期货": 2,
   "凤凰网": 3,
-  "创业邦": 1,
   "券商中国": 1,
   "华人头条": 1,
   "华声在线": 1,
@@ -45,7 +45,7 @@
   "同花顺": 6,
   "同花顺财经": 9,
   "国信期货": 1,
-  "国家粮食和物资储备局": 4,
+  "国家粮食和物资储备局": 6,
   "国际金融报": 1,
   "大河财立方": 1,
   "央视新闻客户端": 1,
@@ -60,14 +60,14 @@
   "新京报": 1,
   "新华财经": 2,
   "新浪网": 1,
-  "新浪财经": 18,
+  "新浪财经": 20,
   "新浪财经_金融信息服务商": 1,
   "旅日侨网": 1,
   "时代周报": 2,
   "期货日报": 3,
   "正信期货": 1,
   "母婴行业观察": 1,
-  "每日经济新闻": 5,
+  "每日经济新闻": 4,
   "永安期货": 1,
   "海报新闻": 2,
   "深圳商报·读创": 1,
@@ -79,8 +79,7 @@
   "第一财经": 6,
   "经济日报": 3,
   "网易新闻客户端": 1,
-  "腾讯新闻": 1,
-  "证券之星": 17,
+  "证券之星": 15,
   "证券时报": 1,
   "证券时报网": 1,
   "财联社": 4,
@@ -88,6 +87,103 @@
   "아시아경제": 1
  },
  "items": [
+  {
+   "id": "news_4c53a6a7ef1ebd78199c",
+   "date": "2026-12-22",
+   "published_at": "2026-12-22T14:56+08:00",
+   "fetched_at": "2026-12-22T15:49+08:00",
+   "title": "国家统计局:持续做好主要畜禽及生猪大县调查 完善农产品价格调查",
+   "summary": "要扎实开展农业农村统计调查,加强粮食统计,持续做好主要畜禽及生猪大县调查,完善农产品价格调查。要不断优化乡村振兴统计监测指标体系,强化对农民收入、就业等情况的统计监测,推进乡村振兴重点帮扶县农村住户监测。",
+   "source": "财联社",
+   "type": "价格行情",
+   "url": "https://finance.eastmoney.com/a/202612223961214335.html",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "生猪"
+   ],
+   "relevance_score": 12
+  },
+  {
+   "id": "news_bdda3e1dc21114ba3502",
+   "date": "2026-12-22",
+   "published_at": "2026-12-22T14:41+08:00",
+   "fetched_at": "2026-12-22T15:49+08:00",
+   "title": "光大期货1222热点追踪:豆粕刷新近两月高点,南美天气市真来了吗?",
+   "summary": "周二豆粕主力日内涨超1%、刷新近两个月高点,隔夜市场外盘美豆价涨量增、逼近1300美分关口。本轮行情聚焦海外天气市:巴西主要产区出现高温天气...",
+   "source": "新浪财经",
+   "type": "价格行情",
+   "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-22/doc-inkeytry0999097.shtml",
+   "company": "",
+   "material_ids": [
+    "M"
+   ],
+   "matched_keywords": [
+    "豆粕"
+   ],
+   "relevance_score": 12
+  },
+  {
+   "id": "news_26a390e3c96df15ee0c7",
+   "date": "2026-12-22",
+   "published_at": "2026-12-22T10:37+08:00",
+   "fetched_at": "2026-12-22T15:49+08:00",
+   "title": "预计12月底油厂豆粕库存在115万吨左右",
+   "summary": "下游养殖行业仍处于亏损区间,饲料厂维持刚需采购,预计近期豆粕库存延续缓慢上升趋势,12月底或小幅上升至115万吨左右,同比基本持平。",
+   "source": "国家粮食和物资储备局",
+   "type": "供需动态",
+   "url": "https://finance.eastmoney.com/a/202612223961121135.html",
+   "company": "",
+   "material_ids": [
+    "M"
+   ],
+   "matched_keywords": [
+    "豆粕"
+   ],
+   "relevance_score": 12
+  },
+  {
+   "id": "news_b8f1b5e3c7f9a198c781",
+   "date": "2026-12-22",
+   "published_at": "2026-12-22T10:24+08:00",
+   "fetched_at": "2026-12-22T15:49+08:00",
+   "title": "热点 | 天气题材发酵 豆粕创阶段新高",
+   "summary": "国内方面,蛋白粕震荡走强,跟随进口成本上涨。豆粕现货市场跟随上涨,库存攀升,未执行合同下降,终端谨慎采购,均反映现货市场偏弱。现货挺价为主,下游谨慎采购。后市关注南美天气、进口成本和库存去库持续性。 国泰君安期货研报显示,巴西天气市初露端倪,期价偏强。",
+   "source": "东方财富研究中心",
+   "type": "价格行情",
+   "url": "https://finance.eastmoney.com/a/202612223961116523.html",
+   "company": "",
+   "material_ids": [
+    "M"
+   ],
+   "matched_keywords": [
+    "豆粕"
+   ],
+   "relevance_score": 11
+  },
+  {
+   "id": "news_0af4aa5982534672b996",
+   "date": "2026-12-22",
+   "published_at": "2026-12-22T10:14+08:00",
+   "fetched_at": "2026-12-22T15:49+08:00",
+   "title": "上周国内大豆商业库存下降 豆粕略微上升",
+   "summary": "监测显示,12月18日,全国主要油厂进口大豆库存857万吨,周环比下降23万吨,月环比上升59万吨,同比上升238万吨,较过去三年均值上升228万吨;豆粕库存113万吨,周环比上升1万吨,月环比下降1万吨,同比基本持平,较过去三年同期均值上升21万吨。",
+   "source": "国家粮食和物资储备局",
+   "type": "供需动态",
+   "url": "https://finance.eastmoney.com/a/202612223961110816.html",
+   "company": "",
+   "material_ids": [
+    "M",
+    "A"
+   ],
+   "matched_keywords": [
+    "豆粕",
+    "大豆"
+   ],
+   "relevance_score": 12
+  },
   {
    "id": "news_a7f02102a5c7c6f0fa3c",
    "date": "2026-12-22",
@@ -165,6 +261,25 @@
     "棕榈油"
    ],
    "relevance_score": 12
+  },
+  {
+   "id": "news_f8a777fcd0609f95e8f9",
+   "date": "2026-12-21",
+   "published_at": "2026-12-21T20:11+08:00",
+   "fetched_at": "2026-12-21T16:34+08:00",
+   "title": "涤纶短纤:被动减产下的利润困局",
+   "summary": "",
+   "source": "新浪财经",
+   "type": "供需动态",
+   "url": "https://finance.sina.cn/futuremarket/qsyw/2026-12-21/detail-inkeweav7730912.d.html",
+   "company": "",
+   "material_ids": [
+    "PF"
+   ],
+   "matched_keywords": [
+    "涤纶短纤"
+   ],
+   "relevance_score": 8
   },
   {
    "id": "news_3606ee3cb910189730d8",
@@ -3829,121 +3944,6 @@
    ],
    "matched_keywords": [
     "玉米"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_e0c291e8f594d6fa8c79",
-   "date": "2026-12-09",
-   "published_at": "2026-12-09T10:04+08:00",
-   "fetched_at": "2026-12-10T07:11+08:00",
-   "title": "鱼油价格持续飙升,山姆MM鱼油单瓶涨了100元,多品类限购_蓝鲸财经_媒体广场_财经",
-   "summary": "",
-   "source": "证券之星",
-   "type": "价格行情",
-   "url": "https://wap.stockstar.com/detail/IG2026120900011372",
-   "company": "",
-   "material_ids": [
-    "FISHOIL"
-   ],
-   "matched_keywords": [
-    "鱼油"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_3e3908b2d6d966562231",
-   "date": "2026-12-09",
-   "published_at": "2026-12-09T07:56+08:00",
-   "fetched_at": "2026-12-10T19:26+08:00",
-   "title": "山姆MM鱼油涨价近八成 原料成本压力正传导至消费者",
-   "summary": "",
-   "source": "财联社",
-   "type": "价格行情",
-   "url": "https://www.cls.cn/detail/2558768",
-   "company": "",
-   "material_ids": [
-    "FISHOIL"
-   ],
-   "matched_keywords": [
-    "鱼油"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_50c239650cec03b8bf47",
-   "date": "2026-12-09",
-   "published_at": "2026-12-09T05:51+08:00",
-   "fetched_at": "2026-12-09T07:16+08:00",
-   "title": "CBOT农产品期货主力合约收盘多数上涨,大豆期货涨0.78%",
-   "summary": "当地时间12月8日,芝加哥期货交易所(CBOT)农产品期货主力合约收盘多数上涨,大豆期货涨0.78%报1264.50美分/蒲式耳,玉米期货跌1.04%报453.50美分/蒲式耳,小麦期货涨0.17%报580.75美分/蒲式耳。",
-   "source": "每日经济新闻",
-   "type": "价格行情",
-   "url": "https://finance.eastmoney.com/a/202612093950479053.html",
-   "company": "",
-   "material_ids": [
-    "A"
-   ],
-   "matched_keywords": [
-    "大豆"
-   ],
-   "relevance_score": 12
-  },
-  {
-   "id": "news_58488924f20b37ae02f7",
-   "date": "2026-12-09",
-   "published_at": "2026-12-09T04:50+08:00",
-   "fetched_at": "2026-12-10T07:34+08:00",
-   "title": "12月9日猪价:跌猛了!猪价“失控”下跌,发生了啥?",
-   "summary": "",
-   "source": "腾讯新闻",
-   "type": "价格行情",
-   "url": "https://news.qq.com/rain/a/20261208A0DZL000",
-   "company": "",
-   "material_ids": [
-    "LH"
-   ],
-   "matched_keywords": [
-    "猪价"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_ec7896e8f7b3cdb6af81",
-   "date": "2026-12-09",
-   "published_at": "2026-12-09T03:52+08:00",
-   "fetched_at": "2026-12-09T15:49+08:00",
-   "title": "生猪价格旬度出现回升,养殖端出栏节奏加快调整",
-   "summary": "",
-   "source": "创业邦",
-   "type": "价格行情",
-   "url": "https://m.cyzone.cn/article/856592.html",
-   "company": "",
-   "material_ids": [
-    "LH"
-   ],
-   "matched_keywords": [
-    "生猪",
-    "猪价"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_4c4faead7797e7ed62fe",
-   "date": "2026-12-09",
-   "published_at": "2026-12-09T02:45+08:00",
-   "fetched_at": "2026-12-09T04:40+08:00",
-   "title": "多空辩论更新:新五丰1.89亿种猪场投资与套保额度提至1亿,猪价下行分歧未改",
-   "summary": "",
-   "source": "证券之星",
-   "type": "价格行情",
-   "url": "https://stock.stockstar.com/RB2026120900001459.shtml",
-   "company": "",
-   "material_ids": [
-    "LH"
-   ],
-   "matched_keywords": [
-    "猪价"
    ],
    "relevance_score": 8
   }

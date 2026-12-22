@@ -1,5 +1,102 @@
 [
  {
+  "id": "news_4c53a6a7ef1ebd78199c",
+  "date": "2026-12-22",
+  "published_at": "2026-12-22T14:56+08:00",
+  "fetched_at": "2026-12-22T15:49+08:00",
+  "title": "国家统计局:持续做好主要畜禽及生猪大县调查 完善农产品价格调查",
+  "summary": "要扎实开展农业农村统计调查,加强粮食统计,持续做好主要畜禽及生猪大县调查,完善农产品价格调查。要不断优化乡村振兴统计监测指标体系,强化对农民收入、就业等情况的统计监测,推进乡村振兴重点帮扶县农村住户监测。",
+  "source": "财联社",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/a/202612223961214335.html",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "生猪"
+  ],
+  "relevance_score": 12
+ },
+ {
+  "id": "news_bdda3e1dc21114ba3502",
+  "date": "2026-12-22",
+  "published_at": "2026-12-22T14:41+08:00",
+  "fetched_at": "2026-12-22T15:49+08:00",
+  "title": "光大期货1222热点追踪:豆粕刷新近两月高点,南美天气市真来了吗?",
+  "summary": "周二豆粕主力日内涨超1%、刷新近两个月高点,隔夜市场外盘美豆价涨量增、逼近1300美分关口。本轮行情聚焦海外天气市:巴西主要产区出现高温天气...",
+  "source": "新浪财经",
+  "type": "价格行情",
+  "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-22/doc-inkeytry0999097.shtml",
+  "company": "",
+  "material_ids": [
+   "M"
+  ],
+  "matched_keywords": [
+   "豆粕"
+  ],
+  "relevance_score": 12
+ },
+ {
+  "id": "news_26a390e3c96df15ee0c7",
+  "date": "2026-12-22",
+  "published_at": "2026-12-22T10:37+08:00",
+  "fetched_at": "2026-12-22T15:49+08:00",
+  "title": "预计12月底油厂豆粕库存在115万吨左右",
+  "summary": "下游养殖行业仍处于亏损区间,饲料厂维持刚需采购,预计近期豆粕库存延续缓慢上升趋势,12月底或小幅上升至115万吨左右,同比基本持平。",
+  "source": "国家粮食和物资储备局",
+  "type": "供需动态",
+  "url": "https://finance.eastmoney.com/a/202612223961121135.html",
+  "company": "",
+  "material_ids": [
+   "M"
+  ],
+  "matched_keywords": [
+   "豆粕"
+  ],
+  "relevance_score": 12
+ },
+ {
+  "id": "news_b8f1b5e3c7f9a198c781",
+  "date": "2026-12-22",
+  "published_at": "2026-12-22T10:24+08:00",
+  "fetched_at": "2026-12-22T15:49+08:00",
+  "title": "热点 | 天气题材发酵 豆粕创阶段新高",
+  "summary": "国内方面,蛋白粕震荡走强,跟随进口成本上涨。豆粕现货市场跟随上涨,库存攀升,未执行合同下降,终端谨慎采购,均反映现货市场偏弱。现货挺价为主,下游谨慎采购。后市关注南美天气、进口成本和库存去库持续性。 国泰君安期货研报显示,巴西天气市初露端倪,期价偏强。",
+  "source": "东方财富研究中心",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/a/202612223961116523.html",
+  "company": "",
+  "material_ids": [
+   "M"
+  ],
+  "matched_keywords": [
+   "豆粕"
+  ],
+  "relevance_score": 11
+ },
+ {
+  "id": "news_0af4aa5982534672b996",
+  "date": "2026-12-22",
+  "published_at": "2026-12-22T10:14+08:00",
+  "fetched_at": "2026-12-22T15:49+08:00",
+  "title": "上周国内大豆商业库存下降 豆粕略微上升",
+  "summary": "监测显示,12月18日,全国主要油厂进口大豆库存857万吨,周环比下降23万吨,月环比上升59万吨,同比上升238万吨,较过去三年均值上升228万吨;豆粕库存113万吨,周环比上升1万吨,月环比下降1万吨,同比基本持平,较过去三年同期均值上升21万吨。",
+  "source": "国家粮食和物资储备局",
+  "type": "供需动态",
+  "url": "https://finance.eastmoney.com/a/202612223961110816.html",
+  "company": "",
+  "material_ids": [
+   "M",
+   "A"
+  ],
+  "matched_keywords": [
+   "豆粕",
+   "大豆"
+  ],
+  "relevance_score": 12
+ },
+ {
   "id": "news_a7f02102a5c7c6f0fa3c",
   "date": "2026-12-22",
   "published_at": "2026-12-22T09:11+08:00",
@@ -76,6 +173,25 @@
    "棕榈油"
   ],
   "relevance_score": 12
+ },
+ {
+  "id": "news_f8a777fcd0609f95e8f9",
+  "date": "2026-12-21",
+  "published_at": "2026-12-21T20:11+08:00",
+  "fetched_at": "2026-12-21T16:34+08:00",
+  "title": "涤纶短纤:被动减产下的利润困局",
+  "summary": "",
+  "source": "新浪财经",
+  "type": "供需动态",
+  "url": "https://finance.sina.cn/futuremarket/qsyw/2026-12-21/detail-inkeweav7730912.d.html",
+  "company": "",
+  "material_ids": [
+   "PF"
+  ],
+  "matched_keywords": [
+   "涤纶短纤"
+  ],
+  "relevance_score": 8
  },
  {
   "id": "news_3606ee3cb910189730d8",
@@ -191,25 +307,6 @@
   ],
   "matched_keywords": [
    "生猪"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_265026e7c6090e07e435",
-  "date": "2026-12-21",
-  "published_at": "2026-12-21T13:24+08:00",
-  "fetched_at": "2026-12-21T16:34+08:00",
-  "title": "涤纶短纤:被动减产下的利润困局_期市动态",
-  "summary": "",
-  "source": "中金在线",
-  "type": "供需动态",
-  "url": "http://futures.cnfol.com/qishidongtai/20261221/32450974.shtml",
-  "company": "",
-  "material_ids": [
-   "PF"
-  ],
-  "matched_keywords": [
-   "涤纶短纤"
   ],
   "relevance_score": 8
  },
@@ -9553,103 +9650,5 @@
    "浆价"
   ],
   "relevance_score": 8
- },
- {
-  "id": "news_6d1482d3fc8bc9227493",
-  "date": "2026-11-23",
-  "published_at": "2026-11-23T13:37+08:00",
-  "fetched_at": "2026-11-28T02:22+08:00",
-  "title": "2026年11月23日大豆豆油价格:原粮_僵持_,油脂_塌方_",
-  "summary": "",
-  "source": "腾讯新闻",
-  "type": "价格行情",
-  "url": "https://news.qq.com/rain/a/20261123A087ME00",
-  "company": "",
-  "material_ids": [
-   "A",
-   "Y"
-  ],
-  "matched_keywords": [
-   "大豆",
-   "豆油"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_05d8207b516f8d407c96",
-  "date": "2026-11-23",
-  "published_at": "2026-11-23T11:45+08:00",
-  "fetched_at": "2026-11-23T20:13+08:00",
-  "title": "【现货】11月23日马来西亚棕榈油现货价格汇总",
-  "summary": "",
-  "source": "同花顺",
-  "type": "价格行情",
-  "url": "https://news.10jqka.com.cn/20261123/c682092347.shtml",
-  "company": "",
-  "material_ids": [
-   "P"
-  ],
-  "matched_keywords": [
-   "棕榈油"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_74370991a29156ebf015",
-  "date": "2026-11-23",
-  "published_at": "2026-11-23T11:41+08:00",
-  "fetched_at": "2026-11-23T20:13+08:00",
-  "title": "期货午评:合成橡胶暴跌近6%!苹果逆势狂飙近6% 生猪红枣齐涨",
-  "summary": "",
-  "source": "同花顺",
-  "type": "价格行情",
-  "url": "https://m.10jqka.com.cn/20261123/c682092299.shtml",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_990421bec035cc5a7950",
-  "date": "2026-11-23",
-  "published_at": "2026-11-23T10:35+08:00",
-  "fetched_at": "2026-11-25T03:37+08:00",
-  "title": "生意社2026年11月23日涤纶短纤趋势分析:震荡",
-  "summary": "",
-  "source": "新浪财经",
-  "type": "价格行情",
-  "url": "https://finance.sina.com.cn/money/future/nyzx/2026-11-23/doc-inizsuwn0682001.shtml",
-  "company": "",
-  "material_ids": [
-   "PF"
-  ],
-  "matched_keywords": [
-   "涤纶短纤"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_b747ca214eebd62f692e",
-  "date": "2026-11-23",
-  "published_at": "2026-11-23T09:03+08:00",
-  "fetched_at": "2026-11-23T10:58+08:00",
-  "title": "农产品 | 短期供应减量再次助涨猪价 现货市场或延续震荡偏强",
-  "summary": "生猪: 昨日涌益监测全国生猪出栏均价9.56元/公斤周末涨2毛1,河南 my 标猪出栏价格为9.95元/公斤,广东 ws 出栏牌价10.6元/公斤,西南主流成交价在9-9.6元/公斤,最低交割品9200元/吨。",
-  "source": "创元期货",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611233937052548.html",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "猪价",
-   "生猪"
-  ],
-  "relevance_score": 12
  }
 ]
