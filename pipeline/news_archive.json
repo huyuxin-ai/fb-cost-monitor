@@ -1,20 +1,60 @@
 [
  {
-  "id": "news_984ba382352350739eb2",
+  "id": "news_a7f02102a5c7c6f0fa3c",
   "date": "2026-12-22",
-  "published_at": "2026-12-22T00:19+08:00",
-  "fetched_at": "2026-12-22T02:02+08:00",
-  "title": "大猪积压、腌腊不及预期!1月集中出栏,猪价还要承压?",
-  "summary": "",
-  "source": "搜狐网",
+  "published_at": "2026-12-22T09:11+08:00",
+  "fetched_at": "2026-12-22T09:13+08:00",
+  "title": "农产品 | 猪价震荡磨底 短期难以构成反转的条件",
+  "summary": "江西市场生猪主流成交价格10.59元/公斤,与20日相比上涨0.57元/公斤。整体来看,生猪主力2703合约跌至26年3月前期低点,主连合约期价创新低,猪价震荡磨底,短期难以构成反转的条件,现货猪价上涨关注生猪期价能否持续跟涨。",
+  "source": "光大期货",
   "type": "价格行情",
-  "url": "https://m.sohu.com/a/1117944038_122014422",
+  "url": "https://finance.eastmoney.com/a/202612223960998539.html",
   "company": "",
   "material_ids": [
    "LH"
   ],
   "matched_keywords": [
+   "猪价",
+   "生猪"
+  ],
+  "relevance_score": 12
+ },
+ {
+  "id": "news_fa6e3b05d9b765380e52",
+  "date": "2026-12-22",
+  "published_at": "2026-12-22T08:32+08:00",
+  "fetched_at": "2026-12-22T09:13+08:00",
+  "title": "【2027年报】生猪:供应宽松压制,猪价重心偏低",
+  "summary": "",
+  "source": "搜狐网",
+  "type": "供需动态",
+  "url": "https://m.sohu.com/a/1118053802_122014422",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "生猪",
    "猪价"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_5fb506b4d7e29a779ef3",
+  "date": "2026-12-22",
+  "published_at": "2026-12-22T07:00+08:00",
+  "fetched_at": "2026-12-22T09:13+08:00",
+  "title": "种植园股或因2027年棕榈油价格上涨而走高,但监管风险隐现",
+  "summary": "",
+  "source": "The Business Times",
+  "type": "价格行情",
+  "url": "https://www.businesstimes.com.sg/zh-hans/companies-markets/energy-commodities/plantation-stocks-could-rise-higher-palm-oil-prices-2027-regulatory-risks-loom",
+  "company": "",
+  "material_ids": [
+   "P"
+  ],
+  "matched_keywords": [
+   "棕榈油"
   ],
   "relevance_score": 8
  },
@@ -319,6 +359,25 @@
   "source": "搜狐网",
   "type": "价格行情",
   "url": "https://m.sohu.com/a/1117450656_120238851",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "猪价"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_4a1e7e4798c046bb207c",
+  "date": "2026-12-21",
+  "published_at": "2026-12-21T05:00+08:00",
+  "fetched_at": "2026-12-22T09:13+08:00",
+  "title": "12月21日猪价:跌跌不休!猪价下跌“跌猛了”,12月“跌绿”到月底?",
+  "summary": "",
+  "source": "QQ News",
+  "type": "价格行情",
+  "url": "https://news.qq.com/rain/a/20261220A0DMZL00",
   "company": "",
   "material_ids": [
    "LH"
@@ -9592,62 +9651,5 @@
    "生猪"
   ],
   "relevance_score": 12
- },
- {
-  "id": "news_7d316c72182371330de7",
-  "date": "2026-11-23",
-  "published_at": "2026-11-23T08:55+08:00",
-  "fetched_at": "2026-11-23T10:58+08:00",
-  "title": "农产品 | 豆类:美豆粕出口旺盛美豆震荡收涨",
-  "summary": "豆类 美豆粕出口旺盛美豆震荡收涨 周五CBOT大豆期货收盘上涨,基准合约收高1.1%,追随邻池豆粕市场的涨势。美国农业部周五美国农业部报告显示向西班牙出口美国豆粕。欧盟新的森林砍伐法规预计于12月底生效,市场认为相关规定可能促使欧洲买家将部分豆粕采购转向美国供应。",
-  "source": "国信期货",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611233937049677.html",
-  "company": "",
-  "material_ids": [
-   "M"
-  ],
-  "matched_keywords": [
-   "豆粕"
-  ],
-  "relevance_score": 12
- },
- {
-  "id": "news_90bc2cd3e245fe341a07",
-  "date": "2026-11-23",
-  "published_at": "2026-11-23T06:04+08:00",
-  "fetched_at": "2026-11-23T06:23+08:00",
-  "title": "11月23日猪价:摧枯拉朽!猪价上涨“涨猛了”,后劲不足?",
-  "summary": "",
-  "source": "Sohu",
-  "type": "价格行情",
-  "url": "https://m.sohu.com/a/1104916300_120238851",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "猪价"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_800ef7273d27e8b84adc",
-  "date": "2026-11-23",
-  "published_at": "2026-11-23T00:00+08:00",
-  "fetched_at": "2026-11-23T20:13+08:00",
-  "title": "猪价回暖势头进一步延续,但上涨有顶,理性看待",
-  "summary": "",
-  "source": "新浪财经",
-  "type": "价格行情",
-  "url": "https://finance.sina.com.cn/money/future/wemedia/2026-11-23/doc-inizrtks5826671.shtml",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "猪价"
-  ],
-  "relevance_score": 8
  }
 ]
