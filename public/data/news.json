@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T09:35+08:00",
+ "updated_at": "2026-12-23T16:29+08:00",
  "refresh_minutes": 30,
  "item_count": 200,
  "source_counts": {
@@ -12,7 +12,7 @@
   "Jiemian.com": 1,
   "Lesprom Network": 1,
   "PotatoPro": 1,
-  "QQ News": 4,
+  "QQ News": 3,
   "Sohu": 11,
   "The Business Times": 1,
   "ThePaper.cn": 1,
@@ -42,12 +42,13 @@
   "南方财经网": 10,
   "发现报告": 1,
   "同花顺": 7,
-  "同花顺财经": 12,
+  "同花顺财经": 13,
   "国信期货": 1,
   "国家粮食和物资储备局": 6,
   "国际金融报": 1,
   "大河财立方": 1,
   "央视新闻客户端": 1,
+  "富途牛牛": 1,
   "导油网": 3,
   "川观新闻": 1,
   "广州日报新花城": 1,
@@ -65,7 +66,7 @@
   "期货日报": 3,
   "正信期货": 1,
   "母婴行业观察": 1,
-  "每日经济新闻": 4,
+  "每日经济新闻": 3,
   "海报新闻": 2,
   "深圳商报·读创": 1,
   "混沌天成期货": 2,
@@ -83,6 +84,25 @@
   "아시아경제": 1
  },
  "items": [
+  {
+   "id": "news_f1572eb0fe640de84d41",
+   "date": "2026-12-23",
+   "published_at": "2026-12-23T11:03+08:00",
+   "fetched_at": "2026-12-23T16:29+08:00",
+   "title": "猪价何时回暖?",
+   "summary": "",
+   "source": "富途牛牛",
+   "type": "价格行情",
+   "url": "https://news.futunn.com/post/1008096584/when-will-hog-prices-rebound?futusource=news_newspage_recommend",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "猪价"
+   ],
+   "relevance_score": 8
+  },
   {
    "id": "news_b4ab86ff86eee06dcd89",
    "date": "2026-12-23",
@@ -456,6 +476,25 @@
     "猪价"
    ],
    "relevance_score": 12
+  },
+  {
+   "id": "news_53ef81b1f7db8f0414bf",
+   "date": "2026-12-21",
+   "published_at": "2026-12-21T16:00+08:00",
+   "fetched_at": "2026-12-23T16:29+08:00",
+   "title": "【仓单】12月21日大商所生猪期货仓单较上一日持平",
+   "summary": "",
+   "source": "同花顺财经",
+   "type": "价格行情",
+   "url": "https://news.10jqka.com.cn/20261221/c683094847.shtml",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "生猪"
+   ],
+   "relevance_score": 8
   },
   {
    "id": "news_65ea1cadfae8e716cdac",
@@ -3901,44 +3940,6 @@
    ],
    "matched_keywords": [
     "鱼油"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_5f0c1fe0eb1de9e20a80",
-   "date": "2026-12-10",
-   "published_at": "2026-12-10T06:17+08:00",
-   "fetched_at": "2026-12-10T07:11+08:00",
-   "title": "CBOT农产品期货主力合约收盘多数上涨,大豆期货涨0.51%",
-   "summary": "当地时间12月9日,芝加哥期货交易所(CBOT)农产品期货主力合约收盘多数上涨,大豆期货涨0.51%报1271.00美分/蒲式耳,玉米期货涨0.44%报455.50美分/蒲式耳,小麦期货跌2.29%报566.50美分/蒲式耳。",
-   "source": "每日经济新闻",
-   "type": "价格行情",
-   "url": "https://finance.eastmoney.com/a/202612103951626940.html",
-   "company": "",
-   "material_ids": [
-    "A"
-   ],
-   "matched_keywords": [
-    "大豆"
-   ],
-   "relevance_score": 12
-  },
-  {
-   "id": "news_961d94aca67ed37ca66c",
-   "date": "2026-12-10",
-   "published_at": "2026-12-10T05:30+08:00",
-   "fetched_at": "2026-12-10T19:26+08:00",
-   "title": "12月10日猪价:一片绿!猪价下跌“无休止”,旺季不旺?",
-   "summary": "",
-   "source": "QQ News",
-   "type": "价格行情",
-   "url": "https://news.qq.com/rain/a/20261209A0FJFN00",
-   "company": "",
-   "material_ids": [
-    "LH"
-   ],
-   "matched_keywords": [
-    "猪价"
    ],
    "relevance_score": 8
   }

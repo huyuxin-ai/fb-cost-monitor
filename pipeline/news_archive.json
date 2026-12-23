@@ -1,5 +1,43 @@
 [
  {
+  "id": "news_4facc69f1f134b53cd0d",
+  "date": "2026-12-23",
+  "published_at": "2026-12-23T11:39+08:00",
+  "fetched_at": "2026-12-23T16:29+08:00",
+  "title": "【现货】12月22日国际市场PTA到岸价汇总",
+  "summary": "",
+  "source": "同花顺财经",
+  "type": "价格行情",
+  "url": "http://news.10jqka.com.cn/20261223/c683176946.shtml",
+  "company": "",
+  "material_ids": [
+   "TA"
+  ],
+  "matched_keywords": [
+   "pta"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_f1572eb0fe640de84d41",
+  "date": "2026-12-23",
+  "published_at": "2026-12-23T11:03+08:00",
+  "fetched_at": "2026-12-23T16:29+08:00",
+  "title": "猪价何时回暖?",
+  "summary": "",
+  "source": "富途牛牛",
+  "type": "价格行情",
+  "url": "https://news.futunn.com/post/1008096584/when-will-hog-prices-rebound?futusource=news_newspage_recommend",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "猪价"
+  ],
+  "relevance_score": 8
+ },
+ {
   "id": "news_b4ab86ff86eee06dcd89",
   "date": "2026-12-23",
   "published_at": "2026-12-23T08:48+08:00",
@@ -173,6 +211,26 @@
   ],
   "matched_keywords": [
    "棕榈油"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_bf3123d8d43200ebca84",
+  "date": "2026-12-22",
+  "published_at": "2026-12-22T12:23+08:00",
+  "fetched_at": "2026-12-23T16:29+08:00",
+  "title": "能繁母猪降到3602万头 猪价却迟迟不回暖",
+  "summary": "",
+  "source": "同花顺财经",
+  "type": "价格行情",
+  "url": "http://news.10jqka.com.cn/20261223/c683162506.shtml",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "猪价",
+   "能繁母猪"
   ],
   "relevance_score": 8
  },
@@ -372,6 +430,25 @@
    "猪价"
   ],
   "relevance_score": 12
+ },
+ {
+  "id": "news_53ef81b1f7db8f0414bf",
+  "date": "2026-12-21",
+  "published_at": "2026-12-21T16:00+08:00",
+  "fetched_at": "2026-12-23T16:29+08:00",
+  "title": "【仓单】12月21日大商所生猪期货仓单较上一日持平",
+  "summary": "",
+  "source": "同花顺财经",
+  "type": "价格行情",
+  "url": "https://news.10jqka.com.cn/20261221/c683094847.shtml",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "生猪"
+  ],
+  "relevance_score": 8
  },
  {
   "id": "news_65ea1cadfae8e716cdac",
@@ -9574,83 +9651,6 @@
   ],
   "matched_keywords": [
    "猪价"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_613ccb2a225e667da73d",
-  "date": "2026-11-24",
-  "published_at": "2026-11-24T06:57+08:00",
-  "fetched_at": "2026-11-24T08:12+08:00",
-  "title": "金新农:现阶段以生猪饲料和养殖业务为主 生猪价格波动存在不确定性",
-  "summary": "",
-  "source": "证券之星",
-  "type": "价格行情",
-  "url": "https://stock.stockstar.com/IG2026112400006157.shtml",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪",
-   "猪价"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_1f5999ed0c348d1010b2",
-  "date": "2026-11-24",
-  "published_at": "2026-11-24T06:48+08:00",
-  "fetched_at": "2026-11-24T08:12+08:00",
-  "title": "11月24日猪价:一夜“起飞”!猪价上涨“猛抬头”,接下来“猛涨”不止?",
-  "summary": "",
-  "source": "Sohu",
-  "type": "价格行情",
-  "url": "https://www.sohu.com/a/1105377906_120238851",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "猪价"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_b7a956ee2671194b0c57",
-  "date": "2026-11-24",
-  "published_at": "2026-11-24T05:50+08:00",
-  "fetched_at": "2026-11-24T08:12+08:00",
-  "title": "CBOT农产品期货主力合约收盘全线上涨,大豆期货涨0.55%",
-  "summary": "当地时间11月23日,芝加哥期货交易所(CBOT)农产品期货主力合约收盘全线上涨,大豆期货涨0.55%报1227.50美分/蒲式耳,玉米期货涨0.06%报449.00美分/蒲式耳,小麦期货涨0.42%报594.50美分/蒲式耳。",
-  "source": "每日经济新闻",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611243937762892.html",
-  "company": "",
-  "material_ids": [
-   "A"
-  ],
-  "matched_keywords": [
-   "大豆"
-  ],
-  "relevance_score": 12
- },
- {
-  "id": "news_4f5aa64de499393a0a04",
-  "date": "2026-11-24",
-  "published_at": "2026-11-24T00:06+08:00",
-  "fetched_at": "2026-11-24T04:26+08:00",
-  "title": "微囊化维生素C市场展望2035:透明饮料与软糖需求驱动增长 - 新闻和统计",
-  "summary": "",
-  "source": "IndexBox",
-  "type": "供需动态",
-  "url": "https://www.indexbox.io/zh-hans/blog/micro-encapsulated-vitamin-c-market-forecast-to-2035-demand-accelerates-on-stability-needs-in-clear-beverages-and-gummies/",
-  "company": "",
-  "material_ids": [
-   "VC"
-  ],
-  "matched_keywords": [
-   "维生素c"
   ],
   "relevance_score": 8
  }
