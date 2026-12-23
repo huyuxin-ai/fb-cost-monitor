@@ -20,6 +20,63 @@
   "relevance_score": 12
  },
  {
+  "id": "news_7f2b047a58b0a2d24424",
+  "date": "2026-12-23",
+  "published_at": "2026-12-23T21:07+08:00",
+  "fetched_at": "2026-12-24T05:13+08:00",
+  "title": "生意社:淡季需求拖累 涤纶短纤价格承压",
+  "summary": "",
+  "source": "新浪财经",
+  "type": "价格行情",
+  "url": "https://finance.sina.com.cn/money/future/nyzx/2026-12-23/doc-inkfctuf6635037.shtml",
+  "company": "",
+  "material_ids": [
+   "PF"
+  ],
+  "matched_keywords": [
+   "涤纶短纤"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_e25a7b4f439529c6a671",
+  "date": "2026-12-23",
+  "published_at": "2026-12-23T20:45+08:00",
+  "fetched_at": "2026-12-24T05:13+08:00",
+  "title": "生意社:需求淡季压力突出 涤纶短纤市场偏弱运行",
+  "summary": "",
+  "source": "新浪财经",
+  "type": "供需动态",
+  "url": "https://finance.sina.com.cn/money/future/nyzx/2026-12-23/doc-inkfctuf6623599.shtml",
+  "company": "",
+  "material_ids": [
+   "PF"
+  ],
+  "matched_keywords": [
+   "涤纶短纤"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_bcb7615790523c404443",
+  "date": "2026-12-23",
+  "published_at": "2026-12-23T20:15+08:00",
+  "fetched_at": "2026-12-24T05:13+08:00",
+  "title": "生意社:需求淡季拖累 PTA价格偏弱调整",
+  "summary": "",
+  "source": "新浪财经",
+  "type": "价格行情",
+  "url": "https://finance.sina.com.cn/money/future/nyzx/2026-12-23/doc-inkfcpni6735246.shtml",
+  "company": "",
+  "material_ids": [
+   "TA"
+  ],
+  "matched_keywords": [
+   "pta"
+  ],
+  "relevance_score": 8
+ },
+ {
   "id": "news_7dc702b3ee108ab5958b",
   "date": "2026-12-23",
   "published_at": "2026-12-23T16:42+08:00",
@@ -35,6 +92,25 @@
   ],
   "matched_keywords": [
    "猪价"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_4c8a23e073d6fa4e88f8",
+  "date": "2026-12-23",
+  "published_at": "2026-12-23T15:28+08:00",
+  "fetched_at": "2026-12-24T05:13+08:00",
+  "title": "【收评】豆油日内下跌0.80% 机构称马棕库存大幅下滑预估提供支撑,国内油脂走势偏弱库存压力大",
+  "summary": "",
+  "source": "同花顺财经",
+  "type": "价格行情",
+  "url": "https://m.10jqka.com.cn/20261223/c683184571.shtml",
+  "company": "",
+  "material_ids": [
+   "Y"
+  ],
+  "matched_keywords": [
+   "豆油"
   ],
   "relevance_score": 8
  },
@@ -173,21 +249,21 @@
   "relevance_score": 8
  },
  {
-  "id": "news_9f43cb3ccb4a0a6a2a17",
+  "id": "news_2093ed13a697585a81cd",
   "date": "2026-12-23",
-  "published_at": "2026-12-23T06:05+08:00",
-  "fetched_at": "2026-12-23T23:57+08:00",
-  "title": "12月23日猪价:好消息!猪价上涨“猛抬头”,接下来“涨红”到月底?",
+  "published_at": "2026-12-23T04:21+08:00",
+  "fetched_at": "2026-12-24T05:13+08:00",
+  "title": "行业追踪|农业生猪养殖市场(12月16日-12月22日):猪料比价格环比略有下跌",
   "summary": "",
-  "source": "搜狐网",
+  "source": "同花顺",
   "type": "价格行情",
-  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOM1g3Q1ZycTdmMEdiRk9XSlpzNGZjLVhIRW9NRlRJbExNYW5GNGJkN0NlcDhSeW0xSWk3STVfd3h0VEJVRFZPNHVVRHc1X1lSZ1o0ZWV5VTdqNmpiSnFydmt1aEwxaGNnaEU1WjhOSnBSTloxSC1qdnRheExKLXBzZ0gySzl6eEJLTlQ1ZA?oc=5",
+  "url": "https://m.10jqka.com.cn/20261222/c683149404.shtml",
   "company": "",
   "material_ids": [
    "LH"
   ],
   "matched_keywords": [
-   "猪价"
+   "生猪"
   ],
   "relevance_score": 8
  },
@@ -430,26 +506,6 @@
   "relevance_score": 8
  },
  {
-  "id": "news_f7d3978828df0f912701",
-  "date": "2026-12-22",
-  "published_at": "2026-12-22T07:12+08:00",
-  "fetched_at": "2026-12-23T23:57+08:00",
-  "title": "生猪价格现短期反弹",
-  "summary": "",
-  "source": "新浪财经_金融信息服务商",
-  "type": "价格行情",
-  "url": "https://news.google.com/rss/articles/CBMi4ARBVV95cUxQMHNFbkdvRmlKcy1KdWpCb09Va3RFa1FoV3Z0VThDMG04RmU3clNwNzJDa3liOVZJTzhtR3RzMjFPakxCUUtJVWJsbTVhYmZJY1BPZms1SVBIcVhfbkxPRVZYWE5wcm0xcEw1UHU1ZHpzb2hLQXRTcGgzamlKR3Q3RFNSaXBqWUxBeU1CRUtWN2psWUltZ042bkw2ZzBaNmtxMFdOZTZ1VVExQnUtNXlmNk9nQ0NMdDJQYWNwZGdmbjcxQWoyek9hdTZOTTVydFhOak1hckltczR5ZmxTY1RaZmpidUZsemxISUNabmJxYXAwcW5LT3plYm5SM1FERnI2aUoxcFdvYXFPLVZISHhWREJKS1NRV3VxX1MyVzFkSnEta1NPNTYyZlhBeEwwcTZLeE1lZFoxc1N2T19UTlM2WjZpcWZROHJjWFo0MWdNblYwdnktNGlVMGowUDQzZzRzQmczRnN6Wl9JZE9lclNQb1ROWmpUM2lWVVJKYmh2YXB3c240WWhnYXZRekc5aEdvbExST3lzekIzdHVhTWdVc2tQemNmeVZ4b2lzalVJMXhUVHZNWjNraDY3Y0xMTk81WEpfLUVHSi02Q0VPaTd2TE1mdVNSdk5ROEpkOUxreF9TblFpM296Qk45V21TeThMbDB4dzFCUUVacTdQbHYxWEdEbF9yVU1ZdjR5MUF5RlJYMXMzeEEtU3BaRkp4ZUlnMzhnNVJadUZSdmFIeDh2RG91eDM2SG9CckRCd2RranpRV2Q1dGZUQmJaSHFweXFlZk1PUnJGM3ZpS3Zkc1RaeQ?oc=5",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪",
-   "猪价"
-  ],
-  "relevance_score": 8
- },
- {
   "id": "news_5fb506b4d7e29a779ef3",
   "date": "2026-12-22",
   "published_at": "2026-12-22T07:00+08:00",
@@ -469,46 +525,6 @@
   "relevance_score": 8
  },
  {
-  "id": "news_1560718d6e02d12bf6bd",
-  "date": "2026-12-22",
-  "published_at": "2026-12-22T06:43+08:00",
-  "fetched_at": "2026-12-23T23:57+08:00",
-  "title": "厄尔尼诺气候热度提升影响 豆粕棕榈油震荡偏强运行",
-  "summary": "",
-  "source": "新浪财经_金融信息服务商",
-  "type": "价格行情",
-  "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNU084VDV5Rnk0VEZkTjkzWExYU21nb3F4RmZCRmd4VWVsb1FUMVBJM0hXRlpYaDF0SFlNbEZrQnhZREV6bmJ0ZzN1V2xoZHBQZ0Z5QjZwalZnajgtbXdXaVJNS3RUMFFmazRTbWVnZWRlNk9RY0MzVUUwMzhkQ3o5Rm82aURiTXd1MDdTUWtpdWxnY0dRZ29RS25DaGtzd3JrNld6YWR6WHY2RzhTbHRaNUN4bV8zRGxIS3JHb1I0Nl9Ma2xIOGZfTUYxTWdSeEFfLXBKR0d6TnNCbk1ZSWpYdG1hazEyNEg2TjhpblpLSmNEbXN4elphNzYwR0huT0Y5TXRZNkJ1NHdIQ2JHUGlIbnEwZWd5ZVd2RGNtS0lQNUpHUDg?oc=5",
-  "company": "",
-  "material_ids": [
-   "P",
-   "M"
-  ],
-  "matched_keywords": [
-   "棕榈油",
-   "豆粕"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_4405d69d52f6e1e05543",
-  "date": "2026-12-22",
-  "published_at": "2026-12-22T06:30+08:00",
-  "fetched_at": "2026-12-23T23:57+08:00",
-  "title": "全球厄尔尼诺风险上升 白糖棉花震荡偏强运行",
-  "summary": "",
-  "source": "新浪财经_金融信息服务商",
-  "type": "价格行情",
-  "url": "https://news.google.com/rss/articles/CBMijAVBVV95cUxQd2xvSHhlWEZ1X0QtUVo2c2p2Q2VueG4tWVNPMUxjLTg1VVJNZTJfX0tVNlpZd0lKdkN5cmN1VEw5ZzBVUlVyd2NBczZwak56cktlYllyNWNXZ3ZQa3BfUGtNTjFEbFhKNkhIcm5QV2d3VUJTN241MkFyTjkzSkFTeVR6WWtFZDdzMTZyYS0tTXVhdnZwbTRiYzVHdklBb2pQWHZtRGJic21WeTBXMW5GbUwwTkhNMXF6RW1nOEF0VWlncmt0RTdxNjE3UE44bFZUbkRRSjRNUVQ2bk8wWVZDVTdEQ1BuMU9lUUVtS0xUMjBkSGdBN1JIbzVsQ2ZBZldMaWJGYnB6ZFdsX2FQVE1GVk5fRFZCOWlLMl9PeThTcTh5RG4zUW42cGVnWjZCMEFVMk93UE1xeG9vUHR6dnVwRVdVRUw2dHotcVU5Wk5kTmFaZUc1UXpzeGoxRUUzRjVfVEFPbFlfLTdNVTg2UkJfNDg5WG1obE9MeEpZVkxTVGJQdU1iUmNrMTlLb3QwZGM3LURZbWxpSXNqQTJ4MjJyTXY4eGN3cHVHRG0wVjUzZlEySjhxY0RyWC05Vm5Za0hDTHMyVXBTbDNUYU1fbUZBQ0UwVVl4X3NzaXYwM0xENnhCVmpCWmkxWEIzZ2EwU3ladkhfaTJLWmhZaDNOd2M0WWtmd29nOXdxR2RNXzh2QXVSYThhTkFMMDJMUFhadGxGNXlpOUIxUDZEZHJLSmpqc1Q5elU5X0VCOHFoSzVHRDMzYjV4R3F4Z00wcFNFRVNHNTRwTmhaTF9lcVJMSEF6LUJ6ZjZreXVJcTd5cGJOSy1rSTVUTksxTExfRTdDTVV6TU93a3hlV0dtN1hi?oc=5",
-  "company": "",
-  "material_ids": [
-   "SR"
-  ],
-  "matched_keywords": [
-   "白糖"
-  ],
-  "relevance_score": 8
- },
- {
   "id": "news_fc91f582cded75018f76",
   "date": "2026-12-22",
   "published_at": "2026-12-22T04:50+08:00",
@@ -518,25 +534,6 @@
   "source": "QQ News",
   "type": "价格行情",
   "url": "https://news.qq.com/rain/a/20261221A0GF2K00",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "猪价"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_cf5e17f147236de13ef4",
-  "date": "2026-12-22",
-  "published_at": "2026-12-22T00:19+08:00",
-  "fetched_at": "2026-12-23T23:57+08:00",
-  "title": "大猪积压、腌腊不及预期!1月集中出栏,猪价还要承压?",
-  "summary": "",
-  "source": "搜狐网",
-  "type": "价格行情",
-  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZFE4emFRd1dpd2J5UFNkc0pGN1Y3ZHlueEVSQnBfTDFpZ25RMkszSUliMGhxUHdVdXVuSWY0WG11d2FUeUJ5NVpscTAzY0lqdHJ4aFR0S0RULXZPbW1uS28tMHgwRnYtZzBqLVBYamFtb2IwZzU4S1hRbjVPUmRxdnR5SUs2dVdXak9Zeg?oc=5",
   "company": "",
   "material_ids": [
    "LH"
@@ -1722,26 +1719,6 @@
    "猪价"
   ],
   "relevance_score": 12
- },
- {
-  "id": "news_50350cd54ba3b7cb7916",
-  "date": "2026-12-17",
-  "published_at": "2026-12-17T16:00+08:00",
-  "fetched_at": "2026-12-23T23:57+08:00",
-  "title": "能繁母猪降到3602万头 猪价却迟迟不回暖",
-  "summary": "",
-  "source": "同花顺财经",
-  "type": "价格行情",
-  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE84NFh1N0wxb201UEs3M0U4eHU4ZVo4RnVYQTVza1ZYMmhjMFViUTY2MUVVOVZVTGRSQmFNZ3E5MVNQbkN5M203M0lpdW9ZM1BBQ3EzOVRvQzlxLWVfa1pWWQ?oc=5",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "猪价",
-   "能繁母猪"
-  ],
-  "relevance_score": 8
  },
  {
   "id": "news_f1c1aac66f324421ca82",
