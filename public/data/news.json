@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T16:29+08:00",
+ "updated_at": "2026-12-23T23:55+08:00",
  "refresh_minutes": 30,
  "item_count": 200,
  "source_counts": {
@@ -12,7 +12,7 @@
   "Jiemian.com": 1,
   "Lesprom Network": 1,
   "PotatoPro": 1,
-  "QQ News": 3,
+  "QQ News": 4,
   "Sohu": 11,
   "The Business Times": 1,
   "ThePaper.cn": 1,
@@ -43,7 +43,6 @@
   "发现报告": 1,
   "同花顺": 7,
   "同花顺财经": 13,
-  "国信期货": 1,
   "国家粮食和物资储备局": 6,
   "国际金融报": 1,
   "大河财立方": 1,
@@ -58,7 +57,7 @@
   "新京报": 1,
   "新华财经": 3,
   "新浪网": 1,
-  "新浪财经": 20,
+  "新浪财经": 19,
   "新浪财经_金融信息服务商": 1,
   "新湖期货": 1,
   "旅日侨网": 1,
@@ -67,7 +66,7 @@
   "正信期货": 1,
   "母婴行业观察": 1,
   "每日经济新闻": 3,
-  "海报新闻": 2,
+  "海报新闻": 1,
   "深圳商报·读创": 1,
   "混沌天成期货": 2,
   "温州新闻网": 1,
@@ -77,13 +76,72 @@
   "第一财经": 6,
   "经济日报": 3,
   "网易新闻客户端": 1,
-  "证券之星": 14,
+  "证券之星": 15,
   "证券时报": 1,
   "证券时报网": 1,
   "财联社": 4,
+  "财闻": 1,
   "아시아경제": 1
  },
  "items": [
+  {
+   "id": "news_53b15efdf9d0a236f69b",
+   "date": "2026-12-23",
+   "published_at": "2026-12-23T22:40+08:00",
+   "fetched_at": "2026-12-23T23:55+08:00",
+   "title": "猪价再度触底、猪企深亏过冬 业内:不要赌节前行情 该卖就卖",
+   "summary": "对于猪价两度触底,朱凯向财闻分析称,主要原因一方面是消费不景气,另一方面是猪肉供应比较过剩。值得注意的是,今年上半年,华统股份生猪销量154.85万头,同比增长21.82%。对此,朱凯坦言,下半年已同比下滑,全年出栏预计与2025年相当。",
+   "source": "财闻",
+   "type": "价格行情",
+   "url": "https://finance.eastmoney.com/a/202612233962627170.html",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "猪价",
+    "生猪"
+   ],
+   "relevance_score": 12
+  },
+  {
+   "id": "news_7dc702b3ee108ab5958b",
+   "date": "2026-12-23",
+   "published_at": "2026-12-23T16:42+08:00",
+   "fetched_at": "2026-12-23T23:55+08:00",
+   "title": "1223热点追踪:猪价底部反弹,猪周期要启动了?",
+   "summary": "",
+   "source": "新浪财经",
+   "type": "价格行情",
+   "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-23/doc-inkfcieu1548370.shtml",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "猪价"
+   ],
+   "relevance_score": 8
+  },
+  {
+   "id": "news_939fbdde38ae75ba9eb8",
+   "date": "2026-12-23",
+   "published_at": "2026-12-23T11:43+08:00",
+   "fetched_at": "2026-12-23T23:55+08:00",
+   "title": "【现货】12月23日马来西亚棕榈油现货价格汇总",
+   "summary": "",
+   "source": "同花顺财经",
+   "type": "价格行情",
+   "url": "https://news.10jqka.com.cn/20261223/c683177487.shtml",
+   "company": "",
+   "material_ids": [
+    "P"
+   ],
+   "matched_keywords": [
+    "棕榈油"
+   ],
+   "relevance_score": 8
+  },
   {
    "id": "news_f1572eb0fe640de84d41",
    "date": "2026-12-23",
@@ -122,6 +180,25 @@
     "猪价"
    ],
    "relevance_score": 12
+  },
+  {
+   "id": "news_b2b1971572b6e60e368a",
+   "date": "2026-12-23",
+   "published_at": "2026-12-23T08:46+08:00",
+   "fetched_at": "2026-12-23T23:55+08:00",
+   "title": "【券商聚焦】华泰证券:猪价旺季底部震荡产能去化延续_滚动新闻_财经",
+   "summary": "",
+   "source": "证券之星",
+   "type": "价格行情",
+   "url": "https://wap.stockstar.com/detail/IG2026122300007402",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "猪价"
+   ],
+   "relevance_score": 8
   },
   {
    "id": "news_871913c1b11728d050ab",
@@ -395,6 +472,25 @@
    ],
    "matched_keywords": [
     "棕榈油"
+   ],
+   "relevance_score": 8
+  },
+  {
+   "id": "news_fc91f582cded75018f76",
+   "date": "2026-12-22",
+   "published_at": "2026-12-22T04:50+08:00",
+   "fetched_at": "2026-12-23T23:55+08:00",
+   "title": "12月22日猪价:3连跌!猪价下跌“无休止”,蓄势上涨?",
+   "summary": "",
+   "source": "QQ News",
+   "type": "价格行情",
+   "url": "https://news.qq.com/rain/a/20261221A0GF2K00",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "猪价"
    ],
    "relevance_score": 8
   },
@@ -3845,101 +3941,6 @@
    ],
    "matched_keywords": [
     "食糖"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_b907edf1c0025e0fbd44",
-   "date": "2026-12-10",
-   "published_at": "2026-12-10T11:40+08:00",
-   "fetched_at": "2026-12-10T19:26+08:00",
-   "title": "【现货】12月10日马来西亚棕榈油现货价格汇总",
-   "summary": "",
-   "source": "同花顺财经",
-   "type": "价格行情",
-   "url": "https://news.10jqka.com.cn/20261210/c682735458.shtml",
-   "company": "",
-   "material_ids": [
-    "P"
-   ],
-   "matched_keywords": [
-    "棕榈油"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_159612536bed6607dc5e",
-   "date": "2026-12-10",
-   "published_at": "2026-12-10T09:38+08:00",
-   "fetched_at": "2026-12-10T19:26+08:00",
-   "title": "农产品 | 生猪供需面压制 偏弱震荡思路",
-   "summary": "现货方面,据汇易网,南北港口玉米价格偏弱运行,东北、华北玉米价格表现偏弱;北方玉米散船新粮15%水分集港2145-2165元/吨,较昨日下跌5元,广东蛇口散船2290-2310元/吨,较昨日持平,集装箱玉米成交2330-2340元/吨;广东散船基差报价12月-1月C2701+165",
-   "source": "国信期货",
-   "type": "价格行情",
-   "url": "https://finance.eastmoney.com/a/202612103952090115.html",
-   "company": "",
-   "material_ids": [
-    "LH"
-   ],
-   "matched_keywords": [
-    "生猪"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_3460fe245f750b220adf",
-   "date": "2026-12-10",
-   "published_at": "2026-12-10T07:40+08:00",
-   "fetched_at": "2026-12-17T03:02+08:00",
-   "title": "跌穿逾九个月最低谷!马来西亚棕榈油全线承压",
-   "summary": "",
-   "source": "新浪财经",
-   "type": "价格行情",
-   "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-10/doc-inkcqznr3696266.shtml",
-   "company": "",
-   "material_ids": [
-    "P"
-   ],
-   "matched_keywords": [
-    "棕榈油"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_2ae7bb1a92be4f8d08bf",
-   "date": "2026-12-10",
-   "published_at": "2026-12-10T07:23+08:00",
-   "fetched_at": "2026-12-10T19:26+08:00",
-   "title": "需求受比价关系制约 棕榈油“近弱远强”格局延续",
-   "summary": "",
-   "source": "新浪财经",
-   "type": "供需动态",
-   "url": "https://finance.sina.com.cn/money/bond/2026-12-10/doc-inkcqznu6469430.shtml",
-   "company": "",
-   "material_ids": [
-    "P"
-   ],
-   "matched_keywords": [
-    "棕榈油"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_9b869408055a2e4a500c",
-   "date": "2026-12-10",
-   "published_at": "2026-12-10T06:47+08:00",
-   "fetched_at": "2026-12-11T12:38+08:00",
-   "title": "山姆鱼油单瓶涨价100元,全球鱼油供应紧张,原料价半年涨近8000美元/吨",
-   "summary": "",
-   "source": "海报新闻",
-   "type": "价格行情",
-   "url": "https://hb.dzwww.com/p/p5hxZAFh1G7.html",
-   "company": "",
-   "material_ids": [
-    "FISHOIL"
-   ],
-   "matched_keywords": [
-    "鱼油"
    ],
    "relevance_score": 8
   }

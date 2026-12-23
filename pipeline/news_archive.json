@@ -1,5 +1,63 @@
 [
  {
+  "id": "news_53b15efdf9d0a236f69b",
+  "date": "2026-12-23",
+  "published_at": "2026-12-23T22:40+08:00",
+  "fetched_at": "2026-12-23T23:55+08:00",
+  "title": "猪价再度触底、猪企深亏过冬 业内:不要赌节前行情 该卖就卖",
+  "summary": "对于猪价两度触底,朱凯向财闻分析称,主要原因一方面是消费不景气,另一方面是猪肉供应比较过剩。值得注意的是,今年上半年,华统股份生猪销量154.85万头,同比增长21.82%。对此,朱凯坦言,下半年已同比下滑,全年出栏预计与2025年相当。",
+  "source": "财闻",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/a/202612233962627170.html",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "猪价",
+   "生猪"
+  ],
+  "relevance_score": 12
+ },
+ {
+  "id": "news_7dc702b3ee108ab5958b",
+  "date": "2026-12-23",
+  "published_at": "2026-12-23T16:42+08:00",
+  "fetched_at": "2026-12-23T23:55+08:00",
+  "title": "1223热点追踪:猪价底部反弹,猪周期要启动了?",
+  "summary": "",
+  "source": "新浪财经",
+  "type": "价格行情",
+  "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-23/doc-inkfcieu1548370.shtml",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "猪价"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_939fbdde38ae75ba9eb8",
+  "date": "2026-12-23",
+  "published_at": "2026-12-23T11:43+08:00",
+  "fetched_at": "2026-12-23T23:55+08:00",
+  "title": "【现货】12月23日马来西亚棕榈油现货价格汇总",
+  "summary": "",
+  "source": "同花顺财经",
+  "type": "价格行情",
+  "url": "https://news.10jqka.com.cn/20261223/c683177487.shtml",
+  "company": "",
+  "material_ids": [
+   "P"
+  ],
+  "matched_keywords": [
+   "棕榈油"
+  ],
+  "relevance_score": 8
+ },
+ {
   "id": "news_4facc69f1f134b53cd0d",
   "date": "2026-12-23",
   "published_at": "2026-12-23T11:39+08:00",
@@ -56,6 +114,25 @@
    "猪价"
   ],
   "relevance_score": 12
+ },
+ {
+  "id": "news_b2b1971572b6e60e368a",
+  "date": "2026-12-23",
+  "published_at": "2026-12-23T08:46+08:00",
+  "fetched_at": "2026-12-23T23:55+08:00",
+  "title": "【券商聚焦】华泰证券:猪价旺季底部震荡产能去化延续_滚动新闻_财经",
+  "summary": "",
+  "source": "证券之星",
+  "type": "价格行情",
+  "url": "https://wap.stockstar.com/detail/IG2026122300007402",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "猪价"
+  ],
+  "relevance_score": 8
  },
  {
   "id": "news_871913c1b11728d050ab",
@@ -349,6 +426,25 @@
   ],
   "matched_keywords": [
    "棕榈油"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_fc91f582cded75018f76",
+  "date": "2026-12-22",
+  "published_at": "2026-12-22T04:50+08:00",
+  "fetched_at": "2026-12-23T23:55+08:00",
+  "title": "12月22日猪价:3连跌!猪价下跌“无休止”,蓄势上涨?",
+  "summary": "",
+  "source": "QQ News",
+  "type": "价格行情",
+  "url": "https://news.qq.com/rain/a/20261221A0GF2K00",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "猪价"
   ],
   "relevance_score": 8
  },
@@ -9558,100 +9654,5 @@
    "大豆"
   ],
   "relevance_score": 12
- },
- {
-  "id": "news_a94773e9b30f26af27c0",
-  "date": "2026-11-24",
-  "published_at": "2026-11-24T09:07+08:00",
-  "fetched_at": "2026-11-24T18:15+08:00",
-  "title": "农产品 | 畜禽养殖:生猪现货带动期价大幅上涨",
-  "summary": "而对于国内蛋白粕供需而言,由于进口大豆陆续到港,油厂与港口大豆库存来到历史同期高位,而下游需求受生猪养殖持续亏损影响,补库意愿不强,蛋白粕有望继续累库,蛋白粕供需总体依然宽松。",
-  "source": "广州期货",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611243938133627.html",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪"
-  ],
-  "relevance_score": 12
- },
- {
-  "id": "news_f3672221b84853196b3b",
-  "date": "2026-11-24",
-  "published_at": "2026-11-24T08:43+08:00",
-  "fetched_at": "2026-11-26T23:37+08:00",
-  "title": "猪价高歌猛进!单边上涨格局延续,月末或再迎冲高?",
-  "summary": "",
-  "source": "新浪财经_金融信息服务商",
-  "type": "价格行情",
-  "url": "https://finance.sina.cn/2026-11-24/detail-inizuars2114903.d.html",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "猪价"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_2069610eea3b1c45b8a8",
-  "date": "2026-11-24",
-  "published_at": "2026-11-24T08:27+08:00",
-  "fetched_at": "2026-11-24T18:15+08:00",
-  "title": "农产品 | 生猪:需求边际转暖 肥标差扩大导致市场二育热度提升",
-  "summary": "(5)据Mysteel数据显示,截止到11月20日,样本油厂豆粕库存103万吨,较上周减少7万吨,较去年同期增加1万吨。 【策略观点】 USDA维持对美国和巴西大豆增产预估,以及11月以后国内大豆到港量同比增加,蛋白粕价格或延续偏弱运行。",
-  "source": "五矿期货",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611243938015280.html",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_04184923e2ae309a8c4f",
-  "date": "2026-11-24",
-  "published_at": "2026-11-24T08:26+08:00",
-  "fetched_at": "2026-11-25T03:37+08:00",
-  "title": "氧化剂市场展望2035:水处理与纸浆漂白需求推动增长 - 新闻和统计",
-  "summary": "",
-  "source": "IndexBox",
-  "type": "供需动态",
-  "url": "https://www.indexbox.io/zh-hans/blog/oxidizing-agents-market-forecast-to-2035-growth-driven-by-water-treatment-and-pulp-bleaching-demand/",
-  "company": "",
-  "material_ids": [
-   "SP"
-  ],
-  "matched_keywords": [
-   "纸浆"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_07178f8babf468cc1658",
-  "date": "2026-11-24",
-  "published_at": "2026-11-24T08:06+08:00",
-  "fetched_at": "2026-11-25T11:59+08:00",
-  "title": "二季度以来行业产能出清效果逐渐释放 明年或迎猪价拐点",
-  "summary": "",
-  "source": "财联社",
-  "type": "供需动态",
-  "url": "https://www.cls.cn/detail/2543519",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "猪价"
-  ],
-  "relevance_score": 8
  }
 ]
