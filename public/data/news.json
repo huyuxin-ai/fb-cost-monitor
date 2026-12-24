@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T09:43+08:00",
+ "updated_at": "2026-12-24T16:27+08:00",
  "refresh_minutes": 30,
  "item_count": 200,
  "source_counts": {
@@ -54,9 +54,9 @@
   "手机网易网": 1,
   "搜狐网": 4,
   "新京报": 1,
-  "新华财经": 3,
+  "新华财经": 2,
   "新浪网": 1,
-  "新浪财经": 21,
+  "新浪财经": 24,
   "新浪财经_金融信息服务商": 1,
   "新湖期货": 1,
   "旅日侨网": 1,
@@ -67,7 +67,6 @@
   "每日经济新闻": 4,
   "海报新闻": 1,
   "混沌天成期货": 2,
-  "温州新闻网": 1,
   "澎湃新闻": 2,
   "瑞达期货": 1,
   "界面新闻": 2,
@@ -77,11 +76,30 @@
   "证券之星": 14,
   "证券时报": 1,
   "证券时报网": 1,
-  "财联社": 5,
+  "财联社": 4,
   "财闻": 1,
   "아시아경제": 1
  },
  "items": [
+  {
+   "id": "news_1e2f1a0c98b43cf53392",
+   "date": "2026-12-24",
+   "published_at": "2026-12-24T15:41+08:00",
+   "fetched_at": "2026-12-24T16:27+08:00",
+   "title": "【建投专题】豆一:从减产叙事到需求检验",
+   "summary": "作者 | 中信建投期货研究发展部 研究员:田亚雄 研究员:刘昊 期货交易咨询业务资格:证监许可〔2011〕1461号 本报告完成时间 | 2026年12月21日...",
+   "source": "新浪财经",
+   "type": "价格行情",
+   "url": "https://finance.sina.com.cn/money/future/2026-12-24/doc-inkffncu1232686.shtml",
+   "company": "",
+   "material_ids": [
+    "A"
+   ],
+   "matched_keywords": [
+    "豆一"
+   ],
+   "relevance_score": 8
+  },
   {
    "id": "news_a4f4dab9679798b89c19",
    "date": "2026-12-24",
@@ -370,6 +388,44 @@
    ],
    "matched_keywords": [
     "猪价"
+   ],
+   "relevance_score": 8
+  },
+  {
+   "id": "news_deaf6ff72cb7df394b92",
+   "date": "2026-12-23",
+   "published_at": "2026-12-23T11:02+08:00",
+   "fetched_at": "2026-12-24T16:27+08:00",
+   "title": "生意社2026年12月23日涤纶短纤趋势分析:震荡",
+   "summary": "",
+   "source": "新浪财经",
+   "type": "价格行情",
+   "url": "https://finance.sina.com.cn/money/future/nyzx/2026-12-23/doc-inkfasik7821638.shtml",
+   "company": "",
+   "material_ids": [
+    "PF"
+   ],
+   "matched_keywords": [
+    "涤纶短纤"
+   ],
+   "relevance_score": 8
+  },
+  {
+   "id": "news_0ec0a864555c04fac779",
+   "date": "2026-12-23",
+   "published_at": "2026-12-23T10:12+08:00",
+   "fetched_at": "2026-12-24T16:27+08:00",
+   "title": "生意社2026年12月23日PTA行情观点:震荡",
+   "summary": "",
+   "source": "新浪财经",
+   "type": "价格行情",
+   "url": "https://finance.sina.com.cn/money/future/nyzx/2026-12-23/doc-inkfasii1174091.shtml",
+   "company": "",
+   "material_ids": [
+    "TA"
+   ],
+   "matched_keywords": [
+    "pta"
    ],
    "relevance_score": 8
   },
@@ -3882,65 +3938,6 @@
    ],
    "matched_keywords": [
     "猪价"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_19f22f759f849612f4f9",
-   "date": "2026-12-10",
-   "published_at": "2026-12-10T18:35+08:00",
-   "fetched_at": "2026-12-10T19:26+08:00",
-   "title": "商品日报(12月10日):多晶硅大幅反弹 棕榈油涨超3%",
-   "summary": "一方面,市场对马棕油12月开始去库的预期有所增加,SPPOMA高频产量数据显示12月上旬继续减产10%,市场期待近期马棕油性价比的改善能支撑出口需求。另一方面,明年斋月在2月上旬开始,市场后期存在节前备货预期。",
-   "source": "新华财经",
-   "type": "价格行情",
-   "url": "https://finance.eastmoney.com/a/202612103952438155.html",
-   "company": "",
-   "material_ids": [
-    "P"
-   ],
-   "matched_keywords": [
-    "棕榈油",
-    "棕油",
-    "马棕油"
-   ],
-   "relevance_score": 12
-  },
-  {
-   "id": "news_9b2baa4d5a7539099cd1",
-   "date": "2026-12-10",
-   "published_at": "2026-12-10T18:02+08:00",
-   "fetched_at": "2026-12-10T19:26+08:00",
-   "title": "山姆MM鱼油涨价近八成 原料成本压力正传导至消费者",
-   "summary": "图:多个品牌微博、微信、小红书截图 IFFO国际海洋原料机构指出,2026年前几个月,原材料(鱼粉和鱼油)供应受到限制,尤其是在全球主要供应国秘鲁;该国约占全球产量的20%。",
-   "source": "财联社",
-   "type": "价格行情",
-   "url": "https://finance.eastmoney.com/a/202612103952422191.html",
-   "company": "",
-   "material_ids": [
-    "FISHOIL"
-   ],
-   "matched_keywords": [
-    "鱼油"
-   ],
-   "relevance_score": 12
-  },
-  {
-   "id": "news_2fcdd0cb4fd3fc900c7c",
-   "date": "2026-12-10",
-   "published_at": "2026-12-10T17:39+08:00",
-   "fetched_at": "2026-12-10T19:26+08:00",
-   "title": "鱼油突然涨价!最高涨幅近80%!",
-   "summary": "",
-   "source": "温州新闻网",
-   "type": "价格行情",
-   "url": "https://www.66wz.com/wendu/system/2026/12/10/105887373.shtml",
-   "company": "",
-   "material_ids": [
-    "FISHOIL"
-   ],
-   "matched_keywords": [
-    "鱼油"
    ],
    "relevance_score": 8
   }
