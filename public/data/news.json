@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T23:48+08:00",
+ "updated_at": "2026-12-24T23:52+08:00",
  "refresh_minutes": 30,
  "item_count": 200,
  "source_counts": {
@@ -41,7 +41,7 @@
   "南方财经网": 8,
   "发现报告": 1,
   "同花顺": 8,
-  "同花顺财经": 16,
+  "同花顺财经": 17,
   "国家粮食和物资储备局": 6,
   "国际金融报": 1,
   "大河财立方": 1,
@@ -56,7 +56,6 @@
   "搜狐网": 4,
   "新京报": 1,
   "新华财经": 2,
-  "新浪网": 1,
   "新浪财经": 24,
   "新浪财经_金融信息服务商": 1,
   "新湖期货": 1,
@@ -369,6 +368,25 @@
    ],
    "matched_keywords": [
     "猪价"
+   ],
+   "relevance_score": 8
+  },
+  {
+   "id": "news_559b9cf0dbeffbc4e235",
+   "date": "2026-12-23",
+   "published_at": "2026-12-23T16:00+08:00",
+   "fetched_at": "2026-12-24T23:52+08:00",
+   "title": "【仓单】12月23日大商所生猪期货仓单较上一日持平",
+   "summary": "",
+   "source": "同花顺财经",
+   "type": "价格行情",
+   "url": "https://news.10jqka.com.cn/20261223/c683188215.shtml",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "生猪"
    ],
    "relevance_score": 8
   },
@@ -3919,25 +3937,6 @@
    ],
    "matched_keywords": [
     "鱼油"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_2c13b903e2ac0e30368a",
-   "date": "2026-12-11",
-   "published_at": "2026-12-11T07:54+08:00",
-   "fetched_at": "2026-12-11T12:38+08:00",
-   "title": "跌穿逾九个月最低谷!马来西亚棕榈油全线承压",
-   "summary": "",
-   "source": "新浪网",
-   "type": "价格行情",
-   "url": "https://k.sina.com.cn/article_5953740931_162dee083067047gic.html",
-   "company": "",
-   "material_ids": [
-    "P"
-   ],
-   "matched_keywords": [
-    "棕榈油"
    ],
    "relevance_score": 8
   }

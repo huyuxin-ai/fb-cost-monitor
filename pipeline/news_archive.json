@@ -290,6 +290,25 @@
   "relevance_score": 8
  },
  {
+  "id": "news_559b9cf0dbeffbc4e235",
+  "date": "2026-12-23",
+  "published_at": "2026-12-23T16:00+08:00",
+  "fetched_at": "2026-12-24T23:52+08:00",
+  "title": "【仓单】12月23日大商所生猪期货仓单较上一日持平",
+  "summary": "",
+  "source": "同花顺财经",
+  "type": "价格行情",
+  "url": "https://news.10jqka.com.cn/20261223/c683188215.shtml",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "生猪"
+  ],
+  "relevance_score": 8
+ },
+ {
   "id": "news_4c8a23e073d6fa4e88f8",
   "date": "2026-12-23",
   "published_at": "2026-12-23T15:28+08:00",
@@ -9631,25 +9650,5 @@
    "生猪"
   ],
   "relevance_score": 11
- },
- {
-  "id": "news_c08e559efbdd2798f513",
-  "date": "2026-11-24",
-  "published_at": "2026-11-24T16:18+08:00",
-  "fetched_at": "2026-11-24T18:15+08:00",
-  "title": "生猪市场价格回暖 降温和低价推动消费增量提前启动",
-  "summary": "对于后市,李晶认为,随着降温逐步推进,灌肠、腌腊或进入高峰期,当下至12月末生猪屠宰量或逐步增加,大猪需求亦提升,对猪价有一定支撑,猪价或以温和上涨为主,重心逐步抬升。12月中下旬随着大猪出栏,不乏有短时回调可能。但跌幅有限,后续或继续上涨。",
-  "source": "证券时报网",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611243938461759.html",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪",
-   "猪价"
-  ],
-  "relevance_score": 12
  }
 ]
