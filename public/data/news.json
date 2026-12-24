@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T16:27+08:00",
+ "updated_at": "2026-12-24T23:48+08:00",
  "refresh_minutes": 30,
  "item_count": 200,
  "source_counts": {
@@ -9,10 +9,10 @@
   "IndexBox": 4,
   "Jiemian.com": 1,
   "Lesprom Network": 1,
+  "Moomoo": 1,
   "QQ News": 3,
-  "Sohu": 11,
+  "Sohu": 10,
   "The Business Times": 1,
-  "ThePaper.cn": 1,
   "TradingView": 1,
   "VOI.ID": 1,
   "Vietnam.vn": 1,
@@ -23,7 +23,7 @@
   "东方财富": 1,
   "东方财富Choice数据": 1,
   "东方财富研究中心": 1,
-  "东方财富网": 4,
+  "东方财富网": 3,
   "中华网": 5,
   "中国经营报": 1,
   "中州期货": 1,
@@ -32,6 +32,7 @@
   "五矿期货": 2,
   "人民网": 1,
   "光大期货": 3,
+  "农业农村部": 1,
   "凤凰网": 3,
   "券商中国": 1,
   "华人头条": 1,
@@ -40,7 +41,7 @@
   "南方财经网": 8,
   "发现报告": 1,
   "同花顺": 8,
-  "同花顺财经": 15,
+  "同花顺财经": 16,
   "国家粮食和物资储备局": 6,
   "国际金融报": 1,
   "大河财立方": 1,
@@ -82,6 +83,44 @@
  },
  "items": [
   {
+   "id": "news_9ac4cfd7cdc8932da46c",
+   "date": "2026-12-24",
+   "published_at": "2026-12-24T16:35+08:00",
+   "fetched_at": "2026-12-24T23:48+08:00",
+   "title": "12月第3周生猪定点屠宰企业生猪收购和白条肉出厂价格情况",
+   "summary": "据农业农村部监测,2026年12月14—20日,生猪定点屠宰企业生猪平均收购价格为11.26元/公斤,环比增长1.2%,同比下降13.5%。白条肉平均出厂价格为14.90元/公斤,环比增长1.4%,同比下降12.5%。",
+   "source": "农业农村部",
+   "type": "价格行情",
+   "url": "https://finance.eastmoney.com/a/202612243963384192.html",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "生猪"
+   ],
+   "relevance_score": 12
+  },
+  {
+   "id": "news_aabc4bdf95ea6882b75f",
+   "date": "2026-12-24",
+   "published_at": "2026-12-24T16:24+08:00",
+   "fetched_at": "2026-12-24T23:48+08:00",
+   "title": "🎄 圣诞实盘挑战|棕榈油价格上涨,为什么公司的盈利反而下降?",
+   "summary": "",
+   "source": "Moomoo",
+   "type": "价格行情",
+   "url": "https://www.moomoo.com/hans/community/feed/christmas-live-trading-challenge-palm-oil-prices-are-rising-why-117840327278598",
+   "company": "",
+   "material_ids": [
+    "P"
+   ],
+   "matched_keywords": [
+    "棕榈油"
+   ],
+   "relevance_score": 8
+  },
+  {
    "id": "news_1e2f1a0c98b43cf53392",
    "date": "2026-12-24",
    "published_at": "2026-12-24T15:41+08:00",
@@ -97,6 +136,25 @@
    ],
    "matched_keywords": [
     "豆一"
+   ],
+   "relevance_score": 8
+  },
+  {
+   "id": "news_43eef0cdfe5cf415db24",
+   "date": "2026-12-24",
+   "published_at": "2026-12-24T15:25+08:00",
+   "fetched_at": "2026-12-24T23:48+08:00",
+   "title": "【收评】菜油日内上涨0.31% 机构称马棕产量环比减少22.45%,油脂价格获支撑",
+   "summary": "",
+   "source": "同花顺财经",
+   "type": "价格行情",
+   "url": "https://m.10jqka.com.cn/20261224/c683231518.shtml",
+   "company": "",
+   "material_ids": [
+    "OI"
+   ],
+   "matched_keywords": [
+    "菜油"
    ],
    "relevance_score": 8
   },
@@ -3880,64 +3938,6 @@
    ],
    "matched_keywords": [
     "棕榈油"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_8e7c6cfefd5d0425fe32",
-   "date": "2026-12-10",
-   "published_at": "2026-12-10T22:00+08:00",
-   "fetched_at": "2026-12-14T03:23+08:00",
-   "title": "山姆宣布涨价:涨幅达78%,每30天限购两件,是受厄尔尼诺等影响;网友:每天都在吃这款鱼油,涨得比黄金还狠",
-   "summary": "",
-   "source": "ThePaper.cn",
-   "type": "价格行情",
-   "url": "https://www.thepaper.cn/newsDetail_forward_34671293",
-   "company": "",
-   "material_ids": [
-    "FISHOIL"
-   ],
-   "matched_keywords": [
-    "鱼油"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_205d11fbcb42afa68586",
-   "date": "2026-12-10",
-   "published_at": "2026-12-10T18:52+08:00",
-   "fetched_at": "2026-12-12T05:45+08:00",
-   "title": "热点 | 猪价短期上涨后再返跌 生猪期货刷新历史新低",
-   "summary": "",
-   "source": "东方财富网",
-   "type": "价格行情",
-   "url": "https://emwap.eastmoney.com/a/202612103952139215.html",
-   "company": "",
-   "material_ids": [
-    "LH"
-   ],
-   "matched_keywords": [
-    "生猪",
-    "猪价"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_94b2a71990ea072e5f14",
-   "date": "2026-12-10",
-   "published_at": "2026-12-10T18:40+08:00",
-   "fetched_at": "2026-12-10T19:26+08:00",
-   "title": "每日猪讯12.10(供给宽松,挺价乏力,猪价低位弱势续跌。)",
-   "summary": "",
-   "source": "Sohu",
-   "type": "供需动态",
-   "url": "https://m.sohu.com/a/1113028588_122014422",
-   "company": "",
-   "material_ids": [
-    "LH"
-   ],
-   "matched_keywords": [
-    "猪价"
    ],
    "relevance_score": 8
   }
