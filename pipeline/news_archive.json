@@ -1,5 +1,123 @@
 [
  {
+  "id": "news_a4f4dab9679798b89c19",
+  "date": "2026-12-24",
+  "published_at": "2026-12-24T09:32+08:00",
+  "fetched_at": "2026-12-24T09:43+08:00",
+  "title": "国家统计局:12月中旬生猪(外三元)价格环比上涨1.0%",
+  "summary": "国家统计局对全国流通领域9大类50种重要生产资料市场价格的监测显示,2026年12月中旬与12月上旬相比,15种产品价格上涨,32种下降,3种持平。其中,生猪(外三元)价格为9.8元/千克,环比上涨1.0%。",
+  "source": "财联社",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/a/202612243963159616.html",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "生猪"
+  ],
+  "relevance_score": 12
+ },
+ {
+  "id": "news_65286d4da4b4084e32a5",
+  "date": "2026-12-24",
+  "published_at": "2026-12-24T09:21+08:00",
+  "fetched_at": "2026-12-24T09:43+08:00",
+  "title": "农产品 | 猪价震荡磨底 短期难以构成反转的条件",
+  "summary": "江西市场生猪主流成交价格10.6元/公斤,与22日相比报价上涨0.01元/公斤。整体来看,生猪主力2703合约跌至26年3月前期低点,主连合约期价创新低,猪价震荡磨底,短期难以构成反转的条件,关注元旦、春节前的技术性反弹表现,现货猪价上涨关注生猪期价能否持续跟涨。",
+  "source": "光大期货",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/a/202612243963142198.html",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "猪价",
+   "生猪"
+  ],
+  "relevance_score": 12
+ },
+ {
+  "id": "news_e051f0d9d9835a1175ab",
+  "date": "2026-12-24",
+  "published_at": "2026-12-24T09:20+08:00",
+  "fetched_at": "2026-12-24T09:43+08:00",
+  "title": "农产品 | 巴西天气风险有所下降 豆粕震荡风险加大",
+  "summary": "豆粕: 隔夜豆粕承压3000元/吨震荡,近期中国对美豆采购加速,同时欧盟零毁林法将于12月下旬生效,或削弱巴西豆粕竞争力,利好美豆粕出口,对美豆形成支持支撑。",
+  "source": "上海中期期货",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/a/202612243963132872.html",
+  "company": "",
+  "material_ids": [
+   "M"
+  ],
+  "matched_keywords": [
+   "豆粕"
+  ],
+  "relevance_score": 12
+ },
+ {
+  "id": "news_343b94558460a1feb64d",
+  "date": "2026-12-24",
+  "published_at": "2026-12-24T06:01+08:00",
+  "fetched_at": "2026-12-24T09:43+08:00",
+  "title": "12月24日猪价:高歌猛进!猪价“报复性”上涨,咋回事?",
+  "summary": "",
+  "source": "搜狐网",
+  "type": "价格行情",
+  "url": "https://www.sohu.com/a/1118897793_120238851",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "猪价"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_9ec5e23ef10eb296461e",
+  "date": "2026-12-24",
+  "published_at": "2026-12-24T05:50+08:00",
+  "fetched_at": "2026-12-24T09:43+08:00",
+  "title": "芝加哥大豆期货涨约1.4%,豆粕涨1.6%",
+  "summary": "CBOT玉米期货涨1.02%,报4.4725美元/蒲式耳。CBOT小麦期货涨1.1%,报5.5350美元/蒲式耳。",
+  "source": "每日经济新闻",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/a/202612243962696459.html",
+  "company": "",
+  "material_ids": [
+   "M",
+   "A"
+  ],
+  "matched_keywords": [
+   "豆粕",
+   "大豆"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_d8573e41a58298ed9749",
+  "date": "2026-12-24",
+  "published_at": "2026-12-24T05:27+08:00",
+  "fetched_at": "2026-12-24T09:43+08:00",
+  "title": "生猪出栏断档,猪价跌幅降低,猪价“大反扑”不远了?",
+  "summary": "",
+  "source": "手机网易网",
+  "type": "供需动态",
+  "url": "https://www.163.com/v/video/VW41SM2N6.html",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "生猪",
+   "猪价"
+  ],
+  "relevance_score": 8
+ },
+ {
   "id": "news_53b15efdf9d0a236f69b",
   "date": "2026-12-23",
   "published_at": "2026-12-23T22:40+08:00",
@@ -111,6 +229,26 @@
   ],
   "matched_keywords": [
    "豆油"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_0705dc59fc0df3e45c70",
+  "date": "2026-12-23",
+  "published_at": "2026-12-23T15:28+08:00",
+  "fetched_at": "2026-12-24T09:43+08:00",
+  "title": "【收评】生猪日内下跌0.80% 机构称生猪期价创新低,猪价震荡磨底短期难反转",
+  "summary": "",
+  "source": "同花顺财经",
+  "type": "价格行情",
+  "url": "https://m.10jqka.com.cn/20261223/c683184710.shtml",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "生猪",
+   "猪价"
   ],
   "relevance_score": 8
  },
@@ -9513,125 +9651,5 @@
    "生猪"
   ],
   "relevance_score": 11
- },
- {
-  "id": "news_6c65e69d33df3b6d803d",
-  "date": "2026-11-24",
-  "published_at": "2026-11-24T15:11+08:00",
-  "fetched_at": "2026-11-24T18:15+08:00",
-  "title": "农业农村部:11月第3周生猪价格回升、猪肉价格企稳",
-  "summary": "专家分析认为,上周养殖主体出栏节奏减缓,生猪价格回升;猪肉市场供应总体宽松,气温下降带动消费需求继续增加,猪肉价格企稳。展望后市,预计本周生猪和猪肉价格以稳为主、窄幅震荡。",
-  "source": "农业农村部",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611243938405718.html",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪",
-   "猪价",
-   "猪肉价格"
-  ],
-  "relevance_score": 12
- },
- {
-  "id": "news_fa0750d9b452610ef490",
-  "date": "2026-11-24",
-  "published_at": "2026-11-24T13:32+08:00",
-  "fetched_at": "2026-11-25T03:37+08:00",
-  "title": "9块钱的蟑螂粉,当蛋白粉卖!中国奶多到过剩,乳清蛋白90%靠进口",
-  "summary": "",
-  "source": "Sohu",
-  "type": "供需动态",
-  "url": "https://m.sohu.com/a/1105675069_122219919",
-  "company": "",
-  "material_ids": [
-   "WPC34",
-   "WPC80"
-  ],
-  "matched_keywords": [
-   "乳清蛋白"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_6361a9583575c828d359",
-  "date": "2026-11-24",
-  "published_at": "2026-11-24T12:29+08:00",
-  "fetched_at": "2026-11-26T07:13+08:00",
-  "title": "2026年11月24日大豆豆油价格:东北豆价总体持稳,豆油涨跌互现",
-  "summary": "",
-  "source": "腾讯新闻",
-  "type": "价格行情",
-  "url": "https://news.qq.com/rain/a/20261124A06VJU00",
-  "company": "",
-  "material_ids": [
-   "A",
-   "Y"
-  ],
-  "matched_keywords": [
-   "大豆",
-   "豆油"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_9592beb681dea51b10d0",
-  "date": "2026-11-24",
-  "published_at": "2026-11-24T12:22+08:00",
-  "fetched_at": "2026-11-27T16:56+08:00",
-  "title": "[天下财经]生猪产业观察 专家:明年二季度前后生猪市场供需关系将明显改善",
-  "summary": "",
-  "source": "央视网",
-  "type": "供需动态",
-  "url": "https://tv.cctv.com/2026/11/24/VIDER5uAbLAJApzJHr9b3tU9261124.shtml",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_8cc273dd4e0f957276cf",
-  "date": "2026-11-24",
-  "published_at": "2026-11-24T12:20+08:00",
-  "fetched_at": "2026-11-25T22:09+08:00",
-  "title": "[天下财经]生猪产业观察 养殖企业淘汰低产母猪 全国生猪产能加快调减",
-  "summary": "",
-  "source": "CCTV",
-  "type": "供需动态",
-  "url": "https://tv.cctv.com/2026/11/24/VIDERlz5qDE2HqYeV0T6RRPA261124.shtml",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_b86213b078446cb7a8e0",
-  "date": "2026-11-24",
-  "published_at": "2026-11-24T12:18+08:00",
-  "fetched_at": "2026-11-27T16:56+08:00",
-  "title": "[天下财经]生猪产业观察 全国生猪价格走低 养殖户降本增效应对行业挑战",
-  "summary": "",
-  "source": "央视网",
-  "type": "价格行情",
-  "url": "https://tv.cctv.com/2026/11/24/VIDEZ6TZEUnlS1Wdo6r2ucWx261124.shtml",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪",
-   "猪价"
-  ],
-  "relevance_score": 8
  }
 ]

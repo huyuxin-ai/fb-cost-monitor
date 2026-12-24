@@ -1,17 +1,15 @@
 {
- "updated_at": "2026-12-24T05:13+08:00",
+ "updated_at": "2026-12-24T09:43+08:00",
  "refresh_minutes": 30,
  "item_count": 200,
  "source_counts": {
-  "21世纪经济报道": 1,
   "21财经": 1,
   "BT财经": 1,
-  "DairyNews.today": 1,
   "Dairynews.today": 2,
   "IndexBox": 4,
   "Jiemian.com": 1,
   "Lesprom Network": 1,
-  "QQ News": 4,
+  "QQ News": 3,
   "Sohu": 11,
   "The Business Times": 1,
   "ThePaper.cn": 1,
@@ -20,6 +18,7 @@
   "Vietnam.vn": 1,
   "haijingshe.com": 1,
   "rceo.cn": 1,
+  "上海中期期货": 1,
   "东吴期货": 2,
   "东方财富": 1,
   "东方财富Choice数据": 1,
@@ -32,16 +31,16 @@
   "中财网": 1,
   "五矿期货": 2,
   "人民网": 1,
-  "光大期货": 2,
+  "光大期货": 3,
   "凤凰网": 3,
   "券商中国": 1,
   "华人头条": 1,
   "华声在线": 1,
   "南华期货": 1,
-  "南方财经网": 10,
+  "南方财经网": 8,
   "发现报告": 1,
   "同花顺": 8,
-  "同花顺财经": 14,
+  "同花顺财经": 15,
   "国家粮食和物资储备局": 6,
   "国际金融报": 1,
   "大河财立方": 1,
@@ -52,7 +51,8 @@
   "广州日报新花城": 1,
   "弘业期货": 2,
   "手机新浪网": 1,
-  "搜狐网": 3,
+  "手机网易网": 1,
+  "搜狐网": 4,
   "新京报": 1,
   "新华财经": 3,
   "新浪网": 1,
@@ -64,25 +64,142 @@
   "期货日报": 3,
   "正信期货": 1,
   "母婴行业观察": 1,
-  "每日经济新闻": 3,
+  "每日经济新闻": 4,
   "海报新闻": 1,
-  "深圳商报·读创": 1,
   "混沌天成期货": 2,
   "温州新闻网": 1,
   "澎湃新闻": 2,
   "瑞达期货": 1,
-  "界面新闻": 3,
+  "界面新闻": 2,
   "第一财经": 6,
   "经济日报": 3,
   "网易新闻客户端": 1,
   "证券之星": 14,
   "证券时报": 1,
   "证券时报网": 1,
-  "财联社": 4,
+  "财联社": 5,
   "财闻": 1,
   "아시아경제": 1
  },
  "items": [
+  {
+   "id": "news_a4f4dab9679798b89c19",
+   "date": "2026-12-24",
+   "published_at": "2026-12-24T09:32+08:00",
+   "fetched_at": "2026-12-24T09:43+08:00",
+   "title": "国家统计局:12月中旬生猪(外三元)价格环比上涨1.0%",
+   "summary": "国家统计局对全国流通领域9大类50种重要生产资料市场价格的监测显示,2026年12月中旬与12月上旬相比,15种产品价格上涨,32种下降,3种持平。其中,生猪(外三元)价格为9.8元/千克,环比上涨1.0%。",
+   "source": "财联社",
+   "type": "价格行情",
+   "url": "https://finance.eastmoney.com/a/202612243963159616.html",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "生猪"
+   ],
+   "relevance_score": 12
+  },
+  {
+   "id": "news_65286d4da4b4084e32a5",
+   "date": "2026-12-24",
+   "published_at": "2026-12-24T09:21+08:00",
+   "fetched_at": "2026-12-24T09:43+08:00",
+   "title": "农产品 | 猪价震荡磨底 短期难以构成反转的条件",
+   "summary": "江西市场生猪主流成交价格10.6元/公斤,与22日相比报价上涨0.01元/公斤。整体来看,生猪主力2703合约跌至26年3月前期低点,主连合约期价创新低,猪价震荡磨底,短期难以构成反转的条件,关注元旦、春节前的技术性反弹表现,现货猪价上涨关注生猪期价能否持续跟涨。",
+   "source": "光大期货",
+   "type": "价格行情",
+   "url": "https://finance.eastmoney.com/a/202612243963142198.html",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "猪价",
+    "生猪"
+   ],
+   "relevance_score": 12
+  },
+  {
+   "id": "news_e051f0d9d9835a1175ab",
+   "date": "2026-12-24",
+   "published_at": "2026-12-24T09:20+08:00",
+   "fetched_at": "2026-12-24T09:43+08:00",
+   "title": "农产品 | 巴西天气风险有所下降 豆粕震荡风险加大",
+   "summary": "豆粕: 隔夜豆粕承压3000元/吨震荡,近期中国对美豆采购加速,同时欧盟零毁林法将于12月下旬生效,或削弱巴西豆粕竞争力,利好美豆粕出口,对美豆形成支持支撑。",
+   "source": "上海中期期货",
+   "type": "价格行情",
+   "url": "https://finance.eastmoney.com/a/202612243963132872.html",
+   "company": "",
+   "material_ids": [
+    "M"
+   ],
+   "matched_keywords": [
+    "豆粕"
+   ],
+   "relevance_score": 12
+  },
+  {
+   "id": "news_343b94558460a1feb64d",
+   "date": "2026-12-24",
+   "published_at": "2026-12-24T06:01+08:00",
+   "fetched_at": "2026-12-24T09:43+08:00",
+   "title": "12月24日猪价:高歌猛进!猪价“报复性”上涨,咋回事?",
+   "summary": "",
+   "source": "搜狐网",
+   "type": "价格行情",
+   "url": "https://www.sohu.com/a/1118897793_120238851",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "猪价"
+   ],
+   "relevance_score": 8
+  },
+  {
+   "id": "news_9ec5e23ef10eb296461e",
+   "date": "2026-12-24",
+   "published_at": "2026-12-24T05:50+08:00",
+   "fetched_at": "2026-12-24T09:43+08:00",
+   "title": "芝加哥大豆期货涨约1.4%,豆粕涨1.6%",
+   "summary": "CBOT玉米期货涨1.02%,报4.4725美元/蒲式耳。CBOT小麦期货涨1.1%,报5.5350美元/蒲式耳。",
+   "source": "每日经济新闻",
+   "type": "价格行情",
+   "url": "https://finance.eastmoney.com/a/202612243962696459.html",
+   "company": "",
+   "material_ids": [
+    "M",
+    "A"
+   ],
+   "matched_keywords": [
+    "豆粕",
+    "大豆"
+   ],
+   "relevance_score": 8
+  },
+  {
+   "id": "news_d8573e41a58298ed9749",
+   "date": "2026-12-24",
+   "published_at": "2026-12-24T05:27+08:00",
+   "fetched_at": "2026-12-24T09:43+08:00",
+   "title": "生猪出栏断档,猪价跌幅降低,猪价“大反扑”不远了?",
+   "summary": "",
+   "source": "手机网易网",
+   "type": "供需动态",
+   "url": "https://www.163.com/v/video/VW41SM2N6.html",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "生猪",
+    "猪价"
+   ],
+   "relevance_score": 8
+  },
   {
    "id": "news_53b15efdf9d0a236f69b",
    "date": "2026-12-23",
@@ -195,6 +312,26 @@
    ],
    "matched_keywords": [
     "豆油"
+   ],
+   "relevance_score": 8
+  },
+  {
+   "id": "news_0705dc59fc0df3e45c70",
+   "date": "2026-12-23",
+   "published_at": "2026-12-23T15:28+08:00",
+   "fetched_at": "2026-12-24T09:43+08:00",
+   "title": "【收评】生猪日内下跌0.80% 机构称生猪期价创新低,猪价震荡磨底短期难反转",
+   "summary": "",
+   "source": "同花顺财经",
+   "type": "价格行情",
+   "url": "https://m.10jqka.com.cn/20261223/c683184710.shtml",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "生猪",
+    "猪价"
    ],
    "relevance_score": 8
   },
@@ -3804,140 +3941,6 @@
    ],
    "matched_keywords": [
     "鱼油"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_0b15cdd9f16e5617dca2",
-   "date": "2026-12-10",
-   "published_at": "2026-12-10T17:25+08:00",
-   "fetched_at": "2026-12-10T19:26+08:00",
-   "title": "李纪恒率全国人大农业农村委调研组围绕生猪产业高质量发展与气象法修订相关情况到海南开展专题调研",
-   "summary": "调研组肯定了海南省生猪产能近年保持在国家划定的合理区间内,合理平抑了生猪市场价格波动;气象法治保障体系持续完善,为开展防汛抗旱、科学应对各类灾害、扎实做好民生兜底服务筑牢了制度屏障。",
-   "source": "界面新闻",
-   "type": "价格行情",
-   "url": "https://finance.eastmoney.com/a/202612103952390873.html",
-   "company": "",
-   "material_ids": [
-    "LH"
-   ],
-   "matched_keywords": [
-    "生猪"
-   ],
-   "relevance_score": 11
-  },
-  {
-   "id": "news_91e80aaf9116ddd16516",
-   "date": "2026-12-10",
-   "published_at": "2026-12-10T16:28+08:00",
-   "fetched_at": "2026-12-10T19:26+08:00",
-   "title": "山姆鱼油大幅涨价近80%",
-   "summary": "山姆发布公告称,受原料产地政策与厄尔尼诺现象影响,鱼油原料生产持续承压,成本上涨。 今年以来,受厄尔尼诺现象影响,秘鲁鱼油原料市场正面临持续减产与供应紧张。多家研报数据显示,鱼油原料价格从5月的4100美元/吨,到11月超过12000美元/吨,半年多时间内加速上行。",
-   "source": "21世纪经济报道",
-   "type": "价格行情",
-   "url": "https://finance.eastmoney.com/a/202612103952337883.html",
-   "company": "",
-   "material_ids": [
-    "FISHOIL"
-   ],
-   "matched_keywords": [
-    "鱼油"
-   ],
-   "relevance_score": 12
-  },
-  {
-   "id": "news_334387ec16e768ad6a97",
-   "date": "2026-12-10",
-   "published_at": "2026-12-10T16:28+08:00",
-   "fetched_at": "2026-12-10T19:26+08:00",
-   "title": "11月猪价低位运行!新五丰商品猪报价刷新年内第二低点:行业低价潮延续,多家头部猪企销售收入同步下滑,年末消费旺季或带来短期托底",
-   "summary": "从多家上市猪企11月销售数据和行业公开信息来看,近期生猪价格整体呈现低位偏弱、同比大幅下行、环比继续回落,月内先探底后小幅修复的特征。",
-   "source": "深圳商报·读创",
-   "type": "价格行情",
-   "url": "https://finance.eastmoney.com/a/202612103952339981.html",
-   "company": "",
-   "material_ids": [
-    "LH"
-   ],
-   "matched_keywords": [
-    "猪价",
-    "生猪"
-   ],
-   "relevance_score": 12
-  },
-  {
-   "id": "news_9bc26a67cd45ba16cd73",
-   "date": "2026-12-10",
-   "published_at": "2026-12-10T15:43+08:00",
-   "fetched_at": "2026-12-10T19:26+08:00",
-   "title": "生猪主力合约收涨0.28%",
-   "summary": "21财经12月10日电,盘后期货数据显示,大连商品交易所的生猪主力合约收涨0.28%,收盘报9020.0元/吨,日内资金流出2.37亿元。其他相关指标见下表:",
-   "source": "南方财经网",
-   "type": "价格行情",
-   "url": "https://finance.eastmoney.com/a/202612103952290452.html",
-   "company": "",
-   "material_ids": [
-    "LH"
-   ],
-   "matched_keywords": [
-    "生猪"
-   ],
-   "relevance_score": 11
-  },
-  {
-   "id": "news_9332ecab7947a9e2c583",
-   "date": "2026-12-10",
-   "published_at": "2026-12-10T15:43+08:00",
-   "fetched_at": "2026-12-10T19:26+08:00",
-   "title": "玉米主力合约收涨0.94%",
-   "summary": "21财经12月10日电,盘后期货数据显示,大连商品交易所的玉米主力合约收涨0.94%,收盘报2148.0元/吨,日内资金流入2.11亿元。其他相关指标见下表:",
-   "source": "南方财经网",
-   "type": "价格行情",
-   "url": "https://finance.eastmoney.com/a/202612103952292154.html",
-   "company": "",
-   "material_ids": [
-    "C"
-   ],
-   "matched_keywords": [
-    "玉米"
-   ],
-   "relevance_score": 11
-  },
-  {
-   "id": "news_518d3b3ad5ec3599b9a9",
-   "date": "2026-12-10",
-   "published_at": "2026-12-10T15:21+08:00",
-   "fetched_at": "2026-12-10T19:26+08:00",
-   "title": "爱尔兰奶价平均每升44欧分,生产成本较2021年上涨约40%",
-   "summary": "",
-   "source": "DairyNews.today",
-   "type": "价格行情",
-   "url": "https://dairynews.today/cn/news/irish_dairy_milk_averages_44_cents_litre_production_costs_rise_about_40_since_2021_7595986.html",
-   "company": "",
-   "material_ids": [
-    "RAW_MILK"
-   ],
-   "matched_keywords": [
-    "奶价"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_afb51b771a325f1c0c9c",
-   "date": "2026-12-10",
-   "published_at": "2026-12-10T15:07+08:00",
-   "fetched_at": "2026-12-11T12:38+08:00",
-   "title": "生猪跌破成本一头亏几百,菜市场价格为啥没跟着降",
-   "summary": "",
-   "source": "QQ News",
-   "type": "价格行情",
-   "url": "https://news.qq.com/rain/a/20261210A0AG4100",
-   "company": "",
-   "material_ids": [
-    "LH"
-   ],
-   "matched_keywords": [
-    "生猪"
    ],
    "relevance_score": 8
   }
