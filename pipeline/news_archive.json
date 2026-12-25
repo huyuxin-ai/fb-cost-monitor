@@ -1,5 +1,24 @@
 [
  {
+  "id": "news_ce14c2696cc9337a6847",
+  "date": "2026-12-26",
+  "published_at": "2026-12-26T00:19+08:00",
+  "fetched_at": "2026-12-26T05:27+08:00",
+  "title": "东北猪价旺季不旺,1月供需变化决定走势",
+  "summary": "",
+  "source": "搜狐网",
+  "type": "供需动态",
+  "url": "https://m.sohu.com/a/1119936837_122014422",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "猪价"
+  ],
+  "relevance_score": 8
+ },
+ {
   "id": "news_4c6738f3cc355e098fcd",
   "date": "2026-12-25",
   "published_at": "2026-12-25T16:24+08:00",
@@ -9627,24 +9646,5 @@
    "生猪"
   ],
   "relevance_score": 8
- },
- {
-  "id": "news_c588ebe0a367e6b4767c",
-  "date": "2026-11-25",
-  "published_at": "2026-11-25T05:51+08:00",
-  "fetched_at": "2026-11-25T11:59+08:00",
-  "title": "CBOT农产品期货主力合约收盘多数上涨,大豆期货涨0.28%",
-  "summary": "当地时间11月24日,芝加哥期货交易所(CBOT)农产品期货主力合约收盘多数上涨,大豆期货涨0.28%报1232.25美分/蒲式耳,玉米期货涨0.11%报450.25美分/蒲式耳,小麦期货跌1.13%报588.75美分/蒲式耳。",
-  "source": "每日经济新闻",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611253938882491.html",
-  "company": "",
-  "material_ids": [
-   "A"
-  ],
-  "matched_keywords": [
-   "大豆"
-  ],
-  "relevance_score": 12
  }
 ]

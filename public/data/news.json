@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T16:43+08:00",
+ "updated_at": "2026-12-26T05:27+08:00",
  "refresh_minutes": 30,
  "item_count": 200,
  "source_counts": {
@@ -32,7 +32,7 @@
   "人民网": 1,
   "光大期货": 3,
   "农业农村部": 1,
-  "凤凰网": 3,
+  "凤凰网": 2,
   "券商中国": 1,
   "华人头条": 1,
   "华声在线": 1,
@@ -50,7 +50,7 @@
   "弘业期货": 2,
   "手机新浪网": 1,
   "手机网易网": 1,
-  "搜狐网": 4,
+  "搜狐网": 5,
   "新京报": 1,
   "新华财经": 2,
   "新浪财经": 25,
@@ -78,6 +78,25 @@
   "아시아경제": 1
  },
  "items": [
+  {
+   "id": "news_ce14c2696cc9337a6847",
+   "date": "2026-12-26",
+   "published_at": "2026-12-26T00:19+08:00",
+   "fetched_at": "2026-12-26T05:27+08:00",
+   "title": "东北猪价旺季不旺,1月供需变化决定走势",
+   "summary": "",
+   "source": "搜狐网",
+   "type": "供需动态",
+   "url": "https://m.sohu.com/a/1119936837_122014422",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "猪价"
+   ],
+   "relevance_score": 8
+  },
   {
    "id": "news_4c6738f3cc355e098fcd",
    "date": "2026-12-25",
@@ -3908,25 +3927,6 @@
    "source": "Jiemian.com",
    "type": "价格行情",
    "url": "https://www.jiemian.com/article/15434747.html",
-   "company": "",
-   "material_ids": [
-    "FISHOIL"
-   ],
-   "matched_keywords": [
-    "鱼油"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_66f62c2533cd0a70e6e9",
-   "date": "2026-12-11",
-   "published_at": "2026-12-11T12:08+08:00",
-   "fetched_at": "2026-12-14T16:41+08:00",
-   "title": "热卖的鱼油直接涨了100元,还限购!山姆官方:受厄尔尼诺影响,成本上涨",
-   "summary": "",
-   "source": "凤凰网",
-   "type": "价格行情",
-   "url": "https://feng.ifeng.com/c/8ylbKX3oYvk",
    "company": "",
    "material_ids": [
     "FISHOIL"
