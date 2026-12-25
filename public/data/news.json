@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T09:36+08:00",
+ "updated_at": "2026-12-25T16:43+08:00",
  "refresh_minutes": 30,
  "item_count": 200,
  "source_counts": {
@@ -16,7 +16,6 @@
   "VOI.ID": 1,
   "Vietnam.vn": 1,
   "haijingshe.com": 1,
-  "rceo.cn": 1,
   "一德期货": 1,
   "上海中期期货": 2,
   "东吴期货": 2,
@@ -40,11 +39,10 @@
   "南方财经网": 8,
   "发现报告": 1,
   "同花顺": 8,
-  "同花顺财经": 17,
-  "国家粮食和物资储备局": 6,
+  "同花顺财经": 18,
+  "国家粮食和物资储备局": 7,
   "国际金融报": 1,
   "大河财立方": 1,
-  "央视新闻客户端": 1,
   "富途牛牛": 1,
   "导油网": 2,
   "川观新闻": 1,
@@ -55,14 +53,13 @@
   "搜狐网": 4,
   "新京报": 1,
   "新华财经": 2,
-  "新浪财经": 24,
+  "新浪财经": 25,
   "新浪财经_金融信息服务商": 1,
   "新湖期货": 1,
   "旅日侨网": 1,
   "时代周报": 2,
   "期货日报": 2,
   "正信期货": 1,
-  "母婴行业观察": 1,
   "每日经济新闻": 4,
   "海报新闻": 1,
   "混沌天成期货": 2,
@@ -81,6 +78,63 @@
   "아시아경제": 1
  },
  "items": [
+  {
+   "id": "news_4c6738f3cc355e098fcd",
+   "date": "2026-12-25",
+   "published_at": "2026-12-25T16:24+08:00",
+   "fetched_at": "2026-12-25T16:43+08:00",
+   "title": "光大期货1225热点追踪:以史为鉴 猪价2027年能否迎来修复?",
+   "summary": "1225热点追踪:以史为鉴:猪价2027年能否迎来修复?",
+   "source": "新浪财经",
+   "type": "价格行情",
+   "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-25/doc-inkfivks0854223.shtml",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "猪价"
+   ],
+   "relevance_score": 12
+  },
+  {
+   "id": "news_9db31feaa3cae34af9bb",
+   "date": "2026-12-25",
+   "published_at": "2026-12-25T11:47+08:00",
+   "fetched_at": "2026-12-25T16:43+08:00",
+   "title": "【现货】12月24日马来西亚棕榈油现货价格汇总",
+   "summary": "",
+   "source": "同花顺财经",
+   "type": "价格行情",
+   "url": "https://news.10jqka.com.cn/20261225/c683224658.shtml",
+   "company": "",
+   "material_ids": [
+    "P"
+   ],
+   "matched_keywords": [
+    "棕榈油"
+   ],
+   "relevance_score": 8
+  },
+  {
+   "id": "news_514f010c246e2f107d9a",
+   "date": "2026-12-25",
+   "published_at": "2026-12-25T10:29+08:00",
+   "fetched_at": "2026-12-25T16:43+08:00",
+   "title": "本周菜籽粕现货价格上涨",
+   "summary": "受下游企业逢低补库拉动,本周菜籽粕现货市场提货量小幅增加,叠加期货价格走高和进口成本增加等影响,现货价格小幅上涨。12月24日,沿海地区普通蛋白菜籽粕现货价格2340~2400元/吨,较上周同期上涨60~80元/吨;两广地区现货基差报价RM05+110~120元/吨。",
+   "source": "国家粮食和物资储备局",
+   "type": "价格行情",
+   "url": "https://finance.eastmoney.com/a/202612253964211157.html",
+   "company": "",
+   "material_ids": [
+    "RM"
+   ],
+   "matched_keywords": [
+    "菜籽粕"
+   ],
+   "relevance_score": 12
+  },
   {
    "id": "news_50706e5f10ba0115a948",
    "date": "2026-12-25",
@@ -3873,63 +3927,6 @@
    "source": "凤凰网",
    "type": "价格行情",
    "url": "https://feng.ifeng.com/c/8ylbKX3oYvk",
-   "company": "",
-   "material_ids": [
-    "FISHOIL"
-   ],
-   "matched_keywords": [
-    "鱼油"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_5b47e9660def7f1d477a",
-   "date": "2026-12-11",
-   "published_at": "2026-12-11T11:39+08:00",
-   "fetched_at": "2026-12-11T12:38+08:00",
-   "title": "一线调研丨从30天到11天 一船大豆如何提速入川?",
-   "summary": "特别是夏季,温度高了大豆很容易产生热损,会导致大豆里蛋白和油脂的损失,可能途中会增加5%的热损。 少换一次船,就少一次损耗;这笔账,货主自己算得最清楚。货运量越大,节约的需求就越迫切。所以对很多大宗商品的货主来说,这是一次全新的、能够更快完成运输的选择。",
-   "source": "央视新闻客户端",
-   "type": "供需动态",
-   "url": "https://finance.eastmoney.com/a/202612113953329396.html",
-   "company": "",
-   "material_ids": [
-    "A"
-   ],
-   "matched_keywords": [
-    "大豆"
-   ],
-   "relevance_score": 11
-  },
-  {
-   "id": "news_ef13a0c468c3f501121b",
-   "date": "2026-12-11",
-   "published_at": "2026-12-11T11:31+08:00",
-   "fetched_at": "2026-12-11T12:38+08:00",
-   "title": "一瓶鱼油涨78%、多品牌反应分化:成本压力下,品牌定价权开始可验证",
-   "summary": "",
-   "source": "rceo.cn",
-   "type": "供需动态",
-   "url": "https://rceo.cn/inews/8140",
-   "company": "",
-   "material_ids": [
-    "FISHOIL"
-   ],
-   "matched_keywords": [
-    "鱼油"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_c50f16db6c4e229df3da",
-   "date": "2026-12-11",
-   "published_at": "2026-12-11T10:22+08:00",
-   "fetched_at": "2026-12-11T12:38+08:00",
-   "title": "金凯撒、山姆MM都在涨价!这波鱼油原料危机到底怎么破?",
-   "summary": "",
-   "source": "母婴行业观察",
-   "type": "价格行情",
-   "url": "https://www.myguancha.com/post/28179.html",
    "company": "",
    "material_ids": [
     "FISHOIL"

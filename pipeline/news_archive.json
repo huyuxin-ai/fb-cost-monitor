@@ -1,5 +1,81 @@
 [
  {
+  "id": "news_4c6738f3cc355e098fcd",
+  "date": "2026-12-25",
+  "published_at": "2026-12-25T16:24+08:00",
+  "fetched_at": "2026-12-25T16:43+08:00",
+  "title": "光大期货1225热点追踪:以史为鉴 猪价2027年能否迎来修复?",
+  "summary": "1225热点追踪:以史为鉴:猪价2027年能否迎来修复?",
+  "source": "新浪财经",
+  "type": "价格行情",
+  "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-25/doc-inkfivks0854223.shtml",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "猪价"
+  ],
+  "relevance_score": 12
+ },
+ {
+  "id": "news_1bd6ac3001e5051bed8e",
+  "date": "2026-12-25",
+  "published_at": "2026-12-25T13:38+08:00",
+  "fetched_at": "2026-12-25T16:43+08:00",
+  "title": "聚酯瓶片:成本先强后弱,后市价格或窄幅偏弱_期市动态",
+  "summary": "",
+  "source": "中金在线",
+  "type": "价格行情",
+  "url": "http://futures.cnfol.com/qishidongtai/20261225/32454623.shtml",
+  "company": "",
+  "material_ids": [
+   "PR"
+  ],
+  "matched_keywords": [
+   "聚酯瓶片"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_9db31feaa3cae34af9bb",
+  "date": "2026-12-25",
+  "published_at": "2026-12-25T11:47+08:00",
+  "fetched_at": "2026-12-25T16:43+08:00",
+  "title": "【现货】12月24日马来西亚棕榈油现货价格汇总",
+  "summary": "",
+  "source": "同花顺财经",
+  "type": "价格行情",
+  "url": "https://news.10jqka.com.cn/20261225/c683224658.shtml",
+  "company": "",
+  "material_ids": [
+   "P"
+  ],
+  "matched_keywords": [
+   "棕榈油"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_514f010c246e2f107d9a",
+  "date": "2026-12-25",
+  "published_at": "2026-12-25T10:29+08:00",
+  "fetched_at": "2026-12-25T16:43+08:00",
+  "title": "本周菜籽粕现货价格上涨",
+  "summary": "受下游企业逢低补库拉动,本周菜籽粕现货市场提货量小幅增加,叠加期货价格走高和进口成本增加等影响,现货价格小幅上涨。12月24日,沿海地区普通蛋白菜籽粕现货价格2340~2400元/吨,较上周同期上涨60~80元/吨;两广地区现货基差报价RM05+110~120元/吨。",
+  "source": "国家粮食和物资储备局",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/a/202612253964211157.html",
+  "company": "",
+  "material_ids": [
+   "RM"
+  ],
+  "matched_keywords": [
+   "菜籽粕"
+  ],
+  "relevance_score": 12
+ },
+ {
   "id": "news_50706e5f10ba0115a948",
   "date": "2026-12-25",
   "published_at": "2026-12-25T08:53+08:00",
@@ -9570,81 +9646,5 @@
    "大豆"
   ],
   "relevance_score": 12
- },
- {
-  "id": "news_8a08dee1de3ac352bc98",
-  "date": "2026-11-25",
-  "published_at": "2026-11-25T01:41+08:00",
-  "fetched_at": "2026-11-26T02:44+08:00",
-  "title": "无糖维生素C市场展望2035:清洁标签免疫需求驱动增长 - 新闻和统计",
-  "summary": "",
-  "source": "IndexBox",
-  "type": "供需动态",
-  "url": "https://www.indexbox.io/zh-hans/blog/sugar-free-vitamin-c-market-forecast-to-2035-demand-accelerates-on-clean-label-immunity-and-sugar-reduction-trends/",
-  "company": "",
-  "material_ids": [
-   "VC"
-  ],
-  "matched_keywords": [
-   "维生素c"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_e84ba4222f403419bd45",
-  "date": "2026-11-24",
-  "published_at": "2026-11-24T19:44+08:00",
-  "fetched_at": "2026-11-25T03:37+08:00",
-  "title": "Tide:奶价下跌,奶场盈亏平衡成本预计上涨11.5%",
-  "summary": "",
-  "source": "Dairynews.today",
-  "type": "价格行情",
-  "url": "https://dairynews.today/cn/news/tide_dairy_break_even_costs_forecast_to_rise_11_5_as_milk_prices_fall_3960111.html",
-  "company": "",
-  "material_ids": [
-   "RAW_MILK"
-  ],
-  "matched_keywords": [
-   "奶价"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_99fa13f6ee27996168e6",
-  "date": "2026-11-24",
-  "published_at": "2026-11-24T19:44+08:00",
-  "fetched_at": "2026-11-25T03:37+08:00",
-  "title": "生猪期货,尾盘异动!资金开始提前布局→",
-  "summary": "",
-  "source": "Sohu",
-  "type": "价格行情",
-  "url": "https://m.sohu.com/a/1105846178_114984",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_9841a1bbe172aee0e80e",
-  "date": "2026-11-24",
-  "published_at": "2026-11-24T19:22+08:00",
-  "fetched_at": "2026-11-25T03:37+08:00",
-  "title": "印度马哈拉施特拉邦奶价12年上涨约68%",
-  "summary": "",
-  "source": "Dairynews.today",
-  "type": "价格行情",
-  "url": "https://dairynews.today/cn/news/milk_prices_in_maharashtra_rise_around_68_over_12_years_9846487.html",
-  "company": "",
-  "material_ids": [
-   "RAW_MILK"
-  ],
-  "matched_keywords": [
-   "奶价"
-  ],
-  "relevance_score": 8
  }
 ]
