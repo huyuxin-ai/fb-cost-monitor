@@ -1,5 +1,119 @@
 [
  {
+  "id": "news_50706e5f10ba0115a948",
+  "date": "2026-12-25",
+  "published_at": "2026-12-25T08:53+08:00",
+  "fetched_at": "2026-12-25T09:36+08:00",
+  "title": "农产品 | 巴西天气风险有所下降 豆粕震荡风险加大",
+  "summary": "豆粕: 隔夜豆粕承压3000元/吨回调,近期中国对美豆采购加速,同时欧盟零毁林法将于12月下旬生效,或削弱巴西豆粕竞争力,利好美豆粕出口,对美豆形成支持支撑。",
+  "source": "上海中期期货",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/a/202612253963986286.html",
+  "company": "",
+  "material_ids": [
+   "M"
+  ],
+  "matched_keywords": [
+   "豆粕"
+  ],
+  "relevance_score": 12
+ },
+ {
+  "id": "news_0994736739735f276de9",
+  "date": "2026-12-25",
+  "published_at": "2026-12-25T08:49+08:00",
+  "fetched_at": "2026-12-25T09:36+08:00",
+  "title": "能化 | PTA预计仍可能偏去库",
+  "summary": "近期利润有所修复,驱动暂无,绝对价格跟随成本运行。 PR: 供需方面:供应方面,开工环比持稳,后期边际预期有降低。需求方面,瓶片进入淡季。估值方面,近期现货加工差有修复。驱动暂无,绝对价格上瓶片跟随原料运行。",
+  "source": "一德期货",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/a/202612253963970144.html",
+  "company": "",
+  "material_ids": [
+   "TA"
+  ],
+  "matched_keywords": [
+   "pta"
+  ],
+  "relevance_score": 7
+ },
+ {
+  "id": "news_d0048283bce9400ab0bd",
+  "date": "2026-12-25",
+  "published_at": "2026-12-25T08:24+08:00",
+  "fetched_at": "2026-12-25T09:36+08:00",
+  "title": "强降雨损毁路桥设施,巴西南马托格罗索州大豆收割外运面临挑战",
+  "summary": "来源:金十期货 据Agrolink报道,过去几个月,巴西南马托格罗索州遭遇强降雨天气,交通运输基础设施成为当地农业界关注的焦点。随着大豆收割预计将在未来几周内启动...",
+  "source": "新浪财经",
+  "type": "价格行情",
+  "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-25/doc-inkfhyft7228527.shtml",
+  "company": "",
+  "material_ids": [
+   "A"
+  ],
+  "matched_keywords": [
+   "大豆"
+  ],
+  "relevance_score": 11
+ },
+ {
+  "id": "news_1dc1945cb77522cc4f57",
+  "date": "2026-12-25",
+  "published_at": "2026-12-25T08:19+08:00",
+  "fetched_at": "2026-12-25T09:36+08:00",
+  "title": "【现货】12月25日全国生猪现货价格汇总",
+  "summary": "",
+  "source": "同花顺财经",
+  "type": "价格行情",
+  "url": "http://news.10jqka.com.cn/20261225/c683256107.shtml",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "生猪"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_c3280b61a0c36017a0a9",
+  "date": "2026-12-25",
+  "published_at": "2026-12-25T07:37+08:00",
+  "fetched_at": "2026-12-25T09:36+08:00",
+  "title": "中金:政策去产能叠加市场去产能 生猪供给或得以实质出清 提供者 智通财经",
+  "summary": "",
+  "source": "英为财情 Investing.com",
+  "type": "政策与供应",
+  "url": "https://cn.investing.com/news/stock-market-news/article-3728021",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "生猪"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_0fe182b268beb2ab5f8b",
+  "date": "2026-12-25",
+  "published_at": "2026-12-25T04:35+08:00",
+  "fetched_at": "2026-12-25T09:36+08:00",
+  "title": "12月25日猪价:风向大变!猪价“3连涨”上涨2.3%后,恢复下跌?",
+  "summary": "",
+  "source": "QQ News",
+  "type": "价格行情",
+  "url": "https://news.qq.com/rain/a/20261224A0H2EO00",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "猪价"
+  ],
+  "relevance_score": 8
+ },
+ {
   "id": "news_9ac4cfd7cdc8932da46c",
   "date": "2026-12-24",
   "published_at": "2026-12-24T16:35+08:00",
@@ -9532,123 +9646,5 @@
    "奶价"
   ],
   "relevance_score": 8
- },
- {
-  "id": "news_669a8f08bf774691f26b",
-  "date": "2026-11-24",
-  "published_at": "2026-11-24T17:22+08:00",
-  "fetched_at": "2026-11-27T08:23+08:00",
-  "title": "[正点财经]生猪产业观察 专家:明年二季度前后生猪市场供需关系将明显改善",
-  "summary": "",
-  "source": "央视网",
-  "type": "供需动态",
-  "url": "https://tv.cctv.com/2026/11/24/VIDE1eKcAp4XXCo42aYD5Bm5261124.shtml",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_8c6c66c706fa1e5c893f",
-  "date": "2026-11-24",
-  "published_at": "2026-11-24T17:20+08:00",
-  "fetched_at": "2026-11-25T22:09+08:00",
-  "title": "[正点财经]生猪产业观察 养殖企业淘汰低产母猪 全国生猪产能加快调减",
-  "summary": "",
-  "source": "央视网",
-  "type": "供需动态",
-  "url": "https://tv.cctv.com/2026/11/24/VIDE9uFamqyKDInXMIGdB0ya261124.shtml",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_8e86590db541da8f175c",
-  "date": "2026-11-24",
-  "published_at": "2026-11-24T17:18+08:00",
-  "fetched_at": "2026-11-25T22:09+08:00",
-  "title": "[正点财经]生猪产业观察 全国生猪价格走低 养殖户降本增效应对行业挑战",
-  "summary": "",
-  "source": "央视网",
-  "type": "价格行情",
-  "url": "https://tv.cctv.com/2026/11/24/VIDE2i0ht1wJMmacTEkibW0B261124.shtml",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪",
-   "猪价"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_97777a4e0fc03fc0476d",
-  "date": "2026-11-24",
-  "published_at": "2026-11-24T16:47+08:00",
-  "fetched_at": "2026-11-24T18:15+08:00",
-  "title": "猪价结束连续六周下行,接下来走势如何?",
-  "summary": "农业农村部最新公布数据显示,11月第三周全国生猪价格为每公斤9.95元,环比上涨1.4%,也结束了10月份以来连续6周下降的走势。 卓创资讯数据也显示,11月中旬随着多地降温推动消费增量,叠加部分地区疫病收尾后出栏节奏放缓,供应端缩量支撑猪价连续反弹。",
-  "source": "界面新闻",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611243938486338.html",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "猪价",
-   "生猪"
-  ],
-  "relevance_score": 12
- },
- {
-  "id": "news_1b9048017acfb4710ded",
-  "date": "2026-11-24",
-  "published_at": "2026-11-24T16:37+08:00",
-  "fetched_at": "2026-11-25T03:37+08:00",
-  "title": "明年或迎猪价拐点 猪价有望稳步、温和回升",
-  "summary": "农业农村部数据显示,11月第三周全国生猪价格为每公斤9.95元,环比上涨1.4%,也结束了10月份以来连续6周下降的走势。",
-  "source": "央视财经",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611243938740737.html",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "猪价",
-   "生猪"
-  ],
-  "relevance_score": 11
- },
- {
-  "id": "news_468811edd2b5b52b56c5",
-  "date": "2026-11-24",
-  "published_at": "2026-11-24T16:24+08:00",
-  "fetched_at": "2026-11-24T18:15+08:00",
-  "title": "明年或迎猪价拐点",
-  "summary": "据农业农村部监测,10月份以来,全国生猪价格走低,养殖处于亏损区间。10月份全国生猪价格为每公斤10.77元,环比下降5.7%,同比下降14.3%,10月份全国自繁自养养殖户出栏一头生猪平均亏损200元左右。",
-  "source": "央视财经",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611243938457022.html",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "猪价",
-   "生猪"
-  ],
-  "relevance_score": 11
  }
 ]

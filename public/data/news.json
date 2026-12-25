@@ -1,16 +1,15 @@
 {
- "updated_at": "2026-12-24T23:52+08:00",
+ "updated_at": "2026-12-25T09:36+08:00",
  "refresh_minutes": 30,
  "item_count": 200,
  "source_counts": {
   "21财经": 1,
-  "BT财经": 1,
   "Dairynews.today": 2,
   "IndexBox": 4,
   "Jiemian.com": 1,
   "Lesprom Network": 1,
   "Moomoo": 1,
-  "QQ News": 3,
+  "QQ News": 4,
   "Sohu": 10,
   "The Business Times": 1,
   "TradingView": 1,
@@ -18,7 +17,8 @@
   "Vietnam.vn": 1,
   "haijingshe.com": 1,
   "rceo.cn": 1,
-  "上海中期期货": 1,
+  "一德期货": 1,
+  "上海中期期货": 2,
   "东吴期货": 2,
   "东方财富": 1,
   "东方财富Choice数据": 1,
@@ -37,7 +37,6 @@
   "券商中国": 1,
   "华人头条": 1,
   "华声在线": 1,
-  "南华期货": 1,
   "南方财经网": 8,
   "发现报告": 1,
   "同花顺": 8,
@@ -61,7 +60,7 @@
   "新湖期货": 1,
   "旅日侨网": 1,
   "时代周报": 2,
-  "期货日报": 3,
+  "期货日报": 2,
   "正信期货": 1,
   "母婴行业观察": 1,
   "每日经济新闻": 4,
@@ -70,9 +69,10 @@
   "澎湃新闻": 2,
   "瑞达期货": 1,
   "界面新闻": 2,
-  "第一财经": 6,
+  "第一财经": 5,
   "经济日报": 3,
   "网易新闻客户端": 1,
+  "英为财情 Investing.com": 1,
   "证券之星": 14,
   "证券时报": 1,
   "证券时报网": 1,
@@ -81,6 +81,101 @@
   "아시아경제": 1
  },
  "items": [
+  {
+   "id": "news_50706e5f10ba0115a948",
+   "date": "2026-12-25",
+   "published_at": "2026-12-25T08:53+08:00",
+   "fetched_at": "2026-12-25T09:36+08:00",
+   "title": "农产品 | 巴西天气风险有所下降 豆粕震荡风险加大",
+   "summary": "豆粕: 隔夜豆粕承压3000元/吨回调,近期中国对美豆采购加速,同时欧盟零毁林法将于12月下旬生效,或削弱巴西豆粕竞争力,利好美豆粕出口,对美豆形成支持支撑。",
+   "source": "上海中期期货",
+   "type": "价格行情",
+   "url": "https://finance.eastmoney.com/a/202612253963986286.html",
+   "company": "",
+   "material_ids": [
+    "M"
+   ],
+   "matched_keywords": [
+    "豆粕"
+   ],
+   "relevance_score": 12
+  },
+  {
+   "id": "news_0994736739735f276de9",
+   "date": "2026-12-25",
+   "published_at": "2026-12-25T08:49+08:00",
+   "fetched_at": "2026-12-25T09:36+08:00",
+   "title": "能化 | PTA预计仍可能偏去库",
+   "summary": "近期利润有所修复,驱动暂无,绝对价格跟随成本运行。 PR: 供需方面:供应方面,开工环比持稳,后期边际预期有降低。需求方面,瓶片进入淡季。估值方面,近期现货加工差有修复。驱动暂无,绝对价格上瓶片跟随原料运行。",
+   "source": "一德期货",
+   "type": "价格行情",
+   "url": "https://finance.eastmoney.com/a/202612253963970144.html",
+   "company": "",
+   "material_ids": [
+    "TA"
+   ],
+   "matched_keywords": [
+    "pta"
+   ],
+   "relevance_score": 7
+  },
+  {
+   "id": "news_d0048283bce9400ab0bd",
+   "date": "2026-12-25",
+   "published_at": "2026-12-25T08:24+08:00",
+   "fetched_at": "2026-12-25T09:36+08:00",
+   "title": "强降雨损毁路桥设施,巴西南马托格罗索州大豆收割外运面临挑战",
+   "summary": "来源:金十期货 据Agrolink报道,过去几个月,巴西南马托格罗索州遭遇强降雨天气,交通运输基础设施成为当地农业界关注的焦点。随着大豆收割预计将在未来几周内启动...",
+   "source": "新浪财经",
+   "type": "价格行情",
+   "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-25/doc-inkfhyft7228527.shtml",
+   "company": "",
+   "material_ids": [
+    "A"
+   ],
+   "matched_keywords": [
+    "大豆"
+   ],
+   "relevance_score": 11
+  },
+  {
+   "id": "news_c3280b61a0c36017a0a9",
+   "date": "2026-12-25",
+   "published_at": "2026-12-25T07:37+08:00",
+   "fetched_at": "2026-12-25T09:36+08:00",
+   "title": "中金:政策去产能叠加市场去产能 生猪供给或得以实质出清 提供者 智通财经",
+   "summary": "",
+   "source": "英为财情 Investing.com",
+   "type": "政策与供应",
+   "url": "https://cn.investing.com/news/stock-market-news/article-3728021",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "生猪"
+   ],
+   "relevance_score": 8
+  },
+  {
+   "id": "news_0fe182b268beb2ab5f8b",
+   "date": "2026-12-25",
+   "published_at": "2026-12-25T04:35+08:00",
+   "fetched_at": "2026-12-25T09:36+08:00",
+   "title": "12月25日猪价:风向大变!猪价“3连涨”上涨2.3%后,恢复下跌?",
+   "summary": "",
+   "source": "QQ News",
+   "type": "价格行情",
+   "url": "https://news.qq.com/rain/a/20261224A0H2EO00",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "猪价"
+   ],
+   "relevance_score": 8
+  },
   {
    "id": "news_9ac4cfd7cdc8932da46c",
    "date": "2026-12-24",
@@ -3835,102 +3930,6 @@
    "source": "母婴行业观察",
    "type": "价格行情",
    "url": "https://www.myguancha.com/post/28179.html",
-   "company": "",
-   "material_ids": [
-    "FISHOIL"
-   ],
-   "matched_keywords": [
-    "鱼油"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_1be9dab6fea5a872e3c9",
-   "date": "2026-12-11",
-   "published_at": "2026-12-11T10:14+08:00",
-   "fetched_at": "2026-12-11T12:38+08:00",
-   "title": "华泰期货:需求缓慢回升,猪价震荡运行",
-   "summary": "来源:华泰期货 作者: 薛钧元 生猪观点 市场要闻与重要数据 期货方面,昨日收盘生猪 2703 合约9020元/吨,较前交易日变动+150.00元/吨,幅度+1.69%。",
-   "source": "新浪财经",
-   "type": "价格行情",
-   "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-11/doc-inkctktp3452285.shtml",
-   "company": "",
-   "material_ids": [
-    "LH"
-   ],
-   "matched_keywords": [
-    "猪价",
-    "生猪"
-   ],
-   "relevance_score": 12
-  },
-  {
-   "id": "news_1e322f75d4ba22cfc690",
-   "date": "2026-12-11",
-   "published_at": "2026-12-11T10:09+08:00",
-   "fetched_at": "2026-12-11T12:38+08:00",
-   "title": "农产品 | 玉米低位反弹 淀粉弱势整理",
-   "summary": "玉米、玉米淀粉:玉米低位反弹,淀粉弱势整理 【期货盘面】上一交易日玉米主力合约低位反弹,收于2156元/吨,涨幅0.33%,脱离阶段低位;淀粉主力合约收于2395元/吨,涨幅0.29%,自低位小幅回升;玉米-淀粉价差-239元/吨,与前一日持平。",
-   "source": "南华期货",
-   "type": "价格行情",
-   "url": "https://finance.eastmoney.com/a/202612113953276445.html",
-   "company": "",
-   "material_ids": [
-    "C"
-   ],
-   "matched_keywords": [
-    "玉米"
-   ],
-   "relevance_score": 12
-  },
-  {
-   "id": "news_5e6eb96f79cd62be95b0",
-   "date": "2026-12-11",
-   "published_at": "2026-12-11T08:32+08:00",
-   "fetched_at": "2026-12-11T12:38+08:00",
-   "title": "中信证券:2026年原奶供需拐点显现 看好2027~2028年原奶周期上行",
-   "summary": "未来2年原奶周期上行,头部乳企价格有望迎来诸多利好: 1)竞争缓和、龙头份额回升,头部乳企在本轮原奶周期下行中,我们估算各自的常温液奶份额估算均下降了~5ppts; 2)产品吨价提升,过往原奶周期上行中,减促、产品结构升级以及直接提价推动了头部乳企吨价快速上涨; 3)牧场受益增加",
-   "source": "第一财经",
-   "type": "价格行情",
-   "url": "https://finance.eastmoney.com/a/202612113953031219.html",
-   "company": "",
-   "material_ids": [
-    "RAW_MILK"
-   ],
-   "matched_keywords": [
-    "原奶"
-   ],
-   "relevance_score": 12
-  },
-  {
-   "id": "news_c42560650998356aaba1",
-   "date": "2026-12-11",
-   "published_at": "2026-12-11T08:19+08:00",
-   "fetched_at": "2026-12-11T12:38+08:00",
-   "title": "PTA加工费高位运行",
-   "summary": "近期PTA期货价格震荡整理,现货价格重心下移,但相比成本端PX更具抗跌性。11月27日至12月7日,PTA期货价格基本持平,现货价格走低,导致基差从899元/吨收窄至694元/吨。",
-   "source": "期货日报",
-   "type": "价格行情",
-   "url": "https://finance.eastmoney.com/a/202612113953026880.html",
-   "company": "",
-   "material_ids": [
-    "TA"
-   ],
-   "matched_keywords": [
-    "pta"
-   ],
-   "relevance_score": 11
-  },
-  {
-   "id": "news_6b8bc5b4750ac398de1b",
-   "date": "2026-12-11",
-   "published_at": "2026-12-11T08:03+08:00",
-   "fetched_at": "2026-12-11T12:38+08:00",
-   "title": "山姆鱼油涨价78%背后:一瓶100块的溢价去了哪里- 科技商业",
-   "summary": "",
-   "source": "BT财经",
-   "type": "价格行情",
-   "url": "https://businesstimescn.com/articles/634817.html",
    "company": "",
    "material_ids": [
     "FISHOIL"
