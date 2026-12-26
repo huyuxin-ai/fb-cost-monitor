@@ -1,12 +1,11 @@
 {
- "updated_at": "2026-12-26T05:27+08:00",
+ "updated_at": "2026-12-26T09:35+08:00",
  "refresh_minutes": 30,
  "item_count": 200,
  "source_counts": {
   "21财经": 1,
   "Dairynews.today": 2,
   "IndexBox": 4,
-  "Jiemian.com": 1,
   "Lesprom Network": 1,
   "Moomoo": 1,
   "QQ News": 4,
@@ -50,7 +49,7 @@
   "弘业期货": 2,
   "手机新浪网": 1,
   "手机网易网": 1,
-  "搜狐网": 5,
+  "搜狐网": 6,
   "新京报": 1,
   "新华财经": 2,
   "新浪财经": 25,
@@ -79,20 +78,40 @@
  },
  "items": [
   {
-   "id": "news_ce14c2696cc9337a6847",
+   "id": "news_ac39531d00f450345f94",
    "date": "2026-12-26",
-   "published_at": "2026-12-26T00:19+08:00",
-   "fetched_at": "2026-12-26T05:27+08:00",
-   "title": "东北猪价旺季不旺,1月供需变化决定走势",
+   "published_at": "2026-12-26T05:52+08:00",
+   "fetched_at": "2026-12-26T09:35+08:00",
+   "title": "12月26日猪价:画风突变!猪价“失控”下跌,接下来跌回“原价”?",
    "summary": "",
    "source": "搜狐网",
-   "type": "供需动态",
-   "url": "https://m.sohu.com/a/1119936837_122014422",
+   "type": "价格行情",
+   "url": "https://m.sohu.com/a/1119880679_120238851",
    "company": "",
    "material_ids": [
     "LH"
    ],
    "matched_keywords": [
+    "猪价"
+   ],
+   "relevance_score": 8
+  },
+  {
+   "id": "news_3205e4b3691d14585f4a",
+   "date": "2026-12-25",
+   "published_at": "2026-12-25T17:57+08:00",
+   "fetched_at": "2026-12-26T09:35+08:00",
+   "title": "2027年信用趋势|生猪养殖:猪价将迎来反弹,但恢复期企业债务集中到期压力需重点关注",
+   "summary": "",
+   "source": "搜狐网",
+   "type": "价格行情",
+   "url": "https://m.sohu.com/a/1119839419_122014422",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "生猪",
     "猪价"
    ],
    "relevance_score": 8
@@ -3908,25 +3927,6 @@
    "source": "海报新闻",
    "type": "价格行情",
    "url": "https://hb.dzwww.com/p/p2GNFnOtx9.html",
-   "company": "",
-   "material_ids": [
-    "FISHOIL"
-   ],
-   "matched_keywords": [
-    "鱼油"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_4733601e137bee538e94",
-   "date": "2026-12-11",
-   "published_at": "2026-12-11T12:57+08:00",
-   "fetched_at": "2026-12-12T05:45+08:00",
-   "title": "鱼油涨价了!多品牌发布调价通知,有产品涨超百元",
-   "summary": "",
-   "source": "Jiemian.com",
-   "type": "价格行情",
-   "url": "https://www.jiemian.com/article/15434747.html",
    "company": "",
    "material_ids": [
     "FISHOIL"

@@ -1,19 +1,39 @@
 [
  {
-  "id": "news_ce14c2696cc9337a6847",
+  "id": "news_ac39531d00f450345f94",
   "date": "2026-12-26",
-  "published_at": "2026-12-26T00:19+08:00",
-  "fetched_at": "2026-12-26T05:27+08:00",
-  "title": "东北猪价旺季不旺,1月供需变化决定走势",
+  "published_at": "2026-12-26T05:52+08:00",
+  "fetched_at": "2026-12-26T09:35+08:00",
+  "title": "12月26日猪价:画风突变!猪价“失控”下跌,接下来跌回“原价”?",
   "summary": "",
   "source": "搜狐网",
-  "type": "供需动态",
-  "url": "https://m.sohu.com/a/1119936837_122014422",
+  "type": "价格行情",
+  "url": "https://m.sohu.com/a/1119880679_120238851",
   "company": "",
   "material_ids": [
    "LH"
   ],
   "matched_keywords": [
+   "猪价"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_3205e4b3691d14585f4a",
+  "date": "2026-12-25",
+  "published_at": "2026-12-25T17:57+08:00",
+  "fetched_at": "2026-12-26T09:35+08:00",
+  "title": "2027年信用趋势|生猪养殖:猪价将迎来反弹,但恢复期企业债务集中到期压力需重点关注",
+  "summary": "",
+  "source": "搜狐网",
+  "type": "价格行情",
+  "url": "https://m.sohu.com/a/1119839419_122014422",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "生猪",
    "猪价"
   ],
   "relevance_score": 8
@@ -9625,25 +9645,6 @@
   "matched_keywords": [
    "生猪",
    "猪价"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_1fd051a86821aecb8737",
-  "date": "2026-11-25",
-  "published_at": "2026-11-25T06:57+08:00",
-  "fetched_at": "2026-11-25T11:59+08:00",
-  "title": "天气降温推升消费 生猪市场价格回暖",
-  "summary": "",
-  "source": "证券之星",
-  "type": "价格行情",
-  "url": "http://stock.stockstar.com/IG2026112500006581.shtml",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪"
   ],
   "relevance_score": 8
  }
