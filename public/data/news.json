@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T16:20+08:00",
+ "updated_at": "2026-12-26T23:07+08:00",
  "refresh_minutes": 30,
  "item_count": 200,
  "source_counts": {
@@ -35,7 +35,7 @@
   "券商中国": 1,
   "华人头条": 1,
   "华声在线": 1,
-  "南方财经网": 7,
+  "南方财经网": 6,
   "发现报告": 1,
   "同花顺": 8,
   "同花顺财经": 18,
@@ -67,6 +67,7 @@
   "第一财经": 5,
   "经济日报": 3,
   "网易新闻客户端": 1,
+  "腾讯新闻": 1,
   "英为财情 Investing.com": 2,
   "证券之星": 13,
   "证券时报": 1,
@@ -150,6 +151,26 @@
    ],
    "matched_keywords": [
     "猪价"
+   ],
+   "relevance_score": 8
+  },
+  {
+   "id": "news_8c45fb497df26b91e7c8",
+   "date": "2026-12-25",
+   "published_at": "2026-12-25T19:01+08:00",
+   "fetched_at": "2026-12-26T23:07+08:00",
+   "title": "18省猪价上涨,仔猪却跌回10年前!这波反弹能当真吗?",
+   "summary": "",
+   "source": "腾讯新闻",
+   "type": "价格行情",
+   "url": "https://news.qq.com/rain/a/20261225V0FX0200",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "猪价",
+    "仔猪"
    ],
    "relevance_score": 8
   },
@@ -3916,25 +3937,6 @@
     "能繁母猪"
    ],
    "relevance_score": 12
-  },
-  {
-   "id": "news_c9eddb3b2c98f8739229",
-   "date": "2026-12-11",
-   "published_at": "2026-12-11T15:41+08:00",
-   "fetched_at": "2026-12-12T05:45+08:00",
-   "title": "玉米主力合约收跌0.14%",
-   "summary": "21财经12月11日电,盘后期货数据显示,大连商品交易所的玉米主力合约收跌0.14%,收盘报2139.0元/吨,日内资金流入2.0亿元。其他相关指标见下表:",
-   "source": "南方财经网",
-   "type": "价格行情",
-   "url": "https://finance.eastmoney.com/a/202612113953452918.html",
-   "company": "",
-   "material_ids": [
-    "C"
-   ],
-   "matched_keywords": [
-    "玉米"
-   ],
-   "relevance_score": 11
   }
  ]
 }

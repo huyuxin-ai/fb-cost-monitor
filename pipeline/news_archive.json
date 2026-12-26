@@ -77,6 +77,26 @@
   "relevance_score": 8
  },
  {
+  "id": "news_8c45fb497df26b91e7c8",
+  "date": "2026-12-25",
+  "published_at": "2026-12-25T19:01+08:00",
+  "fetched_at": "2026-12-26T23:07+08:00",
+  "title": "18省猪价上涨,仔猪却跌回10年前!这波反弹能当真吗?",
+  "summary": "",
+  "source": "腾讯新闻",
+  "type": "价格行情",
+  "url": "https://news.qq.com/rain/a/20261225V0FX0200",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "猪价",
+   "仔猪"
+  ],
+  "relevance_score": 8
+ },
+ {
   "id": "news_3205e4b3691d14585f4a",
   "date": "2026-12-25",
   "published_at": "2026-12-25T17:57+08:00",
@@ -9624,26 +9644,6 @@
   "matched_keywords": [
    "郑糖",
    "白糖"
-  ],
-  "relevance_score": 12
- },
- {
-  "id": "news_93c8025fc105f371c073",
-  "date": "2026-11-25",
-  "published_at": "2026-11-25T09:21+08:00",
-  "fetched_at": "2026-11-25T11:59+08:00",
-  "title": "11月第三周全国生猪价格环比上涨1.4% 机构称明年或迎猪价拐点丨盘前线索",
-  "summary": "生猪养殖产业链涵盖饲料生产、生猪育种、养殖、屠宰加工及肉品销售等环节,猪价周期由产能供给与消费需求的错配驱动。",
-  "source": "21世纪经济报道",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611253939329823.html",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪",
-   "猪价"
   ],
   "relevance_score": 12
  }
