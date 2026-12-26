@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T09:35+08:00",
+ "updated_at": "2026-12-26T16:20+08:00",
  "refresh_minutes": 30,
  "item_count": 200,
  "source_counts": {
@@ -35,7 +35,7 @@
   "券商中国": 1,
   "华人头条": 1,
   "华声在线": 1,
-  "南方财经网": 8,
+  "南方财经网": 7,
   "发现报告": 1,
   "同花顺": 8,
   "同花顺财经": 18,
@@ -49,7 +49,7 @@
   "弘业期货": 2,
   "手机新浪网": 1,
   "手机网易网": 1,
-  "搜狐网": 6,
+  "搜狐网": 7,
   "新京报": 1,
   "新华财经": 2,
   "新浪财经": 25,
@@ -60,16 +60,15 @@
   "期货日报": 2,
   "正信期货": 1,
   "每日经济新闻": 4,
-  "海报新闻": 1,
   "混沌天成期货": 2,
-  "澎湃新闻": 2,
+  "澎湃新闻": 3,
   "瑞达期货": 1,
   "界面新闻": 2,
   "第一财经": 5,
   "经济日报": 3,
   "网易新闻客户端": 1,
-  "英为财情 Investing.com": 1,
-  "证券之星": 14,
+  "英为财情 Investing.com": 2,
+  "证券之星": 13,
   "证券时报": 1,
   "证券时报网": 1,
   "财联社": 4,
@@ -77,6 +76,64 @@
   "아시아경제": 1
  },
  "items": [
+  {
+   "id": "news_b42e28dce93593711de5",
+   "date": "2026-12-26",
+   "published_at": "2026-12-26T15:04+08:00",
+   "fetched_at": "2026-12-26T16:20+08:00",
+   "title": "招商证券:11月总需求温和改善 生猪养殖盈利上行 提供者 智通财经",
+   "summary": "",
+   "source": "英为财情 Investing.com",
+   "type": "价格行情",
+   "url": "https://cn.investing.com/news/stock-market-news/article-3728484",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "生猪"
+   ],
+   "relevance_score": 8
+  },
+  {
+   "id": "news_c20cb22f3f8b93fee426",
+   "date": "2026-12-26",
+   "published_at": "2026-12-26T14:32+08:00",
+   "fetched_at": "2026-12-26T16:20+08:00",
+   "title": "价格周报|本周猪价先跌后涨 逼近10元/公斤",
+   "summary": "未来一周生猪均价或环比微涨。未来第二周及第三周生猪供应或逐步增加,但需求尚未进入新一轮的备货阶段,生猪市场或呈供大于求状态,猪价或主线回落。",
+   "source": "澎湃新闻",
+   "type": "价格行情",
+   "url": "https://finance.eastmoney.com/a/202612263965100316.html",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "猪价",
+    "生猪"
+   ],
+   "relevance_score": 12
+  },
+  {
+   "id": "news_920815264c02ba3e3fd3",
+   "date": "2026-12-26",
+   "published_at": "2026-12-26T06:44+08:00",
+   "fetched_at": "2026-12-26T16:20+08:00",
+   "title": "聚酯瓶片:成本先强后弱,后市价格或窄幅偏弱",
+   "summary": "",
+   "source": "搜狐网",
+   "type": "价格行情",
+   "url": "https://m.sohu.com/a/1119663076_114984/?pvid=000115_3w_a",
+   "company": "",
+   "material_ids": [
+    "PR"
+   ],
+   "matched_keywords": [
+    "聚酯瓶片"
+   ],
+   "relevance_score": 8
+  },
   {
    "id": "news_ac39531d00f450345f94",
    "date": "2026-12-26",
@@ -3878,63 +3935,6 @@
     "玉米"
    ],
    "relevance_score": 11
-  },
-  {
-   "id": "news_c502d24843ac711e0703",
-   "date": "2026-12-11",
-   "published_at": "2026-12-11T15:41+08:00",
-   "fetched_at": "2026-12-12T05:45+08:00",
-   "title": "生猪主力合约收涨1.45%",
-   "summary": "21财经12月11日电,盘后期货数据显示,大连商品交易所的生猪主力合约收涨1.45%,收盘报9075.0元/吨,日内资金流出3035.52万元。其他相关指标见下表:",
-   "source": "南方财经网",
-   "type": "价格行情",
-   "url": "https://finance.eastmoney.com/a/202612113953452374.html",
-   "company": "",
-   "material_ids": [
-    "LH"
-   ],
-   "matched_keywords": [
-    "生猪"
-   ],
-   "relevance_score": 11
-  },
-  {
-   "id": "news_e6879e101f01a9a58011",
-   "date": "2026-12-11",
-   "published_at": "2026-12-11T15:31+08:00",
-   "fetched_at": "2026-12-12T05:45+08:00",
-   "title": "12月11日生猪期货收盘上涨1.45%,报9075元_综合资讯",
-   "summary": "",
-   "source": "证券之星",
-   "type": "价格行情",
-   "url": "https://futures.stockstar.com/RB2026121100020852.shtml",
-   "company": "",
-   "material_ids": [
-    "LH"
-   ],
-   "matched_keywords": [
-    "生猪"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_109a92e9af06dc515cdd",
-   "date": "2026-12-11",
-   "published_at": "2026-12-11T15:08+08:00",
-   "fetched_at": "2026-12-12T05:45+08:00",
-   "title": "鱼油价格涨幅达78%,每30天限购两件!网友:涨得比黄金还狠",
-   "summary": "",
-   "source": "海报新闻",
-   "type": "价格行情",
-   "url": "https://hb.dzwww.com/p/p2GNFnOtx9.html",
-   "company": "",
-   "material_ids": [
-    "FISHOIL"
-   ],
-   "matched_keywords": [
-    "鱼油"
-   ],
-   "relevance_score": 8
   }
  ]
 }

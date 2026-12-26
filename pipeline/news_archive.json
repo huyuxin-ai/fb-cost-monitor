@@ -1,5 +1,63 @@
 [
  {
+  "id": "news_b42e28dce93593711de5",
+  "date": "2026-12-26",
+  "published_at": "2026-12-26T15:04+08:00",
+  "fetched_at": "2026-12-26T16:20+08:00",
+  "title": "招商证券:11月总需求温和改善 生猪养殖盈利上行 提供者 智通财经",
+  "summary": "",
+  "source": "英为财情 Investing.com",
+  "type": "价格行情",
+  "url": "https://cn.investing.com/news/stock-market-news/article-3728484",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "生猪"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_c20cb22f3f8b93fee426",
+  "date": "2026-12-26",
+  "published_at": "2026-12-26T14:32+08:00",
+  "fetched_at": "2026-12-26T16:20+08:00",
+  "title": "价格周报|本周猪价先跌后涨 逼近10元/公斤",
+  "summary": "未来一周生猪均价或环比微涨。未来第二周及第三周生猪供应或逐步增加,但需求尚未进入新一轮的备货阶段,生猪市场或呈供大于求状态,猪价或主线回落。",
+  "source": "澎湃新闻",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/a/202612263965100316.html",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "猪价",
+   "生猪"
+  ],
+  "relevance_score": 12
+ },
+ {
+  "id": "news_920815264c02ba3e3fd3",
+  "date": "2026-12-26",
+  "published_at": "2026-12-26T06:44+08:00",
+  "fetched_at": "2026-12-26T16:20+08:00",
+  "title": "聚酯瓶片:成本先强后弱,后市价格或窄幅偏弱",
+  "summary": "",
+  "source": "搜狐网",
+  "type": "价格行情",
+  "url": "https://m.sohu.com/a/1119663076_114984/?pvid=000115_3w_a",
+  "company": "",
+  "material_ids": [
+   "PR"
+  ],
+  "matched_keywords": [
+   "聚酯瓶片"
+  ],
+  "relevance_score": 8
+ },
+ {
   "id": "news_ac39531d00f450345f94",
   "date": "2026-12-26",
   "published_at": "2026-12-26T05:52+08:00",
@@ -9588,64 +9646,5 @@
    "猪价"
   ],
   "relevance_score": 12
- },
- {
-  "id": "news_9b0d9e7ba377f74df2b3",
-  "date": "2026-11-25",
-  "published_at": "2026-11-25T09:11+08:00",
-  "fetched_at": "2026-11-25T11:59+08:00",
-  "title": "西非进口暴跌25%,越南腰果供应链悄悄变天",
-  "summary": "",
-  "source": "国际果蔬报道",
-  "type": "供需动态",
-  "url": "https://m.guojiguoshu.com/article/11476",
-  "company": "",
-  "material_ids": [
-   "CASHEW"
-  ],
-  "matched_keywords": [
-   "腰果"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_33acfabec93531ac7f2a",
-  "date": "2026-11-25",
-  "published_at": "2026-11-25T08:20+08:00",
-  "fetched_at": "2026-11-25T11:59+08:00",
-  "title": "二季度以来行业产能出清效果逐渐释放 明年或迎猪价拐点",
-  "summary": "农业农村部数据显示,11月第三周全国生猪价格为每公斤9.95元,环比上涨1.4%,也结束了10月份以来连续6周下降的走势。",
-  "source": "财联社",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611253939119097.html",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "猪价",
-   "生猪"
-  ],
-  "relevance_score": 12
- },
- {
-  "id": "news_c9b485de461b53a8afcb",
-  "date": "2026-11-25",
-  "published_at": "2026-11-25T07:34+08:00",
-  "fetched_at": "2026-11-25T11:59+08:00",
-  "title": "生猪价格连降,养殖户降本增效应对挑战",
-  "summary": "",
-  "source": "Sohu",
-  "type": "价格行情",
-  "url": "https://www.sohu.com/a/1105981262_121218495",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪",
-   "猪价"
-  ],
-  "relevance_score": 8
  }
 ]
