@@ -1,15 +1,16 @@
 {
- "updated_at": "2026-12-26T23:07+08:00",
+ "updated_at": "2026-12-27T03:35+08:00",
  "refresh_minutes": 30,
  "item_count": 200,
  "source_counts": {
   "21财经": 1,
+  "DairyNews.today": 1,
   "Dairynews.today": 2,
   "IndexBox": 4,
   "Lesprom Network": 1,
   "Moomoo": 1,
   "QQ News": 4,
-  "Sohu": 10,
+  "Sohu": 9,
   "The Business Times": 1,
   "TradingView": 1,
   "VOI.ID": 1,
@@ -51,8 +52,8 @@
   "手机网易网": 1,
   "搜狐网": 7,
   "新京报": 1,
-  "新华财经": 2,
-  "新浪财经": 25,
+  "新华财经": 1,
+  "新浪财经": 26,
   "新浪财经_金融信息服务商": 1,
   "新湖期货": 1,
   "旅日侨网": 1,
@@ -77,6 +78,26 @@
   "아시아경제": 1
  },
  "items": [
+  {
+   "id": "news_b2d6533ba2d9b9571260",
+   "date": "2026-12-27",
+   "published_at": "2026-12-27T00:02+08:00",
+   "fetched_at": "2026-12-27T03:35+08:00",
+   "title": "反弹落空!猪价磨底重心下移,仔猪止跌博弈,后市节奏预判",
+   "summary": "",
+   "source": "新浪财经",
+   "type": "价格行情",
+   "url": "https://finance.sina.com.cn/money/future/wemedia/2026-12-27/doc-inkfnvph0144052.shtml",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "猪价",
+    "仔猪"
+   ],
+   "relevance_score": 8
+  },
   {
    "id": "news_b42e28dce93593711de5",
    "date": "2026-12-26",
@@ -212,6 +233,26 @@
     "猪价"
    ],
    "relevance_score": 12
+  },
+  {
+   "id": "news_6496dfb6515ae303a944",
+   "date": "2026-12-25",
+   "published_at": "2026-12-25T15:22+08:00",
+   "fetched_at": "2026-12-27T03:35+08:00",
+   "title": "【收评】生猪日内下跌1.61% 机构称生猪供应充足,猪价震荡磨底短期难以反转",
+   "summary": "",
+   "source": "同花顺财经",
+   "type": "价格行情",
+   "url": "https://m.10jqka.com.cn/20261225/c683276192.shtml",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "生猪",
+    "猪价"
+   ],
+   "relevance_score": 8
   },
   {
    "id": "news_9db31feaa3cae34af9bb",
@@ -827,6 +868,25 @@
     "pta"
    ],
    "relevance_score": 12
+  },
+  {
+   "id": "news_330324b5a27767203ae0",
+   "date": "2026-12-23",
+   "published_at": "2026-12-23T07:59+08:00",
+   "fetched_at": "2026-12-27T03:35+08:00",
+   "title": "GDT第124次Pulse拍卖:无水乳脂以每吨4,665美元居首",
+   "summary": "",
+   "source": "DairyNews.today",
+   "type": "供需动态",
+   "url": "https://dairynews.today/cn/news/anhydrous_milk_fat_leads_gdt_pulse_auction_124_at_4_665_a_tonne_8381403.html",
+   "company": "",
+   "material_ids": [
+    "CREAM"
+   ],
+   "matched_keywords": [
+    "乳脂"
+   ],
+   "relevance_score": 8
   },
   {
    "id": "news_65253f6a633a53a96ad5",
@@ -3877,66 +3937,6 @@
     "鱼油"
    ],
    "relevance_score": 11
-  },
-  {
-   "id": "news_cf37955544495f2a7c19",
-   "date": "2026-12-11",
-   "published_at": "2026-12-11T17:04+08:00",
-   "fetched_at": "2026-12-12T05:45+08:00",
-   "title": "生猪价格十年新低,终迎反转的4个信号!",
-   "summary": "",
-   "source": "Sohu",
-   "type": "价格行情",
-   "url": "https://m.sohu.com/a/1113494176_122014422",
-   "company": "",
-   "material_ids": [
-    "LH"
-   ],
-   "matched_keywords": [
-    "生猪",
-    "猪价"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_a1cc71a3d899da604b25",
-   "date": "2026-12-11",
-   "published_at": "2026-12-11T17:03+08:00",
-   "fetched_at": "2026-12-12T05:45+08:00",
-   "title": "【现货】12月11日马来西亚棕榈油现货价格汇总",
-   "summary": "",
-   "source": "同花顺财经",
-   "type": "价格行情",
-   "url": "https://news.10jqka.com.cn/20261211/c682782565.shtml",
-   "company": "",
-   "material_ids": [
-    "P"
-   ],
-   "matched_keywords": [
-    "棕榈油"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_0bcdcd503a2ce6ccdd78",
-   "date": "2026-12-11",
-   "published_at": "2026-12-11T16:15+08:00",
-   "fetched_at": "2026-12-12T05:45+08:00",
-   "title": "【财经分析】生猪价格持续磨底 2027年猪周期能否迎来拐点?",
-   "summary": "然而,能繁母猪存栏持续下降,并未带来猪价的明显回升。 农业农村部生猪产业监测预警首席专家、中国农业科学院研究员王祖力在接受新华财经记者采访时表示,当前生猪市场运行规律发生变化,根本原因在于我国生猪养殖规模化水平大幅提升。",
-   "source": "新华财经",
-   "type": "价格行情",
-   "url": "https://finance.eastmoney.com/a/202612113953473470.html",
-   "company": "",
-   "material_ids": [
-    "LH"
-   ],
-   "matched_keywords": [
-    "生猪",
-    "猪价",
-    "能繁母猪"
-   ],
-   "relevance_score": 12
   }
  ]
 }
