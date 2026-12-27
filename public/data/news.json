@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T00:51+08:00",
+ "updated_at": "2026-12-28T05:17+08:00",
  "refresh_minutes": 30,
  "item_count": 200,
  "source_counts": {
@@ -76,6 +76,26 @@
   "아시아경제": 1
  },
  "items": [
+  {
+   "id": "news_77b017b144b3f6e7c140",
+   "date": "2026-12-27",
+   "published_at": "2026-12-27T20:22+08:00",
+   "fetched_at": "2026-12-28T05:17+08:00",
+   "title": "农林牧渔行业周报:旺季生猪供给压力较大,猪价或持续承压_行业研究_研报",
+   "summary": "",
+   "source": "证券之星",
+   "type": "价格行情",
+   "url": "https://stock.stockstar.com/JC2026122700009222.shtml",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "生猪",
+    "猪价"
+   ],
+   "relevance_score": 8
+  },
   {
    "id": "news_7134d7e579039d16af41",
    "date": "2026-12-27",
@@ -3905,25 +3925,6 @@
    "source": "Sohu",
    "type": "供需动态",
    "url": "https://m.sohu.com/a/1113949758_99990677",
-   "company": "",
-   "material_ids": [
-    "LH"
-   ],
-   "matched_keywords": [
-    "生猪"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_db871e08f8dc74c30b87",
-   "date": "2026-12-12",
-   "published_at": "2026-12-12T14:56+08:00",
-   "fetched_at": "2026-12-12T19:44+08:00",
-   "title": "供应压力仍存,本周生猪均价继续下探_股市直击",
-   "summary": "",
-   "source": "证券之星",
-   "type": "供需动态",
-   "url": "https://stock.stockstar.com/KX2026121200009033.shtml",
    "company": "",
    "material_ids": [
     "LH"

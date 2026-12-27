@@ -1,5 +1,25 @@
 [
  {
+  "id": "news_77b017b144b3f6e7c140",
+  "date": "2026-12-27",
+  "published_at": "2026-12-27T20:22+08:00",
+  "fetched_at": "2026-12-28T05:17+08:00",
+  "title": "农林牧渔行业周报:旺季生猪供给压力较大,猪价或持续承压_行业研究_研报",
+  "summary": "",
+  "source": "证券之星",
+  "type": "价格行情",
+  "url": "https://stock.stockstar.com/JC2026122700009222.shtml",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "生猪",
+   "猪价"
+  ],
+  "relevance_score": 8
+ },
+ {
   "id": "news_7134d7e579039d16af41",
   "date": "2026-12-27",
   "published_at": "2026-12-27T17:08+08:00",
@@ -9625,25 +9645,6 @@
   ],
   "matched_keywords": [
    "菜油"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_675317e11c9d35f52776",
-  "date": "2026-11-25",
-  "published_at": "2026-11-25T15:54+08:00",
-  "fetched_at": "2026-11-28T02:22+08:00",
-  "title": "【收评】豆油日内下跌0.44% 机构称马棕出口数据不佳,油脂技术性反弹",
-  "summary": "",
-  "source": "同花顺",
-  "type": "价格行情",
-  "url": "https://m.10jqka.com.cn/20261125/c682197414.shtml",
-  "company": "",
-  "material_ids": [
-   "Y"
-  ],
-  "matched_keywords": [
-   "豆油"
   ],
   "relevance_score": 8
  }
