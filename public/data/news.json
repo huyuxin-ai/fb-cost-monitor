@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T17:55+08:00",
+ "updated_at": "2026-12-28T00:51+08:00",
  "refresh_minutes": 30,
  "item_count": 200,
  "source_counts": {
@@ -12,7 +12,6 @@
   "QQ News": 4,
   "Sohu": 9,
   "The Business Times": 1,
-  "TradingView": 1,
   "VOI.ID": 1,
   "Vietnam.vn": 1,
   "haijingshe.com": 1,
@@ -39,7 +38,7 @@
   "南方财经网": 6,
   "发现报告": 1,
   "同花顺": 8,
-  "同花顺财经": 18,
+  "同花顺财经": 19,
   "国家粮食和物资储备局": 7,
   "大河财立方": 1,
   "富途牛牛": 1,
@@ -50,7 +49,6 @@
   "手机新浪网": 1,
   "手机网易网": 1,
   "搜狐网": 8,
-  "新京报": 1,
   "新华财经": 1,
   "新浪财经": 26,
   "新浪财经_金融信息服务商": 1,
@@ -61,16 +59,16 @@
   "正信期货": 1,
   "每日经济新闻": 4,
   "混沌天成期货": 2,
-  "澎湃新闻": 3,
+  "澎湃新闻": 2,
   "瑞达期货": 1,
   "界面新闻": 2,
   "科技日报": 1,
   "第一财经": 5,
   "经济日报": 3,
   "网易新闻客户端": 1,
-  "腾讯新闻": 1,
+  "腾讯新闻": 2,
   "英为财情 Investing.com": 2,
-  "证券之星": 13,
+  "证券之星": 14,
   "证券时报": 1,
   "证券时报网": 1,
   "财联社": 4,
@@ -78,6 +76,25 @@
   "아시아경제": 1
  },
  "items": [
+  {
+   "id": "news_7134d7e579039d16af41",
+   "date": "2026-12-27",
+   "published_at": "2026-12-27T17:08+08:00",
+   "fetched_at": "2026-12-28T00:51+08:00",
+   "title": "农林牧渔行业周报:头部集团缩量支撑猪价反弹,2027年1月供应集中释放压力加大_行业研究_研报",
+   "summary": "",
+   "source": "证券之星",
+   "type": "价格行情",
+   "url": "https://stock.stockstar.com/JC2026122700008518.shtml",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "猪价"
+   ],
+   "relevance_score": 8
+  },
   {
    "id": "news_2496daa7559baf68bbb4",
    "date": "2026-12-27",
@@ -171,6 +188,25 @@
    ],
    "matched_keywords": [
     "生猪"
+   ],
+   "relevance_score": 8
+  },
+  {
+   "id": "news_4ef508274ca206a74637",
+   "date": "2026-12-26",
+   "published_at": "2026-12-26T14:37+08:00",
+   "fetched_at": "2026-12-28T00:51+08:00",
+   "title": "【现货】12月24日国际市场PTA到岸价汇总",
+   "summary": "",
+   "source": "同花顺财经",
+   "type": "价格行情",
+   "url": "https://news.10jqka.com.cn/20261225/c683269206.shtml",
+   "company": "",
+   "material_ids": [
+    "TA"
+   ],
+   "matched_keywords": [
+    "pta"
    ],
    "relevance_score": 8
   },
@@ -1467,6 +1503,26 @@
    ],
    "matched_keywords": [
     "棕榈油"
+   ],
+   "relevance_score": 8
+  },
+  {
+   "id": "news_b75330da685ef333c4fa",
+   "date": "2026-12-21",
+   "published_at": "2026-12-21T10:49+08:00",
+   "fetched_at": "2026-12-28T00:51+08:00",
+   "title": "2026年12月食材采购行情:白羽肉鸡价格先涨后跌,生猪价格弱势震荡运行",
+   "summary": "",
+   "source": "腾讯新闻",
+   "type": "价格行情",
+   "url": "https://news.qq.com/rain/a/20261221A07HPX00",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "生猪",
+    "猪价"
    ],
    "relevance_score": 8
   },
@@ -3876,66 +3932,6 @@
     "生猪"
    ],
    "relevance_score": 8
-  },
-  {
-   "id": "news_f984742513265d1afcb4",
-   "date": "2026-12-12",
-   "published_at": "2026-12-12T14:55+08:00",
-   "fetched_at": "2026-12-12T19:44+08:00",
-   "title": "价格周报|供应压力仍存 本周生猪均价继续下探",
-   "summary": "近期的猪肉和生猪价格。制表澎湃新闻 本周全国生猪交易均重微涨。卓创资讯监测全国生猪平均交易体重为126.95公斤,环比涨0.02%。出栏均重为127.24公斤,环比下降0.03公斤,收购均重为126.59公斤,环比基本持平。",
-   "source": "澎湃新闻",
-   "type": "价格行情",
-   "url": "https://finance.eastmoney.com/a/202612123954211381.html",
-   "company": "",
-   "material_ids": [
-    "LH"
-   ],
-   "matched_keywords": [
-    "生猪",
-    "猪价"
-   ],
-   "relevance_score": 12
-  },
-  {
-   "id": "news_0b0fe5717b106e234369",
-   "date": "2026-12-12",
-   "published_at": "2026-12-12T04:02+08:00",
-   "fetched_at": "2026-12-16T10:32+08:00",
-   "title": "芝加哥期市:CBOT大豆下跌,因技术性抛售及豆油价格走低",
-   "summary": "",
-   "source": "TradingView",
-   "type": "价格行情",
-   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6S47M13H:0/",
-   "company": "",
-   "material_ids": [
-    "A",
-    "Y"
-   ],
-   "matched_keywords": [
-    "大豆",
-    "豆油"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_5a1cb20c17c7bd1da99a",
-   "date": "2026-12-11",
-   "published_at": "2026-12-11T19:51+08:00",
-   "fetched_at": "2026-12-12T05:45+08:00",
-   "title": "鱼油原料紧缺山姆及多品牌产品涨价、限购,企业如何应对?丨健闻",
-   "summary": "厄尔尼诺现象影响全球鱼油产量及价格 全球鱼油供给整体紧缺,主产区产能收紧带动原料价格普涨,全行业均承受成本压力。 “其实我们‘6.18’以后就感受到了鱼油原料紧缺带来的压力。”",
-   "source": "新京报",
-   "type": "价格行情",
-   "url": "https://finance.eastmoney.com/a/202612113953697618.html",
-   "company": "",
-   "material_ids": [
-    "FISHOIL"
-   ],
-   "matched_keywords": [
-    "鱼油"
-   ],
-   "relevance_score": 12
   }
  ]
 }

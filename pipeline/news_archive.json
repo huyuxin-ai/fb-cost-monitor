@@ -1,5 +1,24 @@
 [
  {
+  "id": "news_7134d7e579039d16af41",
+  "date": "2026-12-27",
+  "published_at": "2026-12-27T17:08+08:00",
+  "fetched_at": "2026-12-28T00:51+08:00",
+  "title": "农林牧渔行业周报:头部集团缩量支撑猪价反弹,2027年1月供应集中释放压力加大_行业研究_研报",
+  "summary": "",
+  "source": "证券之星",
+  "type": "价格行情",
+  "url": "https://stock.stockstar.com/JC2026122700008518.shtml",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "猪价"
+  ],
+  "relevance_score": 8
+ },
+ {
   "id": "news_2496daa7559baf68bbb4",
   "date": "2026-12-27",
   "published_at": "2026-12-27T14:11+08:00",
@@ -92,6 +111,25 @@
   ],
   "matched_keywords": [
    "生猪"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_4ef508274ca206a74637",
+  "date": "2026-12-26",
+  "published_at": "2026-12-26T14:37+08:00",
+  "fetched_at": "2026-12-28T00:51+08:00",
+  "title": "【现货】12月24日国际市场PTA到岸价汇总",
+  "summary": "",
+  "source": "同花顺财经",
+  "type": "价格行情",
+  "url": "https://news.10jqka.com.cn/20261225/c683269206.shtml",
+  "company": "",
+  "material_ids": [
+   "TA"
+  ],
+  "matched_keywords": [
+   "pta"
   ],
   "relevance_score": 8
  },
@@ -1465,6 +1503,26 @@
   ],
   "matched_keywords": [
    "棕榈油"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_b75330da685ef333c4fa",
+  "date": "2026-12-21",
+  "published_at": "2026-12-21T10:49+08:00",
+  "fetched_at": "2026-12-28T00:51+08:00",
+  "title": "2026年12月食材采购行情:白羽肉鸡价格先涨后跌,生猪价格弱势震荡运行",
+  "summary": "",
+  "source": "腾讯新闻",
+  "type": "价格行情",
+  "url": "https://news.qq.com/rain/a/20261221A07HPX00",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "生猪",
+   "猪价"
   ],
   "relevance_score": 8
  },
@@ -9586,63 +9644,6 @@
   ],
   "matched_keywords": [
    "豆油"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_23cd8ee0f49def8cfe83",
-  "date": "2026-11-25",
-  "published_at": "2026-11-25T15:41+08:00",
-  "fetched_at": "2026-11-25T22:09+08:00",
-  "title": "玉米主力合约收跌0.14%",
-  "summary": "21财经11月25日电,盘后期货数据显示,大连商品交易所的玉米主力合约收跌0.14%,收盘报2155.0元/吨,日内资金流出1.03亿元。其他相关指标见下表:",
-  "source": "南方财经网",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611253939514684.html",
-  "company": "",
-  "material_ids": [
-   "C"
-  ],
-  "matched_keywords": [
-   "玉米"
-  ],
-  "relevance_score": 11
- },
- {
-  "id": "news_c11b3f621397d44baabe",
-  "date": "2026-11-25",
-  "published_at": "2026-11-25T15:28+08:00",
-  "fetched_at": "2026-11-26T23:37+08:00",
-  "title": "【收评】棕榈油日内上涨0.12% 机构称马棕出口数据不佳,油脂技术性反弹",
-  "summary": "",
-  "source": "同花顺",
-  "type": "价格行情",
-  "url": "https://m.10jqka.com.cn/20261125/c682197754.shtml",
-  "company": "",
-  "material_ids": [
-   "P"
-  ],
-  "matched_keywords": [
-   "棕榈油"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_2188c9b30952048ed8d3",
-  "date": "2026-11-25",
-  "published_at": "2026-11-25T15:28+08:00",
-  "fetched_at": "2026-11-26T23:37+08:00",
-  "title": "油价修复成本支撑 预计短期内PTA期价震荡偏强",
-  "summary": "",
-  "source": "新浪财经",
-  "type": "价格行情",
-  "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-25/doc-inizxtsh8618836.shtml",
-  "company": "",
-  "material_ids": [
-   "TA"
-  ],
-  "matched_keywords": [
-   "pta"
   ],
   "relevance_score": 8
  }
