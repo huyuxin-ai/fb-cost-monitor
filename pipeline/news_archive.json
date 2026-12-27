@@ -1,5 +1,43 @@
 [
  {
+  "id": "news_bcde21d1e3bca6d05a09",
+  "date": "2026-12-27",
+  "published_at": "2026-12-27T08:20+08:00",
+  "fetched_at": "2026-12-27T10:45+08:00",
+  "title": "财米油盐|鱼油涨价近八成背后,超强厄尔尼诺还会影响什么?",
+  "summary": "中国气象科学研究院研究员王培娟表示,在超强厄尔尼诺发生的次年,我国长江中下游、江南、华南等地水稻、油菜易发生涝渍,根系缺氧烂根,低洼农田渍涝加重,稻瘟病、纹枯病等病害高发,山地丘陵区暴雨还可能冲毁农田设施;北方部分地区却易出现阶段性高温少雨,导致夏玉米干旱减产。",
+  "source": "人民网",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/a/202612273965162284.html",
+  "company": "",
+  "material_ids": [
+   "FISHOIL"
+  ],
+  "matched_keywords": [
+   "鱼油"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_d445f9e67a21250f17af",
+  "date": "2026-12-27",
+  "published_at": "2026-12-27T08:07+08:00",
+  "fetched_at": "2026-12-27T10:45+08:00",
+  "title": "“彩甜村”项目定向帮扶示范成果发布 科技助力玉米大田单产提升",
+  "summary": "其中,针对东北玉米生产中大斑病、灰斑病、弯孢霉叶斑病及穗腐病等叶穗部综合病害,帮扶项目围绕玉米大喇叭口期、抽雄吐丝至灌浆期两个关键生育期,精准施策,通过科学植保延长绿叶功能期、促进籽粒灌浆,降低病害引发的减产风险。",
+  "source": "科技日报",
+  "type": "供需动态",
+  "url": "https://finance.eastmoney.com/a/202612273965160120.html",
+  "company": "",
+  "material_ids": [
+   "C"
+  ],
+  "matched_keywords": [
+   "玉米"
+  ],
+  "relevance_score": 11
+ },
+ {
   "id": "news_b2d6533ba2d9b9571260",
   "date": "2026-12-27",
   "published_at": "2026-12-27T00:02+08:00",
@@ -9607,43 +9645,5 @@
    "生猪"
   ],
   "relevance_score": 8
- },
- {
-  "id": "news_875147cdd365475be839",
-  "date": "2026-11-25",
-  "published_at": "2026-11-25T11:15+08:00",
-  "fetched_at": "2026-11-25T11:59+08:00",
-  "title": "油脂有“料”:利空共振 国内菜籽油行情转弱",
-  "summary": "卓创资讯菜籽油市场分析师陈可心 【导语】11月,美联储加息预期升温推动美元指数走强、国际原油承压、豆油及棕榈油等相关品种走弱、AAFC月度供需报告的发布...",
-  "source": "新浪财经",
-  "type": "价格行情",
-  "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-25/doc-inizxiai9591631.shtml",
-  "company": "",
-  "material_ids": [
-   "OI"
-  ],
-  "matched_keywords": [
-   "菜籽油"
-  ],
-  "relevance_score": 12
- },
- {
-  "id": "news_7c0161dc695abbd2af70",
-  "date": "2026-11-25",
-  "published_at": "2026-11-25T10:35+08:00",
-  "fetched_at": "2026-11-25T11:59+08:00",
-  "title": "本周国内豆粕现货报价跟盘上涨",
-  "summary": "11月24日,沿海地区43%蛋白豆粕现货报价3060~3320元/吨,较上周同期上涨20~90元/吨;现货基差报价M2701-60~+80元/吨,下跌10元/吨至上涨20元/吨不等。",
-  "source": "国家粮食和物资储备局",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611253939374226.html",
-  "company": "",
-  "material_ids": [
-   "M"
-  ],
-  "matched_keywords": [
-   "豆粕"
-  ],
-  "relevance_score": 12
  }
 ]
