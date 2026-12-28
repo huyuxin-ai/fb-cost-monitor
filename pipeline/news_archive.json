@@ -1,5 +1,121 @@
 [
  {
+  "id": "news_9dedefa452a696038f69",
+  "date": "2026-12-28",
+  "published_at": "2026-12-28T16:15+08:00",
+  "fetched_at": "2026-12-28T16:47+08:00",
+  "title": "【PX—PTA】减产向上游传导,PX、PTA供需分化",
+  "summary": "",
+  "source": "同花顺财经",
+  "type": "供需动态",
+  "url": "https://news.10jqka.com.cn/20261227/c683305453.shtml",
+  "company": "",
+  "material_ids": [
+   "TA"
+  ],
+  "matched_keywords": [
+   "pta"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_bb46271d2b912d8bbb83",
+  "date": "2026-12-28",
+  "published_at": "2026-12-28T11:48+08:00",
+  "fetched_at": "2026-12-28T16:47+08:00",
+  "title": "猪肉股全线下跌 猪价不排除再度探底 德康农牧(02419)早盘跌超6%",
+  "summary": "",
+  "source": "东方财富",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/a/202612283965469924.html",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "猪价"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_54f32a884d2b5a14d4bf",
+  "date": "2026-12-28",
+  "published_at": "2026-12-28T11:46+08:00",
+  "fetched_at": "2026-12-28T16:47+08:00",
+  "title": "【现货】12月28日马来西亚棕榈油现货价格汇总",
+  "summary": "",
+  "source": "同花顺财经",
+  "type": "价格行情",
+  "url": "https://news.10jqka.com.cn/20261228/c683322160.shtml",
+  "company": "",
+  "material_ids": [
+   "P"
+  ],
+  "matched_keywords": [
+   "棕榈油"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_360db70fe074a5363e7a",
+  "date": "2026-12-28",
+  "published_at": "2026-12-28T11:41+08:00",
+  "fetched_at": "2026-12-28T16:47+08:00",
+  "title": "港股异动丨乳制品股走低,澳优跌3.5%,消费情绪差+原奶过剩_公司报道_港股_证券之星",
+  "summary": "",
+  "source": "证券之星",
+  "type": "价格行情",
+  "url": "https://hk.stockstar.com/IG2026122800012059.shtml",
+  "company": "",
+  "material_ids": [
+   "RAW_MILK"
+  ],
+  "matched_keywords": [
+   "原奶"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_f6a6d0a6d6a494ef52c5",
+  "date": "2026-12-28",
+  "published_at": "2026-12-28T10:02+08:00",
+  "fetched_at": "2026-12-28T16:47+08:00",
+  "title": "新华指数监测:永平核桃延续反弹果仁干果价格指数上行- 中国金融信息网",
+  "summary": "",
+  "source": "中国金融信息网",
+  "type": "价格行情",
+  "url": "https://www.cnfin.com/zs-lb/detail/20261228/4514500_1.html",
+  "company": "",
+  "material_ids": [
+   "WALNUT"
+  ],
+  "matched_keywords": [
+   "核桃"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_3f658ea8b137ed5e9086",
+  "date": "2026-12-28",
+  "published_at": "2026-12-28T09:58+08:00",
+  "fetched_at": "2026-12-28T16:47+08:00",
+  "title": "能繁母猪正常保有量目标或再下调,机构预计本轮累计去化有望突破17%",
+  "summary": "冬至过后南方腌腊需求降温,猪价小幅回落。中国养猪网监测显示,12月26日,全国外三元生猪均价回落至9.79元/公斤,较前一日下跌0.16元,当周猪价先涨后跌,周均价9.76元/公斤,环比仍下降0.5%。 猪价旺季不旺的同时,资金则在逆市布局。",
+  "source": "21世纪经济报道",
+  "type": "价格行情",
+  "url": "https://stock.eastmoney.com/a/202612283965422155.html",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "能繁母猪",
+   "生猪",
+   "猪价"
+  ],
+  "relevance_score": 11
+ },
+ {
   "id": "news_fea2af36f1d26f432779",
   "date": "2026-12-28",
   "published_at": "2026-12-28T09:04+08:00",
@@ -9533,120 +9649,5 @@
    "大豆"
   ],
   "relevance_score": 11
- },
- {
-  "id": "news_c98ad31ecf2812739174",
-  "date": "2026-11-26",
-  "published_at": "2026-11-26T05:04+08:00",
-  "fetched_at": "2026-11-29T23:47+08:00",
-  "title": "生猪商品报价动态(2026-11-25)",
-  "summary": "",
-  "source": "新浪财经_金融信息服务商",
-  "type": "价格行情",
-  "url": "https://finance.sina.cn/futuremarket/ncpzx/2026-11-25/detail-inizxtsf1842401.d.html",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_d7ee62b146f5a7566c3f",
-  "date": "2026-11-26",
-  "published_at": "2026-11-26T02:11+08:00",
-  "fetched_at": "2026-11-26T02:44+08:00",
-  "title": "天气降温推升消费 生猪市场价格回暖",
-  "summary": "",
-  "source": "新浪财经",
-  "type": "价格行情",
-  "url": "https://finance.sina.cn/2026-11-25/detail-inizwmwt9814764.d.html",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_f175b765347684712394",
-  "date": "2026-11-26",
-  "published_at": "2026-11-26T01:46+08:00",
-  "fetched_at": "2026-11-26T02:44+08:00",
-  "title": "生猪价格现短期反弹",
-  "summary": "近期,国内猪价短期反弹。农业农村部最新数据显示,11月第三周全国生猪价格为每公斤9.95元,环比上涨1.4%,结束了10月份以来连续6周下降的走势。卓创资讯监测数据显示,截至11月25日,现货市场全国生猪均价为10.14元/公斤,较月初上涨12.54%。",
-  "source": "证券日报",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611263939937739.html",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪",
-   "猪价"
-  ],
-  "relevance_score": 12
- },
- {
-  "id": "news_5d64492e0cde424157a3",
-  "date": "2026-11-26",
-  "published_at": "2026-11-26T01:20+08:00",
-  "fetched_at": "2026-11-26T02:44+08:00",
-  "title": "多空辩论更新:温氏股份首给2027年猪价鸡价前瞻,产能出清与双主业对冲分歧未解",
-  "summary": "",
-  "source": "证券之星",
-  "type": "供需动态",
-  "url": "https://stock.stockstar.com/RB2026112600000925.shtml",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "猪价"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_c12d019c12f3074cdc04",
-  "date": "2026-11-26",
-  "published_at": "2026-11-26T00:37+08:00",
-  "fetched_at": "2026-11-26T02:44+08:00",
-  "title": "英国酒饮行业称,玻璃包装收费下调后,包装改革仍可能推高成本",
-  "summary": "",
-  "source": "Vinetur",
-  "type": "供需动态",
-  "url": "https://www.vinetur.com/cn/20261125111918/britains-drinks-industry-says-packaging-reform-still-threatens-higher-costs-after-glass-fee-cuts.html",
-  "company": "",
-  "material_ids": [
-   "FG"
-  ],
-  "matched_keywords": [
-   "玻璃包装"
-  ],
-  "relevance_score": 9
- },
- {
-  "id": "news_951844993181b021c895",
-  "date": "2026-11-25",
-  "published_at": "2026-11-25T22:29+08:00",
-  "fetched_at": "2026-11-26T02:44+08:00",
-  "title": "欧洲乳业:原奶收购价下跌,功能性乳制品需求增长,贸易协议引发分歧",
-  "summary": "",
-  "source": "Dairy News Today",
-  "type": "价格行情",
-  "url": "https://dairynews.today/cn/news/europe_s_dairy_sector_falling_producer_prices_premium_demand_and_mercosur_divisions_5970601.html",
-  "company": "",
-  "material_ids": [
-   "RAW_MILK"
-  ],
-  "matched_keywords": [
-   "原奶"
-  ],
-  "relevance_score": 8
  }
 ]

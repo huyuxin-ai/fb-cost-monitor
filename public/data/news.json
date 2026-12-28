@@ -1,16 +1,17 @@
 {
- "updated_at": "2026-12-28T09:30+08:00",
+ "updated_at": "2026-12-28T16:47+08:00",
  "refresh_minutes": 30,
  "item_count": 200,
  "source_counts": {
+  "21世纪经济报道": 1,
   "21财经": 1,
   "DairyNews.today": 1,
   "Dairynews.today": 2,
-  "IndexBox": 5,
+  "IndexBox": 4,
   "Lesprom Network": 1,
   "Moomoo": 1,
   "QQ News": 4,
-  "Sohu": 7,
+  "Sohu": 6,
   "The Business Times": 1,
   "VOI.ID": 1,
   "Vietnam.vn": 1,
@@ -18,12 +19,13 @@
   "一德期货": 2,
   "上海中期期货": 2,
   "东吴期货": 2,
-  "东方财富": 1,
+  "东方财富": 2,
   "东方财富Choice数据": 1,
   "东方财富研究中心": 1,
   "东方财富网": 2,
   "中华网": 5,
   "中国经营报": 1,
+  "中国金融信息网": 1,
   "中州期货": 1,
   "中新经纬": 2,
   "中财网": 1,
@@ -35,11 +37,10 @@
   "凤凰网": 2,
   "券商中国": 1,
   "华人头条": 1,
-  "华声在线": 1,
   "南方财经网": 6,
   "发现报告": 1,
   "同花顺": 8,
-  "同花顺财经": 19,
+  "同花顺财经": 21,
   "国家粮食和物资储备局": 7,
   "大河财立方": 1,
   "富途牛牛": 1,
@@ -47,14 +48,11 @@
   "川观新闻": 1,
   "广州日报新花城": 1,
   "弘业期货": 2,
-  "手机新浪网": 1,
   "手机网易网": 1,
   "搜狐网": 9,
   "新华财经": 1,
   "新浪财经": 25,
-  "新浪财经_金融信息服务商": 1,
   "新湖期货": 1,
-  "旅日侨网": 1,
   "期货日报": 3,
   "正信期货": 1,
   "每日经济新闻": 4,
@@ -68,7 +66,7 @@
   "网易新闻客户端": 1,
   "腾讯新闻": 2,
   "英为财情 Investing.com": 2,
-  "证券之星": 12,
+  "证券之星": 13,
   "证券时报": 1,
   "证券时报网": 1,
   "财联社": 4,
@@ -76,6 +74,122 @@
   "아시아경제": 1
  },
  "items": [
+  {
+   "id": "news_9dedefa452a696038f69",
+   "date": "2026-12-28",
+   "published_at": "2026-12-28T16:15+08:00",
+   "fetched_at": "2026-12-28T16:47+08:00",
+   "title": "【PX—PTA】减产向上游传导,PX、PTA供需分化",
+   "summary": "",
+   "source": "同花顺财经",
+   "type": "供需动态",
+   "url": "https://news.10jqka.com.cn/20261227/c683305453.shtml",
+   "company": "",
+   "material_ids": [
+    "TA"
+   ],
+   "matched_keywords": [
+    "pta"
+   ],
+   "relevance_score": 8
+  },
+  {
+   "id": "news_bb46271d2b912d8bbb83",
+   "date": "2026-12-28",
+   "published_at": "2026-12-28T11:48+08:00",
+   "fetched_at": "2026-12-28T16:47+08:00",
+   "title": "猪肉股全线下跌 猪价不排除再度探底 德康农牧(02419)早盘跌超6%",
+   "summary": "",
+   "source": "东方财富",
+   "type": "价格行情",
+   "url": "https://finance.eastmoney.com/a/202612283965469924.html",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "猪价"
+   ],
+   "relevance_score": 8
+  },
+  {
+   "id": "news_54f32a884d2b5a14d4bf",
+   "date": "2026-12-28",
+   "published_at": "2026-12-28T11:46+08:00",
+   "fetched_at": "2026-12-28T16:47+08:00",
+   "title": "【现货】12月28日马来西亚棕榈油现货价格汇总",
+   "summary": "",
+   "source": "同花顺财经",
+   "type": "价格行情",
+   "url": "https://news.10jqka.com.cn/20261228/c683322160.shtml",
+   "company": "",
+   "material_ids": [
+    "P"
+   ],
+   "matched_keywords": [
+    "棕榈油"
+   ],
+   "relevance_score": 8
+  },
+  {
+   "id": "news_360db70fe074a5363e7a",
+   "date": "2026-12-28",
+   "published_at": "2026-12-28T11:41+08:00",
+   "fetched_at": "2026-12-28T16:47+08:00",
+   "title": "港股异动丨乳制品股走低,澳优跌3.5%,消费情绪差+原奶过剩_公司报道_港股_证券之星",
+   "summary": "",
+   "source": "证券之星",
+   "type": "价格行情",
+   "url": "https://hk.stockstar.com/IG2026122800012059.shtml",
+   "company": "",
+   "material_ids": [
+    "RAW_MILK"
+   ],
+   "matched_keywords": [
+    "原奶"
+   ],
+   "relevance_score": 8
+  },
+  {
+   "id": "news_f6a6d0a6d6a494ef52c5",
+   "date": "2026-12-28",
+   "published_at": "2026-12-28T10:02+08:00",
+   "fetched_at": "2026-12-28T16:47+08:00",
+   "title": "新华指数监测:永平核桃延续反弹果仁干果价格指数上行- 中国金融信息网",
+   "summary": "",
+   "source": "中国金融信息网",
+   "type": "价格行情",
+   "url": "https://www.cnfin.com/zs-lb/detail/20261228/4514500_1.html",
+   "company": "",
+   "material_ids": [
+    "WALNUT"
+   ],
+   "matched_keywords": [
+    "核桃"
+   ],
+   "relevance_score": 8
+  },
+  {
+   "id": "news_3f658ea8b137ed5e9086",
+   "date": "2026-12-28",
+   "published_at": "2026-12-28T09:58+08:00",
+   "fetched_at": "2026-12-28T16:47+08:00",
+   "title": "能繁母猪正常保有量目标或再下调,机构预计本轮累计去化有望突破17%",
+   "summary": "冬至过后南方腌腊需求降温,猪价小幅回落。中国养猪网监测显示,12月26日,全国外三元生猪均价回落至9.79元/公斤,较前一日下跌0.16元,当周猪价先涨后跌,周均价9.76元/公斤,环比仍下降0.5%。 猪价旺季不旺的同时,资金则在逆市布局。",
+   "source": "21世纪经济报道",
+   "type": "价格行情",
+   "url": "https://stock.eastmoney.com/a/202612283965422155.html",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "能繁母猪",
+    "生猪",
+    "猪价"
+   ],
+   "relevance_score": 11
+  },
   {
    "id": "news_fea2af36f1d26f432779",
    "date": "2026-12-28",
@@ -3817,120 +3931,6 @@
    ],
    "matched_keywords": [
     "生猪"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_7b964fa14c2fd1d4e14b",
-   "date": "2026-12-14",
-   "published_at": "2026-12-14T06:26+08:00",
-   "fetched_at": "2026-12-14T16:41+08:00",
-   "title": "12月14日猪价:涨冒烟了!猪价上涨“满堂彩”,腌腊起势、雨雪来袭,猪价上涨“拐点”兑现?",
-   "summary": "",
-   "source": "Sohu",
-   "type": "价格行情",
-   "url": "https://m.sohu.com/a/1114266300_120238851",
-   "company": "",
-   "material_ids": [
-    "LH"
-   ],
-   "matched_keywords": [
-    "猪价"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_44d27304a666739c918b",
-   "date": "2026-12-14",
-   "published_at": "2026-12-14T00:39+08:00",
-   "fetched_at": "2026-12-17T17:24+08:00",
-   "title": "山姆宣布:涨价近80%!很多人每天都在吃!|厄尔尼诺现象|金凯撒|鱼油|原料|秘鲁",
-   "summary": "",
-   "source": "新浪财经_金融信息服务商",
-   "type": "价格行情",
-   "url": "https://finance.sina.cn/2026-12-13/detail-inkcyymi5070051.d.html",
-   "company": "",
-   "material_ids": [
-    "FISHOIL"
-   ],
-   "matched_keywords": [
-    "鱼油"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_e5bebf53f099a92bd208",
-   "date": "2026-12-14",
-   "published_at": "2026-12-14T00:03+08:00",
-   "fetched_at": "2026-12-14T03:23+08:00",
-   "title": "日本山梨县时隔5年再次发现猪瘟疫情 至少650头仔猪将被扑杀",
-   "summary": "",
-   "source": "旅日侨网",
-   "type": "政策与供应",
-   "url": "https://www.jpchinapress.com/static/content/SS/2026-12-13/1581819515154767872.html",
-   "company": "",
-   "material_ids": [
-    "LH"
-   ],
-   "matched_keywords": [
-    "仔猪"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_e126189067ba144f665c",
-   "date": "2026-12-13",
-   "published_at": "2026-12-13T20:30+08:00",
-   "fetched_at": "2026-12-14T03:23+08:00",
-   "title": "2026年马来西亚棕榈油产量增长2.3%,库存攀升44.4% - 新闻和统计",
-   "summary": "",
-   "source": "IndexBox",
-   "type": "供需动态",
-   "url": "https://www.indexbox.io/zh-hans/blog/malaysias-palm-oil-output-rises-as-inventories-climb/",
-   "company": "",
-   "material_ids": [
-    "P"
-   ],
-   "matched_keywords": [
-    "棕榈油"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_fca08fbc2aa9d4aa1fea",
-   "date": "2026-12-13",
-   "published_at": "2026-12-13T20:00+08:00",
-   "fetched_at": "2026-12-17T23:15+08:00",
-   "title": "棕榈油价格要涨?看看这处能看风景的居家空间|朱利安·康威·麦吉尔|格莱诺克经济研究|棕榈油_新浪新闻",
-   "summary": "",
-   "source": "手机新浪网",
-   "type": "价格行情",
-   "url": "https://www.sina.cn/news/detail/5375754489565982.html",
-   "company": "",
-   "material_ids": [
-    "P"
-   ],
-   "matched_keywords": [
-    "棕榈油"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_411525172a6edccaa3ed",
-   "date": "2026-12-13",
-   "published_at": "2026-12-13T19:37+08:00",
-   "fetched_at": "2026-12-14T03:23+08:00",
-   "title": "气候扰动、渔场收紧!鱼油价格集体上涨,热门单品涨幅近八成",
-   "summary": "",
-   "source": "华声在线",
-   "type": "价格行情",
-   "url": "https://hunan.voc.com.cn/news/202612/34503748.html",
-   "company": "",
-   "material_ids": [
-    "FISHOIL"
-   ],
-   "matched_keywords": [
-    "鱼油"
    ],
    "relevance_score": 8
   }
