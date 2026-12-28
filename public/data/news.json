@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T03:17+08:00",
+ "updated_at": "2026-12-29T03:52+08:00",
  "refresh_minutes": 30,
  "item_count": 200,
  "source_counts": {
@@ -56,7 +56,6 @@
   "期货日报": 3,
   "正信期货": 1,
   "每日经济新闻": 4,
-  "汇通财经": 1,
   "混沌天成期货": 2,
   "澎湃新闻": 2,
   "瑞达期货": 2,
@@ -73,19 +72,20 @@
   "证券时报网": 1,
   "财联社": 4,
   "财闻": 1,
+  "黄金网": 1,
   "아시아경제": 1
  },
  "items": [
   {
-   "id": "news_08b8af3c0a1fcc1b0b22",
+   "id": "news_aa5d9975c9b745fc4e94",
    "date": "2026-12-28",
-   "published_at": "2026-12-28T20:23+08:00",
+   "published_at": "2026-12-28T21:12+08:00",
    "fetched_at": "2026-12-29T03:17+08:00",
-   "title": "节日需求与库存回落预期共振,棕榈油三连涨背后的供需博弈",
+   "title": "节日需求与库存回落预期共振,棕榈油三连涨背后的供需博弈_国际原油市场",
    "summary": "",
-   "source": "汇通财经",
+   "source": "黄金网",
    "type": "供需动态",
-   "url": "https://news.fx678.com/202612281950001597.shtml",
+   "url": "https://gold.cnfol.com/guojiyuanyousc/20261228/32456028.shtml",
    "company": "",
    "material_ids": [
     "P"
@@ -153,6 +153,25 @@
    ],
    "matched_keywords": [
     "pta"
+   ],
+   "relevance_score": 8
+  },
+  {
+   "id": "news_4f6aecce77c477fa5a89",
+   "date": "2026-12-28",
+   "published_at": "2026-12-28T16:11+08:00",
+   "fetched_at": "2026-12-29T03:52+08:00",
+   "title": "【现货】12月27日全国生猪现货价格汇总",
+   "summary": "",
+   "source": "同花顺财经",
+   "type": "价格行情",
+   "url": "https://news.10jqka.com.cn/20261227/c683305360.shtml",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "生猪"
    ],
    "relevance_score": 8
   },
@@ -3911,25 +3930,6 @@
    "source": "IndexBox",
    "type": "供需动态",
    "url": "https://www.indexbox.io/zh-hans/blog/palm-oil-faces-surplus-now-tight-supply-in-2027/",
-   "company": "",
-   "material_ids": [
-    "P"
-   ],
-   "matched_keywords": [
-    "棕榈油"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_a4efd212631c85a2faac",
-   "date": "2026-12-14",
-   "published_at": "2026-12-14T11:41+08:00",
-   "fetched_at": "2026-12-14T16:41+08:00",
-   "title": "【现货】12月14日马来西亚棕榈油现货价格汇总",
-   "summary": "",
-   "source": "同花顺财经",
-   "type": "价格行情",
-   "url": "https://news.10jqka.com.cn/20261214/c682838617.shtml",
    "company": "",
    "material_ids": [
     "P"
