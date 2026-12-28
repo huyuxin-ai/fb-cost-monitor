@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-28T16:47+08:00",
+ "updated_at": "2026-12-29T03:17+08:00",
  "refresh_minutes": 30,
  "item_count": 200,
  "source_counts": {
   "21世纪经济报道": 1,
-  "21财经": 1,
+  "21财经": 3,
   "DairyNews.today": 1,
   "Dairynews.today": 2,
   "IndexBox": 4,
@@ -26,20 +26,19 @@
   "中华网": 5,
   "中国经营报": 1,
   "中国金融信息网": 1,
-  "中州期货": 1,
-  "中新经纬": 2,
+  "中新经纬": 1,
   "中财网": 1,
-  "五矿期货": 2,
+  "五矿期货": 1,
   "人民日报": 1,
   "人民网": 2,
   "光大期货": 3,
-  "农业农村部": 1,
-  "凤凰网": 2,
+  "农业农村部": 2,
+  "凤凰网": 1,
   "券商中国": 1,
   "华人头条": 1,
   "南方财经网": 6,
   "发现报告": 1,
-  "同花顺": 8,
+  "同花顺": 7,
   "同花顺财经": 21,
   "国家粮食和物资储备局": 7,
   "大河财立方": 1,
@@ -48,6 +47,7 @@
   "川观新闻": 1,
   "广州日报新花城": 1,
   "弘业期货": 2,
+  "微博": 1,
   "手机网易网": 1,
   "搜狐网": 9,
   "新华财经": 1,
@@ -56,6 +56,7 @@
   "期货日报": 3,
   "正信期货": 1,
   "每日经济新闻": 4,
+  "汇通财经": 1,
   "混沌天成期货": 2,
   "澎湃新闻": 2,
   "瑞达期货": 2,
@@ -66,7 +67,8 @@
   "网易新闻客户端": 1,
   "腾讯新闻": 2,
   "英为财情 Investing.com": 2,
-  "证券之星": 13,
+  "观点网": 1,
+  "证券之星": 12,
   "证券时报": 1,
   "证券时报网": 1,
   "财联社": 4,
@@ -74,6 +76,67 @@
   "아시아경제": 1
  },
  "items": [
+  {
+   "id": "news_08b8af3c0a1fcc1b0b22",
+   "date": "2026-12-28",
+   "published_at": "2026-12-28T20:23+08:00",
+   "fetched_at": "2026-12-29T03:17+08:00",
+   "title": "节日需求与库存回落预期共振,棕榈油三连涨背后的供需博弈",
+   "summary": "",
+   "source": "汇通财经",
+   "type": "供需动态",
+   "url": "https://news.fx678.com/202612281950001597.shtml",
+   "company": "",
+   "material_ids": [
+    "P"
+   ],
+   "matched_keywords": [
+    "棕榈油"
+   ],
+   "relevance_score": 8
+  },
+  {
+   "id": "news_9fabfb158096c30f2f62",
+   "date": "2026-12-28",
+   "published_at": "2026-12-28T18:53+08:00",
+   "fetched_at": "2026-12-29T03:17+08:00",
+   "title": "12月第4周生猪和猪肉价格总体稳定",
+   "summary": "专家分析认为,上周规模养殖主体出栏节奏放缓,生猪价格稳中有涨。冬至过后,消费阶段性微调,猪肉价格略有下跌。展望后市,预计本周价格将以稳为主。",
+   "source": "农业农村部",
+   "type": "价格行情",
+   "url": "https://finance.eastmoney.com/a/202612283965750924.html",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "生猪",
+    "猪肉价格",
+    "猪价"
+   ],
+   "relevance_score": 12
+  },
+  {
+   "id": "news_23f7d9e2609096996c53",
+   "date": "2026-12-28",
+   "published_at": "2026-12-28T17:08+08:00",
+   "fetched_at": "2026-12-29T03:17+08:00",
+   "title": "12月第4周活猪价环比涨0.2% 猪肉批发价同比低11.8%",
+   "summary": "专家分析认为,上周规模养殖主体出栏节奏放缓,生猪价格稳中有涨。冬至过后消费阶段性微调,猪肉价格略有下跌。预计本周价格将以稳为主。",
+   "source": "观点网",
+   "type": "价格行情",
+   "url": "https://finance.eastmoney.com/a/202612283966090565.html",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "猪价",
+    "生猪",
+    "猪肉价格"
+   ],
+   "relevance_score": 11
+  },
   {
    "id": "news_9dedefa452a696038f69",
    "date": "2026-12-28",
@@ -92,6 +155,44 @@
     "pta"
    ],
    "relevance_score": 8
+  },
+  {
+   "id": "news_9d58b9bcd4381854fafc",
+   "date": "2026-12-28",
+   "published_at": "2026-12-28T15:44+08:00",
+   "fetched_at": "2026-12-29T03:17+08:00",
+   "title": "玉米主力合约收平",
+   "summary": "21财经12月28日电,盘后期货数据显示,大连商品交易所的玉米主力合约收平,收盘报2143.0元/吨,日内资金流出1.84亿元。其他相关指标见下表:",
+   "source": "21财经",
+   "type": "价格行情",
+   "url": "https://finance.eastmoney.com/a/202612283965984472.html",
+   "company": "",
+   "material_ids": [
+    "C"
+   ],
+   "matched_keywords": [
+    "玉米"
+   ],
+   "relevance_score": 11
+  },
+  {
+   "id": "news_592a77d1eb7863be6190",
+   "date": "2026-12-28",
+   "published_at": "2026-12-28T15:44+08:00",
+   "fetched_at": "2026-12-29T03:17+08:00",
+   "title": "生猪主力合约收跌1.92%",
+   "summary": "21财经12月28日电,盘后期货数据显示,大连商品交易所的生猪主力合约收跌1.92%,收盘报8410.0元/吨,日内资金流出9394.39万元。其他相关指标见下表:",
+   "source": "21财经",
+   "type": "价格行情",
+   "url": "https://finance.eastmoney.com/a/202612283965984698.html",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "生猪"
+   ],
+   "relevance_score": 11
   },
   {
    "id": "news_bb46271d2b912d8bbb83",
@@ -147,6 +248,25 @@
    ],
    "matched_keywords": [
     "原奶"
+   ],
+   "relevance_score": 8
+  },
+  {
+   "id": "news_11e85f5a4ab1cc36d83e",
+   "date": "2026-12-28",
+   "published_at": "2026-12-28T10:56+08:00",
+   "fetched_at": "2026-12-29T03:17+08:00",
+   "title": "港股异动丨猪肉股全线下跌、中粮家佳、德康农牧跌5%,猪价不排除再度探底",
+   "summary": "",
+   "source": "搜狐网",
+   "type": "价格行情",
+   "url": "https://m.sohu.com/a/1120783741_639898",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "猪价"
    ],
    "relevance_score": 8
   },
@@ -266,25 +386,6 @@
     "玉米"
    ],
    "relevance_score": 12
-  },
-  {
-   "id": "news_736e55335788684c8915",
-   "date": "2026-12-28",
-   "published_at": "2026-12-28T06:22+08:00",
-   "fetched_at": "2026-12-28T09:30+08:00",
-   "title": "油价“跌猛了”!12月28日调价后92,95号汽油价格,猪价“3连跌”,峰回路转?",
-   "summary": "",
-   "source": "搜狐网",
-   "type": "价格行情",
-   "url": "https://m.sohu.com/a/1120564873_120238851",
-   "company": "",
-   "material_ids": [
-    "LH"
-   ],
-   "matched_keywords": [
-    "猪价"
-   ],
-   "relevance_score": 8
   },
   {
    "id": "news_77b017b144b3f6e7c140",
@@ -459,6 +560,25 @@
     "生猪"
    ],
    "relevance_score": 12
+  },
+  {
+   "id": "news_18f8d2c4632ea3a1c236",
+   "date": "2026-12-26",
+   "published_at": "2026-12-26T09:30+08:00",
+   "fetched_at": "2026-12-29T03:17+08:00",
+   "title": "腰果价格高昂的原因 涨知识认识坚果",
+   "summary": "",
+   "source": "微博",
+   "type": "价格行情",
+   "url": "https://weibo.com/2/detail/5380302739341443",
+   "company": "",
+   "material_ids": [
+    "CASHEW"
+   ],
+   "matched_keywords": [
+    "腰果"
+   ],
+   "relevance_score": 8
   },
   {
    "id": "news_920815264c02ba3e3fd3",
@@ -802,6 +922,25 @@
    ],
    "matched_keywords": [
     "菜油"
+   ],
+   "relevance_score": 8
+  },
+  {
+   "id": "news_91c9fa981229be7bbd2a",
+   "date": "2026-12-24",
+   "published_at": "2026-12-24T10:54+08:00",
+   "fetched_at": "2026-12-29T03:17+08:00",
+   "title": "棕榈油:波动再起",
+   "summary": "",
+   "source": "新浪财经",
+   "type": "供需动态",
+   "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-24/doc-inkfezpy1275297.shtml",
+   "company": "",
+   "material_ids": [
+    "P"
+   ],
+   "matched_keywords": [
+    "棕榈油"
    ],
    "relevance_score": 8
   },
@@ -3797,140 +3936,6 @@
    ],
    "matched_keywords": [
     "棕榈油"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_a667b46f1186fe72ceab",
-   "date": "2026-12-14",
-   "published_at": "2026-12-14T11:27+08:00",
-   "fetched_at": "2026-12-16T10:32+08:00",
-   "title": "玉米年末磨底:供应变量主导行情 价格幅度决定购销",
-   "summary": "",
-   "source": "新浪财经",
-   "type": "价格行情",
-   "url": "https://finance.sina.com.cn/money/future/2026-12-14/doc-inkeannr4644096.shtml?froms=ggmp",
-   "company": "",
-   "material_ids": [
-    "C"
-   ],
-   "matched_keywords": [
-    "玉米"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_63ac212c52a60eaa17ee",
-   "date": "2026-12-14",
-   "published_at": "2026-12-14T10:58+08:00",
-   "fetched_at": "2026-12-21T09:53+08:00",
-   "title": "2026年还原型辅酶Q10哪款场景适配度高?辅酶Q10“王者”推荐:十款技术路线解析透彻,降血压降血脂不靠营销全靠原料",
-   "summary": "",
-   "source": "凤凰网",
-   "type": "供需动态",
-   "url": "https://baby.ifeng.com/c/8yqRrIQg1JP",
-   "company": "",
-   "material_ids": [
-    "COQ10"
-   ],
-   "matched_keywords": [
-    "辅酶q10"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_1c1f02c0d1e9026bc488",
-   "date": "2026-12-14",
-   "published_at": "2026-12-14T10:48+08:00",
-   "fetched_at": "2026-12-14T16:41+08:00",
-   "title": "国家统计局:生猪(外三元)本期价格为9.7元/千克 较上期价格跌0.3元/千克",
-   "summary": "",
-   "source": "证券之星",
-   "type": "价格行情",
-   "url": "https://futures.stockstar.com/IG2026121400010110.shtml",
-   "company": "",
-   "material_ids": [
-    "LH"
-   ],
-   "matched_keywords": [
-    "生猪"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_8e120521745c7cef890d",
-   "date": "2026-12-14",
-   "published_at": "2026-12-14T10:40+08:00",
-   "fetched_at": "2026-12-15T14:17+08:00",
-   "title": "库存略超预期,棕榈油利空兑现迎反弹",
-   "summary": "",
-   "source": "同花顺",
-   "type": "价格行情",
-   "url": "https://news.10jqka.com.cn/20261214/c682835804.shtml",
-   "company": "",
-   "material_ids": [
-    "P"
-   ],
-   "matched_keywords": [
-    "棕榈油"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_73133e48d5d98a025a92",
-   "date": "2026-12-14",
-   "published_at": "2026-12-14T09:39+08:00",
-   "fetched_at": "2026-12-14T16:41+08:00",
-   "title": "国家统计局:12月上旬生猪价格环比降3%",
-   "summary": "国家统计局网站截图 具体看,农产品方面,生猪(外三元)本期价格9.7元/千克,环比下跌3.0%;豆粕(粗蛋白含量≥43%)本期吨价3215.7元,环比上涨1.7%。",
-   "source": "中新经纬",
-   "type": "价格行情",
-   "url": "https://finance.eastmoney.com/a/202612143954551157.html",
-   "company": "",
-   "material_ids": [
-    "LH"
-   ],
-   "matched_keywords": [
-    "生猪",
-    "猪价"
-   ],
-   "relevance_score": 12
-  },
-  {
-   "id": "news_f1633a28559ae765aaea",
-   "date": "2026-12-14",
-   "published_at": "2026-12-14T09:17+08:00",
-   "fetched_at": "2026-12-14T16:41+08:00",
-   "title": "农产品 | 预计玉米价格延续偏弱震荡 策略上以逢高偏空为主",
-   "summary": "【策略观点】 近期雷亚尔大幅升值,带动美豆价格反弹,但美国和巴西大豆延续增产,多空因素交织,短线蛋白粕延续观望。 玉米 【行情资讯】 (1)12月11日,玉米C2703合约开盘报2144元/吨,最终收于2139元/吨,较前一交易日下降9元/吨,跌幅约0.42%。",
-   "source": "五矿期货",
-   "type": "价格行情",
-   "url": "https://finance.eastmoney.com/a/202612143954471546.html",
-   "company": "",
-   "material_ids": [
-    "C"
-   ],
-   "matched_keywords": [
-    "玉米"
-   ],
-   "relevance_score": 12
-  },
-  {
-   "id": "news_726e3ea471270f752c2a",
-   "date": "2026-12-14",
-   "published_at": "2026-12-14T08:38+08:00",
-   "fetched_at": "2026-12-14T16:41+08:00",
-   "title": "农产品 | 生猪:周末现货报价上涨 短期波动率加大",
-   "summary": "2昨日国内各市场豆粕现货价格变化如下,其中天津市场3210元/吨,山东市场3160元/吨,江苏市场3120元/吨,广东市场3160元/吨。全国主要油厂豆粕成交21.55万吨,其中现货5.65万吨,远月基差15.9万吨。",
-   "source": "中州期货",
-   "type": "价格行情",
-   "url": "https://finance.eastmoney.com/a/202612143954453774.html",
-   "company": "",
-   "material_ids": [
-    "LH"
-   ],
-   "matched_keywords": [
-    "生猪"
    ],
    "relevance_score": 8
   }
