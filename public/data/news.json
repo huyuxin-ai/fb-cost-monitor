@@ -1,21 +1,21 @@
 {
- "updated_at": "2026-12-28T05:17+08:00",
+ "updated_at": "2026-12-28T09:30+08:00",
  "refresh_minutes": 30,
  "item_count": 200,
  "source_counts": {
   "21财经": 1,
   "DairyNews.today": 1,
   "Dairynews.today": 2,
-  "IndexBox": 4,
+  "IndexBox": 5,
   "Lesprom Network": 1,
   "Moomoo": 1,
   "QQ News": 4,
-  "Sohu": 9,
+  "Sohu": 7,
   "The Business Times": 1,
   "VOI.ID": 1,
   "Vietnam.vn": 1,
   "haijingshe.com": 1,
-  "一德期货": 1,
+  "一德期货": 2,
   "上海中期期货": 2,
   "东吴期货": 2,
   "东方财富": 1,
@@ -28,6 +28,7 @@
   "中新经纬": 2,
   "中财网": 1,
   "五矿期货": 2,
+  "人民日报": 1,
   "人民网": 2,
   "光大期货": 3,
   "农业农村部": 1,
@@ -48,19 +49,18 @@
   "弘业期货": 2,
   "手机新浪网": 1,
   "手机网易网": 1,
-  "搜狐网": 8,
+  "搜狐网": 9,
   "新华财经": 1,
-  "新浪财经": 26,
+  "新浪财经": 25,
   "新浪财经_金融信息服务商": 1,
   "新湖期货": 1,
   "旅日侨网": 1,
-  "时代周报": 1,
-  "期货日报": 2,
+  "期货日报": 3,
   "正信期货": 1,
   "每日经济新闻": 4,
   "混沌天成期货": 2,
   "澎湃新闻": 2,
-  "瑞达期货": 1,
+  "瑞达期货": 2,
   "界面新闻": 2,
   "科技日报": 1,
   "第一财经": 5,
@@ -68,7 +68,7 @@
   "网易新闻客户端": 1,
   "腾讯新闻": 2,
   "英为财情 Investing.com": 2,
-  "证券之星": 14,
+  "证券之星": 12,
   "证券时报": 1,
   "证券时报网": 1,
   "财联社": 4,
@@ -76,6 +76,102 @@
   "아시아경제": 1
  },
  "items": [
+  {
+   "id": "news_fea2af36f1d26f432779",
+   "date": "2026-12-28",
+   "published_at": "2026-12-28T09:04+08:00",
+   "fetched_at": "2026-12-28T09:30+08:00",
+   "title": "农产品 | 现货市场偏弱拖累下 近期玉米维持低位偏弱震荡",
+   "summary": "盘面来看,隔夜菜粕窄幅震荡,由于自身基本面偏弱,近期走势总体弱于豆粕,短期偏震荡。 玉米 芝加哥交易所(CBOT)玉米期货周五休市,隔夜玉米2703合约收涨0.37%。南美作物天气状况整体良好,压制市场情绪,美玉米期价低位震荡。",
+   "source": "瑞达期货",
+   "type": "价格行情",
+   "url": "https://finance.eastmoney.com/a/202612283965390613.html",
+   "company": "",
+   "material_ids": [
+    "C"
+   ],
+   "matched_keywords": [
+    "玉米"
+   ],
+   "relevance_score": 12
+  },
+  {
+   "id": "news_696740a85a02985a79c7",
+   "date": "2026-12-28",
+   "published_at": "2026-12-28T08:57+08:00",
+   "fetched_at": "2026-12-28T09:30+08:00",
+   "title": "农产品 | 供应端问题尚未解决 猪价上方仍承压",
+   "summary": "生猪: 规模场报价波动较大,散户未明显跟随,现货均价仍在10以下。本周养殖场降重不及预期,供应端问题尚未解决,猪价上方仍承压。近月跟随现货波动为主,逢高偏空思路不变,短期扰动因素较多,行情波动较大,建议谨慎操作。",
+   "source": "一德期货",
+   "type": "价格行情",
+   "url": "https://finance.eastmoney.com/a/202612283965386637.html",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "猪价",
+    "生猪"
+   ],
+   "relevance_score": 12
+  },
+  {
+   "id": "news_f102f7f70d8261da646d",
+   "date": "2026-12-28",
+   "published_at": "2026-12-28T08:50+08:00",
+   "fetched_at": "2026-12-28T09:30+08:00",
+   "title": "厄尔尼诺的影响不只鱼油涨价",
+   "summary": "记者了解到,一家会员超市的鱼油产品价格较此前上涨近八成。今年以来,多款鱼油产品陆续涨价,主要原因均指向厄尔尼诺现象导致原料减产、成本抬升。 在秘鲁,当地近海海洋环境发生变化,鱼油主要原料鳀鱼可捕捞量锐减。",
+   "source": "人民日报",
+   "type": "价格行情",
+   "url": "https://finance.eastmoney.com/a/202612283965348572.html",
+   "company": "",
+   "material_ids": [
+    "FISHOIL"
+   ],
+   "matched_keywords": [
+    "鱼油"
+   ],
+   "relevance_score": 12
+  },
+  {
+   "id": "news_56cff11b7f70bcd2e05e",
+   "date": "2026-12-28",
+   "published_at": "2026-12-28T08:17+08:00",
+   "fetched_at": "2026-12-28T09:30+08:00",
+   "title": "玉米短期具有反弹动能",
+   "summary": "需求端,生猪养殖利润低迷,饲料企业仅刚需补库,玉米饲料库存可用天数持续处于近年来低位,且随着生猪价格走弱,市场存栏去化的预期升温,明年下半年可能看到存栏实质去化,玉米饲用需求将随之减少。另外,深加工利润表现一般,深加工企业补库积极性不高,对玉米需求的支撑也有限。",
+   "source": "期货日报",
+   "type": "价格行情",
+   "url": "https://finance.eastmoney.com/a/202612283965376170.html",
+   "company": "",
+   "material_ids": [
+    "C"
+   ],
+   "matched_keywords": [
+    "玉米"
+   ],
+   "relevance_score": 12
+  },
+  {
+   "id": "news_736e55335788684c8915",
+   "date": "2026-12-28",
+   "published_at": "2026-12-28T06:22+08:00",
+   "fetched_at": "2026-12-28T09:30+08:00",
+   "title": "油价“跌猛了”!12月28日调价后92,95号汽油价格,猪价“3连跌”,峰回路转?",
+   "summary": "",
+   "source": "搜狐网",
+   "type": "价格行情",
+   "url": "https://m.sohu.com/a/1120564873_120238851",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "猪价"
+   ],
+   "relevance_score": 8
+  },
   {
    "id": "news_77b017b144b3f6e7c140",
    "date": "2026-12-27",
@@ -285,6 +381,25 @@
    ],
    "matched_keywords": [
     "猪价"
+   ],
+   "relevance_score": 8
+  },
+  {
+   "id": "news_0b0dacd57e3334479e5f",
+   "date": "2026-12-26",
+   "published_at": "2026-12-26T01:16+08:00",
+   "fetched_at": "2026-12-28T09:30+08:00",
+   "title": "全球维生素D3片剂市场需求有望增长至2035年,日常健康管理应用扩大 - 新闻和统计",
+   "summary": "",
+   "source": "IndexBox",
+   "type": "供需动态",
+   "url": "https://www.indexbox.io/zh-hans/blog/vitamin-d3-tablets-market-growth-to-extend-toward-2035-as-daily-wellness-use-broadens/",
+   "company": "",
+   "material_ids": [
+    "VD3"
+   ],
+   "matched_keywords": [
+    "维生素d3"
    ],
    "relevance_score": 8
   },
@@ -3816,121 +3931,6 @@
    ],
    "matched_keywords": [
     "鱼油"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_dcc77e94840923316ec0",
-   "date": "2026-12-13",
-   "published_at": "2026-12-13T19:28+08:00",
-   "fetched_at": "2026-12-15T14:17+08:00",
-   "title": "农林牧渔行业周报:肉奶价格持续上涨,关注牧业景气上行_行业研究_研报",
-   "summary": "",
-   "source": "证券之星",
-   "type": "价格行情",
-   "url": "https://stock.stockstar.com/JC2026121300009923.shtml",
-   "company": "",
-   "material_ids": [
-    "RAW_MILK"
-   ],
-   "matched_keywords": [
-    "奶价"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_a42d302a16d74472598b",
-   "date": "2026-12-13",
-   "published_at": "2026-12-13T16:59+08:00",
-   "fetched_at": "2026-12-16T10:32+08:00",
-   "title": "农林牧渔行业周报:冬至前屠宰量回升,供给压力制约猪价反弹_行业研究_研报",
-   "summary": "",
-   "source": "证券之星",
-   "type": "价格行情",
-   "url": "https://stock.stockstar.com/JC2026121300009532.shtml",
-   "company": "",
-   "material_ids": [
-    "LH"
-   ],
-   "matched_keywords": [
-    "猪价"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_7d68f541c97a18559aba",
-   "date": "2026-12-13",
-   "published_at": "2026-12-13T15:11+08:00",
-   "fetched_at": "2026-12-14T03:23+08:00",
-   "title": "饲料养殖:供应宽松 猪价偏弱震荡格局2026.12.13",
-   "summary": "",
-   "source": "Sohu",
-   "type": "价格行情",
-   "url": "https://m.sohu.com/a/1114200555_122014422",
-   "company": "",
-   "material_ids": [
-    "LH"
-   ],
-   "matched_keywords": [
-    "猪价"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_3048191c152708c5626a",
-   "date": "2026-12-13",
-   "published_at": "2026-12-13T15:03+08:00",
-   "fetched_at": "2026-12-14T16:41+08:00",
-   "title": "油脂粕类:高库存影响边际递减,棕油反弹",
-   "summary": "",
-   "source": "新浪财经",
-   "type": "价格行情",
-   "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-13/doc-inkczzwq4094227.shtml",
-   "company": "",
-   "material_ids": [
-    "P"
-   ],
-   "matched_keywords": [
-    "棕油"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_ec3e65e4be8456193e35",
-   "date": "2026-12-13",
-   "published_at": "2026-12-13T00:01+08:00",
-   "fetched_at": "2026-12-13T12:02+08:00",
-   "title": "猪肉卖不动了?11月生猪价跌破9元/公斤 业内:预计明年高点或超13元/公斤",
-   "summary": "11月生猪价格仍然不乐观。 截至12月11日,已有多家生猪养殖企业陆续发布11月销售简报。",
-   "source": "时代周报",
-   "type": "价格行情",
-   "url": "https://finance.eastmoney.com/a/202612123954267249.html",
-   "company": "",
-   "material_ids": [
-    "LH"
-   ],
-   "matched_keywords": [
-    "生猪",
-    "猪价"
-   ],
-   "relevance_score": 11
-  },
-  {
-   "id": "news_0f47cb318cb126b7c0ba",
-   "date": "2026-12-12",
-   "published_at": "2026-12-12T18:07+08:00",
-   "fetched_at": "2026-12-13T12:02+08:00",
-   "title": "福润食品月销21万头生猪,屠宰产能不能代替食品安全底线",
-   "summary": "",
-   "source": "Sohu",
-   "type": "供需动态",
-   "url": "https://m.sohu.com/a/1113949758_99990677",
-   "company": "",
-   "material_ids": [
-    "LH"
-   ],
-   "matched_keywords": [
-    "生猪"
    ],
    "relevance_score": 8
   }

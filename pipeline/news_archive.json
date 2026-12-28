@@ -1,5 +1,101 @@
 [
  {
+  "id": "news_fea2af36f1d26f432779",
+  "date": "2026-12-28",
+  "published_at": "2026-12-28T09:04+08:00",
+  "fetched_at": "2026-12-28T09:30+08:00",
+  "title": "农产品 | 现货市场偏弱拖累下 近期玉米维持低位偏弱震荡",
+  "summary": "盘面来看,隔夜菜粕窄幅震荡,由于自身基本面偏弱,近期走势总体弱于豆粕,短期偏震荡。 玉米 芝加哥交易所(CBOT)玉米期货周五休市,隔夜玉米2703合约收涨0.37%。南美作物天气状况整体良好,压制市场情绪,美玉米期价低位震荡。",
+  "source": "瑞达期货",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/a/202612283965390613.html",
+  "company": "",
+  "material_ids": [
+   "C"
+  ],
+  "matched_keywords": [
+   "玉米"
+  ],
+  "relevance_score": 12
+ },
+ {
+  "id": "news_696740a85a02985a79c7",
+  "date": "2026-12-28",
+  "published_at": "2026-12-28T08:57+08:00",
+  "fetched_at": "2026-12-28T09:30+08:00",
+  "title": "农产品 | 供应端问题尚未解决 猪价上方仍承压",
+  "summary": "生猪: 规模场报价波动较大,散户未明显跟随,现货均价仍在10以下。本周养殖场降重不及预期,供应端问题尚未解决,猪价上方仍承压。近月跟随现货波动为主,逢高偏空思路不变,短期扰动因素较多,行情波动较大,建议谨慎操作。",
+  "source": "一德期货",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/a/202612283965386637.html",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "猪价",
+   "生猪"
+  ],
+  "relevance_score": 12
+ },
+ {
+  "id": "news_f102f7f70d8261da646d",
+  "date": "2026-12-28",
+  "published_at": "2026-12-28T08:50+08:00",
+  "fetched_at": "2026-12-28T09:30+08:00",
+  "title": "厄尔尼诺的影响不只鱼油涨价",
+  "summary": "记者了解到,一家会员超市的鱼油产品价格较此前上涨近八成。今年以来,多款鱼油产品陆续涨价,主要原因均指向厄尔尼诺现象导致原料减产、成本抬升。 在秘鲁,当地近海海洋环境发生变化,鱼油主要原料鳀鱼可捕捞量锐减。",
+  "source": "人民日报",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/a/202612283965348572.html",
+  "company": "",
+  "material_ids": [
+   "FISHOIL"
+  ],
+  "matched_keywords": [
+   "鱼油"
+  ],
+  "relevance_score": 12
+ },
+ {
+  "id": "news_56cff11b7f70bcd2e05e",
+  "date": "2026-12-28",
+  "published_at": "2026-12-28T08:17+08:00",
+  "fetched_at": "2026-12-28T09:30+08:00",
+  "title": "玉米短期具有反弹动能",
+  "summary": "需求端,生猪养殖利润低迷,饲料企业仅刚需补库,玉米饲料库存可用天数持续处于近年来低位,且随着生猪价格走弱,市场存栏去化的预期升温,明年下半年可能看到存栏实质去化,玉米饲用需求将随之减少。另外,深加工利润表现一般,深加工企业补库积极性不高,对玉米需求的支撑也有限。",
+  "source": "期货日报",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/a/202612283965376170.html",
+  "company": "",
+  "material_ids": [
+   "C"
+  ],
+  "matched_keywords": [
+   "玉米"
+  ],
+  "relevance_score": 12
+ },
+ {
+  "id": "news_736e55335788684c8915",
+  "date": "2026-12-28",
+  "published_at": "2026-12-28T06:22+08:00",
+  "fetched_at": "2026-12-28T09:30+08:00",
+  "title": "油价“跌猛了”!12月28日调价后92,95号汽油价格,猪价“3连跌”,峰回路转?",
+  "summary": "",
+  "source": "搜狐网",
+  "type": "价格行情",
+  "url": "https://m.sohu.com/a/1120564873_120238851",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "猪价"
+  ],
+  "relevance_score": 8
+ },
+ {
   "id": "news_77b017b144b3f6e7c140",
   "date": "2026-12-27",
   "published_at": "2026-12-27T20:22+08:00",
@@ -208,6 +304,25 @@
   ],
   "matched_keywords": [
    "猪价"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_0b0dacd57e3334479e5f",
+  "date": "2026-12-26",
+  "published_at": "2026-12-26T01:16+08:00",
+  "fetched_at": "2026-12-28T09:30+08:00",
+  "title": "全球维生素D3片剂市场需求有望增长至2035年,日常健康管理应用扩大 - 新闻和统计",
+  "summary": "",
+  "source": "IndexBox",
+  "type": "供需动态",
+  "url": "https://www.indexbox.io/zh-hans/blog/vitamin-d3-tablets-market-growth-to-extend-toward-2035-as-daily-wellness-use-broadens/",
+  "company": "",
+  "material_ids": [
+   "VD3"
+  ],
+  "matched_keywords": [
+   "维生素d3"
   ],
   "relevance_score": 8
  },
@@ -9531,120 +9646,6 @@
   ],
   "matched_keywords": [
    "原奶"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_590e0f5bb393cf20f2e6",
-  "date": "2026-11-25",
-  "published_at": "2026-11-25T21:37+08:00",
-  "fetched_at": "2026-11-26T23:37+08:00",
-  "title": "PX-PTA-MEG:现货流动性紧张,还能空吗?",
-  "summary": "",
-  "source": "新浪财经_金融信息服务商",
-  "type": "价格行情",
-  "url": "https://finance.sina.cn/futuremarket/qsyw/2026-11-25/detail-inizxxye8531829.d.html",
-  "company": "",
-  "material_ids": [
-   "TA"
-  ],
-  "matched_keywords": [
-   "pta"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_c1d506bc8d8a6c532c3d",
-  "date": "2026-11-25",
-  "published_at": "2026-11-25T21:29+08:00",
-  "fetched_at": "2026-11-26T02:44+08:00",
-  "title": "印尼棕榈油出口新费用细节曝光,成本结构将如何重塑?_外汇动态报道",
-  "summary": "",
-  "source": "汇通财经",
-  "type": "供需动态",
-  "url": "https://www.fx678.com/202611252129049080.shtml",
-  "company": "",
-  "material_ids": [
-   "P"
-  ],
-  "matched_keywords": [
-   "棕榈油"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_55ea5bba7660dd1f9f1b",
-  "date": "2026-11-25",
-  "published_at": "2026-11-25T17:22+08:00",
-  "fetched_at": "2026-11-25T22:09+08:00",
-  "title": "生意社:11月棕榈油行情弱势下跌",
-  "summary": "",
-  "source": "新浪财经",
-  "type": "价格行情",
-  "url": "https://finance.sina.com.cn/money/future/nyzx/2026-11-25/doc-inizxxyi4239027.shtml",
-  "company": "",
-  "material_ids": [
-   "P"
-  ],
-  "matched_keywords": [
-   "棕榈油"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_bdcf91b9c961260df507",
-  "date": "2026-11-25",
-  "published_at": "2026-11-25T16:50+08:00",
-  "fetched_at": "2026-11-25T22:09+08:00",
-  "title": "价格前线|11月25日生猪出栏价异动提示",
-  "summary": "",
-  "source": "同花顺",
-  "type": "价格行情",
-  "url": "https://m.10jqka.com.cn/20261125/c682202994.shtml",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_7f00e8f9cce7541ab8e2",
-  "date": "2026-11-25",
-  "published_at": "2026-11-25T16:00+08:00",
-  "fetched_at": "2026-11-27T08:23+08:00",
-  "title": "【现货】11月25日全国各地区白糖现货价格汇总",
-  "summary": "",
-  "source": "同花顺",
-  "type": "价格行情",
-  "url": "https://m.10jqka.com.cn/20261125/c682190215.shtml",
-  "company": "",
-  "material_ids": [
-   "SR"
-  ],
-  "matched_keywords": [
-   "白糖"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_a5f4e0ffc1a9a111b2bf",
-  "date": "2026-11-25",
-  "published_at": "2026-11-25T15:54+08:00",
-  "fetched_at": "2026-11-26T23:37+08:00",
-  "title": "【收评】菜油日内下跌0.97% 机构称马棕出口数据不佳,油脂技术性反弹",
-  "summary": "",
-  "source": "同花顺财经",
-  "type": "价格行情",
-  "url": "https://m.10jqka.com.cn/20261125/c682197638.shtml",
-  "company": "",
-  "material_ids": [
-   "OI"
-  ],
-  "matched_keywords": [
-   "菜油"
   ],
   "relevance_score": 8
  }
