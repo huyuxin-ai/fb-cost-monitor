@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T18:34+08:00",
+ "updated_at": "2026-12-30T00:40+08:00",
  "refresh_minutes": 30,
  "item_count": 200,
  "source_counts": {
@@ -23,7 +23,7 @@
   "东方财富Choice数据": 1,
   "东方财富研究中心": 1,
   "东方财富网": 1,
-  "中华网": 5,
+  "中华网": 4,
   "中国经营报": 1,
   "中国金融信息网": 1,
   "中宏网": 1,
@@ -38,20 +38,19 @@
   "南方财经网": 4,
   "发现报告": 1,
   "同花顺": 6,
-  "同花顺财经": 26,
+  "同花顺财经": 27,
   "国信期货": 1,
   "国家粮食和物资储备局": 7,
   "大河财立方": 1,
   "富途牛牛": 1,
   "导油网": 2,
   "川观新闻": 1,
-  "广州日报新花城": 1,
   "弘业期货": 1,
   "微博": 1,
   "手机网易网": 1,
   "搜狐网": 9,
   "新华财经": 1,
-  "新浪财经": 26,
+  "新浪财经": 25,
   "新湖期货": 1,
   "期货日报": 4,
   "正信期货": 1,
@@ -66,8 +65,9 @@
   "网易新闻客户端": 1,
   "腾讯新闻": 2,
   "英为财情 Investing.com": 2,
-  "观点网": 1,
+  "观点网": 2,
   "证券之星": 10,
+  "证券日报": 1,
   "证券时报": 1,
   "证券时报网": 1,
   "财联社": 4,
@@ -76,6 +76,25 @@
   "아시아경제": 1
  },
  "items": [
+  {
+   "id": "news_64af37cc1bbab11b4766",
+   "date": "2026-12-29",
+   "published_at": "2026-12-29T19:41+08:00",
+   "fetched_at": "2026-12-30T00:40+08:00",
+   "title": "光明肉业:子公司拟24125.87万元剥离生猪养殖业务并转型",
+   "summary": "光明农牧及其子公司拟向上海牛奶(集团)有限公司转让生猪养殖业务相关资产,交易价格暂定24,125.87万元;光明农牧向上海牛奶(集团)采购生猪的单价不高于同期市场价的95%。交易完成后光明农牧不再从事生猪养殖业务,仅从事生猪贸易业务。本次交易尚需提交股东会审议。",
+   "source": "证券日报",
+   "type": "价格行情",
+   "url": "https://finance.eastmoney.com/a/202612293966971397.html",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "生猪"
+   ],
+   "relevance_score": 12
+  },
   {
    "id": "news_fea97d91edccd7975dc6",
    "date": "2026-12-29",
@@ -192,6 +211,25 @@
    "relevance_score": 8
   },
   {
+   "id": "news_3e91b65befcddf6b9d87",
+   "date": "2026-12-29",
+   "published_at": "2026-12-29T11:12+08:00",
+   "fetched_at": "2026-12-30T00:40+08:00",
+   "title": "君乐宝发布清洁配方系列稀奶油 9家核心客户签约年度意向订单",
+   "summary": "君乐宝在国内运营33座现代化自有牧场,奶牛存栏约20万头,奶源自给率63%,位居国内大型乳企首位;稀奶油从原奶分离到成品下线最快24小时。 据统计,2025年国内稀奶油市场进口占比约三成。 2025年,君乐宝联合西诺迪斯推出蔻曼纯净稀奶油,布局国产高端稀奶油清洁化路线。",
+   "source": "观点网",
+   "type": "供需动态",
+   "url": "https://finance.eastmoney.com/a/202612293967158841.html",
+   "company": "",
+   "material_ids": [
+    "CREAM"
+   ],
+   "matched_keywords": [
+    "稀奶油"
+   ],
+   "relevance_score": 11
+  },
+  {
    "id": "news_d05f781ce4ef7f14af2b",
    "date": "2026-12-29",
    "published_at": "2026-12-29T09:17+08:00",
@@ -286,6 +324,25 @@
    ],
    "matched_keywords": [
     "生猪"
+   ],
+   "relevance_score": 8
+  },
+  {
+   "id": "news_c97ef006c1692abb4d89",
+   "date": "2026-12-28",
+   "published_at": "2026-12-28T22:46+08:00",
+   "fetched_at": "2026-12-30T00:40+08:00",
+   "title": "【现货】12月23日国际市场PTA到岸价汇总",
+   "summary": "",
+   "source": "同花顺财经",
+   "type": "价格行情",
+   "url": "https://news.10jqka.com.cn/20261224/c683224128.shtml",
+   "company": "",
+   "material_ids": [
+    "TA"
+   ],
+   "matched_keywords": [
+    "pta"
    ],
    "relevance_score": 8
   },
@@ -3882,63 +3939,6 @@
     "大豆"
    ],
    "relevance_score": 12
-  },
-  {
-   "id": "news_d3d3ed9560da07a06814",
-   "date": "2026-12-15",
-   "published_at": "2026-12-15T10:53+08:00",
-   "fetched_at": "2026-12-15T13:26+08:00",
-   "title": "鱼油价格暴涨近80%:厄尔尼诺致原料供应持续承压",
-   "summary": "",
-   "source": "广州日报新花城",
-   "type": "价格行情",
-   "url": "https://huacheng.gz-cmc.com/pages/2026/12/15/5cf2f782763d4a959f1cc2130f3fe618.html",
-   "company": "",
-   "material_ids": [
-    "FISHOIL"
-   ],
-   "matched_keywords": [
-    "鱼油"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_314902d18d0f60cb0ff4",
-   "date": "2026-12-15",
-   "published_at": "2026-12-15T09:42+08:00",
-   "fetched_at": "2026-12-16T10:32+08:00",
-   "title": "生意社2026年12月15日PTA行情观点:震荡",
-   "summary": "",
-   "source": "新浪财经",
-   "type": "价格行情",
-   "url": "https://finance.sina.com.cn/money/future/nyzx/2026-12-15/doc-inkeemcw7544113.shtml",
-   "company": "",
-   "material_ids": [
-    "TA"
-   ],
-   "matched_keywords": [
-    "pta"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_3129080791a053ee11e1",
-   "date": "2026-12-15",
-   "published_at": "2026-12-15T09:32+08:00",
-   "fetched_at": "2026-12-15T13:26+08:00",
-   "title": "猪价下跌“猛抬头” 12月15日价格 供需变化引跌势",
-   "summary": "",
-   "source": "中华网",
-   "type": "价格行情",
-   "url": "https://news.china.com/socialgd/10000169/20261215/50043603.html",
-   "company": "",
-   "material_ids": [
-    "LH"
-   ],
-   "matched_keywords": [
-    "猪价"
-   ],
-   "relevance_score": 8
   }
  ]
 }
