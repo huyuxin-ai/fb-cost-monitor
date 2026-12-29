@@ -1,5 +1,84 @@
 [
  {
+  "id": "news_d05f781ce4ef7f14af2b",
+  "date": "2026-12-29",
+  "published_at": "2026-12-29T09:17+08:00",
+  "fetched_at": "2026-12-29T10:49+08:00",
+  "title": "白糖市场“外紧内松”格局未变?",
+  "summary": "现货端同步走弱,广西南华现货折盘面价报5040元/吨,南宁仓库报价5060元/吨,昆明中间商报价4890~4950元/吨。主产区现货价格已跌至近6年低位区间。 国内新糖集中上市 上周(12月21日至25日)糖价重心下移,直接驱动因素是供应兑现速度超过备货承接能力。",
+  "source": "期货日报",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/a/202612293966533074.html",
+  "company": "",
+  "material_ids": [
+   "SR"
+  ],
+  "matched_keywords": [
+   "白糖"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_c189bed595eb7bcb65e5",
+  "date": "2026-12-29",
+  "published_at": "2026-12-29T09:07+08:00",
+  "fetched_at": "2026-12-29T10:49+08:00",
+  "title": "企业开工负荷回升 PTA重回弱势",
+  "summary": "截至12月24日,下游聚酯行业中除涤纶长丝(DTY)、涤纶短纤处于亏损外,其余产品利润均较为可观。目前国内聚酯开工负荷为76.66%,较去年同期下降9.6个百分点,处于偏低水平,但利润回升将刺激聚酯行业开工负荷提升。不过当前聚酯长丝库存处于高位,反映出终端需求不足。",
+  "source": "期货日报",
+  "type": "供需动态",
+  "url": "https://finance.eastmoney.com/a/202612293966473575.html",
+  "company": "",
+  "material_ids": [
+   "TA"
+  ],
+  "matched_keywords": [
+   "pta"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_4028f63000268b626b94",
+  "date": "2026-12-29",
+  "published_at": "2026-12-29T08:55+08:00",
+  "fetched_at": "2026-12-29T10:49+08:00",
+  "title": "能化 | 生猪:春节前旺季窗口缩小 存量供应消化缓慢 近端依旧承压",
+  "summary": "基本面来看,主要商业机构调研的能繁母猪存栏12月环比继续下跌,考虑到仔猪价格仍处于成本线之下,后期产能去化预计还会继续推进,有利于减轻远端供应压力。",
+  "source": "国信期货",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/a/202612293966399290.html",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "生猪",
+   "猪价",
+   "仔猪",
+   "能繁母猪"
+  ],
+  "relevance_score": 12
+ },
+ {
+  "id": "news_89f0267c53281e9a26f3",
+  "date": "2026-12-29",
+  "published_at": "2026-12-29T08:44+08:00",
+  "fetched_at": "2026-12-29T10:49+08:00",
+  "title": "农产品 | 印度和泰国存在减产预期 郑糖短线以观望为主",
+  "summary": "生猪 【行情资讯】 昨日国内猪价北强南弱、涨跌互现,全国均价落0.01元至9.54元/公斤,河南均价涨0.08元至9.78元/公斤,四川均价落0.06元至10.73元/公斤,湖南均价落0.18元至9.64元/公斤,贵州均价落0.03元至8.88元/公斤;北方猪价上涨后,部分养殖场或增量",
+  "source": "五矿期货",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/a/202612293966367552.html",
+  "company": "",
+  "material_ids": [
+   "SR"
+  ],
+  "matched_keywords": [
+   "郑糖"
+  ],
+  "relevance_score": 8
+ },
+ {
   "id": "news_aa5d9975c9b745fc4e94",
   "date": "2026-12-28",
   "published_at": "2026-12-28T21:12+08:00",
@@ -9571,82 +9650,6 @@
   ],
   "matched_keywords": [
    "生猪"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_fc5f3d949f0ca33e71a0",
-  "date": "2026-11-26",
-  "published_at": "2026-11-26T15:43+08:00",
-  "fetched_at": "2026-11-26T23:37+08:00",
-  "title": "生猪主力合约收跌0.58%",
-  "summary": "21财经11月26日电,盘后期货数据显示,大连商品交易所的生猪主力合约收跌0.58%,收盘报9495.0元/吨,日内资金流入9789.98万元。其他相关指标见下表:",
-  "source": "南方财经网",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611263940620118.html",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪"
-  ],
-  "relevance_score": 11
- },
- {
-  "id": "news_a91bd461539a551de0fc",
-  "date": "2026-11-26",
-  "published_at": "2026-11-26T15:40+08:00",
-  "fetched_at": "2026-11-26T23:37+08:00",
-  "title": "玉米主力合约收涨0.65%",
-  "summary": "21财经11月26日电,盘后期货数据显示,大连商品交易所的玉米主力合约收涨0.65%,收盘报2170.0元/吨,日内资金流出2.7亿元。其他相关指标见下表:",
-  "source": "南方财经网",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611263940613087.html",
-  "company": "",
-  "material_ids": [
-   "C"
-  ],
-  "matched_keywords": [
-   "玉米"
-  ],
-  "relevance_score": 11
- },
- {
-  "id": "news_0ca3e04fb5deaabe5f80",
-  "date": "2026-11-26",
-  "published_at": "2026-11-26T15:21+08:00",
-  "fetched_at": "2026-11-26T23:37+08:00",
-  "title": "华泰期货:终端跟进略显乏力,猪价震荡回调",
-  "summary": "",
-  "source": "新浪财经_金融信息服务商",
-  "type": "价格行情",
-  "url": "https://finance.sina.cn/futuremarket/qsyw/2026-11-26/detail-inizzmzi9012544.d.html",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "猪价"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_0a25fd0f84aba2174010",
-  "date": "2026-11-26",
-  "published_at": "2026-11-26T15:11+08:00",
-  "fetched_at": "2026-11-26T23:37+08:00",
-  "title": "行情大变,猪价下跌“猛抬头”!附:11月27日猪价",
-  "summary": "",
-  "source": "Sohu",
-  "type": "价格行情",
-  "url": "https://m.sohu.com/a/1106711166_120238851",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "猪价"
   ],
   "relevance_score": 8
  }

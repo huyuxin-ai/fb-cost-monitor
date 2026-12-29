@@ -1,13 +1,13 @@
 {
- "updated_at": "2026-12-29T03:52+08:00",
+ "updated_at": "2026-12-29T10:49+08:00",
  "refresh_minutes": 30,
  "item_count": 200,
  "source_counts": {
   "21世纪经济报道": 1,
   "21财经": 3,
   "DairyNews.today": 1,
-  "Dairynews.today": 2,
-  "IndexBox": 4,
+  "Dairynews.today": 1,
+  "IndexBox": 3,
   "Lesprom Network": 1,
   "Moomoo": 1,
   "QQ News": 4,
@@ -28,7 +28,7 @@
   "中国金融信息网": 1,
   "中新经纬": 1,
   "中财网": 1,
-  "五矿期货": 1,
+  "五矿期货": 2,
   "人民日报": 1,
   "人民网": 2,
   "光大期货": 3,
@@ -40,6 +40,7 @@
   "发现报告": 1,
   "同花顺": 7,
   "同花顺财经": 21,
+  "国信期货": 1,
   "国家粮食和物资储备局": 7,
   "大河财立方": 1,
   "富途牛牛": 1,
@@ -53,9 +54,9 @@
   "新华财经": 1,
   "新浪财经": 25,
   "新湖期货": 1,
-  "期货日报": 3,
+  "期货日报": 5,
   "正信期货": 1,
-  "每日经济新闻": 4,
+  "每日经济新闻": 3,
   "混沌天成期货": 2,
   "澎湃新闻": 2,
   "瑞达期货": 2,
@@ -67,7 +68,7 @@
   "腾讯新闻": 2,
   "英为财情 Investing.com": 2,
   "观点网": 1,
-  "证券之星": 12,
+  "证券之星": 11,
   "证券时报": 1,
   "证券时报网": 1,
   "财联社": 4,
@@ -76,6 +77,85 @@
   "아시아경제": 1
  },
  "items": [
+  {
+   "id": "news_d05f781ce4ef7f14af2b",
+   "date": "2026-12-29",
+   "published_at": "2026-12-29T09:17+08:00",
+   "fetched_at": "2026-12-29T10:49+08:00",
+   "title": "白糖市场“外紧内松”格局未变?",
+   "summary": "现货端同步走弱,广西南华现货折盘面价报5040元/吨,南宁仓库报价5060元/吨,昆明中间商报价4890~4950元/吨。主产区现货价格已跌至近6年低位区间。 国内新糖集中上市 上周(12月21日至25日)糖价重心下移,直接驱动因素是供应兑现速度超过备货承接能力。",
+   "source": "期货日报",
+   "type": "价格行情",
+   "url": "https://finance.eastmoney.com/a/202612293966533074.html",
+   "company": "",
+   "material_ids": [
+    "SR"
+   ],
+   "matched_keywords": [
+    "白糖"
+   ],
+   "relevance_score": 8
+  },
+  {
+   "id": "news_c189bed595eb7bcb65e5",
+   "date": "2026-12-29",
+   "published_at": "2026-12-29T09:07+08:00",
+   "fetched_at": "2026-12-29T10:49+08:00",
+   "title": "企业开工负荷回升 PTA重回弱势",
+   "summary": "截至12月24日,下游聚酯行业中除涤纶长丝(DTY)、涤纶短纤处于亏损外,其余产品利润均较为可观。目前国内聚酯开工负荷为76.66%,较去年同期下降9.6个百分点,处于偏低水平,但利润回升将刺激聚酯行业开工负荷提升。不过当前聚酯长丝库存处于高位,反映出终端需求不足。",
+   "source": "期货日报",
+   "type": "供需动态",
+   "url": "https://finance.eastmoney.com/a/202612293966473575.html",
+   "company": "",
+   "material_ids": [
+    "TA"
+   ],
+   "matched_keywords": [
+    "pta"
+   ],
+   "relevance_score": 8
+  },
+  {
+   "id": "news_4028f63000268b626b94",
+   "date": "2026-12-29",
+   "published_at": "2026-12-29T08:55+08:00",
+   "fetched_at": "2026-12-29T10:49+08:00",
+   "title": "能化 | 生猪:春节前旺季窗口缩小 存量供应消化缓慢 近端依旧承压",
+   "summary": "基本面来看,主要商业机构调研的能繁母猪存栏12月环比继续下跌,考虑到仔猪价格仍处于成本线之下,后期产能去化预计还会继续推进,有利于减轻远端供应压力。",
+   "source": "国信期货",
+   "type": "价格行情",
+   "url": "https://finance.eastmoney.com/a/202612293966399290.html",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "生猪",
+    "猪价",
+    "仔猪",
+    "能繁母猪"
+   ],
+   "relevance_score": 12
+  },
+  {
+   "id": "news_89f0267c53281e9a26f3",
+   "date": "2026-12-29",
+   "published_at": "2026-12-29T08:44+08:00",
+   "fetched_at": "2026-12-29T10:49+08:00",
+   "title": "农产品 | 印度和泰国存在减产预期 郑糖短线以观望为主",
+   "summary": "生猪 【行情资讯】 昨日国内猪价北强南弱、涨跌互现,全国均价落0.01元至9.54元/公斤,河南均价涨0.08元至9.78元/公斤,四川均价落0.06元至10.73元/公斤,湖南均价落0.18元至9.64元/公斤,贵州均价落0.03元至8.88元/公斤;北方猪价上涨后,部分养殖场或增量",
+   "source": "五矿期货",
+   "type": "价格行情",
+   "url": "https://finance.eastmoney.com/a/202612293966367552.html",
+   "company": "",
+   "material_ids": [
+    "SR"
+   ],
+   "matched_keywords": [
+    "郑糖"
+   ],
+   "relevance_score": 8
+  },
   {
    "id": "news_aa5d9975c9b745fc4e94",
    "date": "2026-12-28",
@@ -3860,82 +3940,6 @@
    "matched_keywords": [
     "生猪",
     "猪价"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_3749a8f26d7e02116d9e",
-   "date": "2026-12-14",
-   "published_at": "2026-12-14T14:10+08:00",
-   "fetched_at": "2026-12-14T16:41+08:00",
-   "title": "欧盟统计局:加利西亚为西班牙唯一跻身欧盟原奶产量前20的地区",
-   "summary": "",
-   "source": "Dairynews.today",
-   "type": "供需动态",
-   "url": "https://dairynews.today/cn/news/eurostat_galicia_nica_regi_n_espa_ola_entre_las_20_mayores_productoras_de_leche_comunitarias_2863595.html",
-   "company": "",
-   "material_ids": [
-    "RAW_MILK"
-   ],
-   "matched_keywords": [
-    "原奶"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_2462b6f8b4906d3c82ed",
-   "date": "2026-12-14",
-   "published_at": "2026-12-14T13:23+08:00",
-   "fetched_at": "2026-12-14T16:41+08:00",
-   "title": "半年大涨近200%!秘鲁鱼油原料破12000美元/吨",
-   "summary": "消息面上,山姆发布公告称,受原料产地政策与厄尔尼诺现象影响,鱼油原料生产持续承压,成本上涨。 今年以来,受厄尔尼诺现象影响,秘鲁鱼油原料市场正面临持续减产与供应紧张。多家研报数据显示,鱼油原料价格从5月的4100美元/吨,到11月超过12000美元/吨,半年多时间内加速上行。",
-   "source": "每日经济新闻",
-   "type": "价格行情",
-   "url": "https://stock.eastmoney.com/a/202612143954594175.html",
-   "company": "",
-   "material_ids": [
-    "FISHOIL"
-   ],
-   "matched_keywords": [
-    "鱼油"
-   ],
-   "relevance_score": 12
-  },
-  {
-   "id": "news_f2da4aa4c32d6a4b93f6",
-   "date": "2026-12-14",
-   "published_at": "2026-12-14T12:57+08:00",
-   "fetched_at": "2026-12-14T16:41+08:00",
-   "title": "2026年12月14日全国主要批发市场腰果价格行情_综合资讯",
-   "summary": "",
-   "source": "证券之星",
-   "type": "价格行情",
-   "url": "https://futures.stockstar.com/IG2026121400014920.shtml",
-   "company": "",
-   "material_ids": [
-    "CASHEW"
-   ],
-   "matched_keywords": [
-    "腰果"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_61fb6890563a90ef62c7",
-   "date": "2026-12-14",
-   "published_at": "2026-12-14T12:41+08:00",
-   "fetched_at": "2026-12-14T16:41+08:00",
-   "title": "棕榈油:当前库存创纪录,2027年厄尔尼诺或致供应短缺 - 新闻和统计",
-   "summary": "",
-   "source": "IndexBox",
-   "type": "供需动态",
-   "url": "https://www.indexbox.io/zh-hans/blog/palm-oil-faces-surplus-now-tight-supply-in-2027/",
-   "company": "",
-   "material_ids": [
-    "P"
-   ],
-   "matched_keywords": [
-    "棕榈油"
    ],
    "relevance_score": 8
   }
