@@ -1,5 +1,120 @@
 [
  {
+  "id": "news_fea97d91edccd7975dc6",
+  "date": "2026-12-29",
+  "published_at": "2026-12-29T18:09+08:00",
+  "fetched_at": "2026-12-29T18:34+08:00",
+  "title": "重庆农商行:创新活体抵押模式 破解生猪养殖融资难题",
+  "summary": "精准走访摸排找准融资痛点 彭水苗族土家族自治县是重庆重要的畜禽养殖产区,生猪养殖产业是当地稳供给、促增收的重点产业。彭水县建军生猪养殖场坐落于绍庆街道弹子社区,是当地规模较大的生猪自繁自养经营主体,主营生猪繁育与销售。",
+  "source": "中宏网",
+  "type": "供需动态",
+  "url": "https://bank.eastmoney.com/a/202612293966897331.html",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "生猪"
+  ],
+  "relevance_score": 12
+ },
+ {
+  "id": "news_eda339f953f9693f8426",
+  "date": "2026-12-29",
+  "published_at": "2026-12-29T15:41+08:00",
+  "fetched_at": "2026-12-29T18:34+08:00",
+  "title": "玉米主力合约收跌0.65%",
+  "summary": "21财经12月29日电,盘后期货数据显示,大连商品交易所的玉米主力合约收跌0.65%,收盘报2133.0元/吨,日内资金流入7508.42万元。其他相关指标见下表:",
+  "source": "21财经",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/a/202612293966789778.html",
+  "company": "",
+  "material_ids": [
+   "C"
+  ],
+  "matched_keywords": [
+   "玉米"
+  ],
+  "relevance_score": 11
+ },
+ {
+  "id": "news_9448b1b747026ca185a5",
+  "date": "2026-12-29",
+  "published_at": "2026-12-29T15:41+08:00",
+  "fetched_at": "2026-12-29T18:34+08:00",
+  "title": "生猪主力合约收涨0.53%",
+  "summary": "21财经12月29日电,盘后期货数据显示,大连商品交易所的生猪主力合约收涨0.53%,收盘报8515.0元/吨,日内资金流出2.25亿元。其他相关指标见下表:",
+  "source": "21财经",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/a/202612293966789354.html",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "生猪"
+  ],
+  "relevance_score": 11
+ },
+ {
+  "id": "news_64f47de452f3e4376e07",
+  "date": "2026-12-29",
+  "published_at": "2026-12-29T15:31+08:00",
+  "fetched_at": "2026-12-29T18:34+08:00",
+  "title": "清洁标签健康消费习惯扩大,全球非转基因维生素C市场需求有望增长至2035年",
+  "summary": "",
+  "source": "IndexBox",
+  "type": "供需动态",
+  "url": "https://www.indexbox.io/zh-hans/blog/non-gmo-vitamin-c-market-demand-to-advance-by-2035-as-clean-label-wellness-routines-expand/",
+  "company": "",
+  "material_ids": [
+   "VC"
+  ],
+  "matched_keywords": [
+   "维生素c"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_1fefc8dae597092d9223",
+  "date": "2026-12-29",
+  "published_at": "2026-12-29T15:07+08:00",
+  "fetched_at": "2026-12-29T18:34+08:00",
+  "title": "印度糖厂加速免税进口原糖以弥补国内减产缺口",
+  "summary": "受国际糖价回落与国内甘蔗减产双重推动,全球最大食糖消费国印度正加快采购进口原糖,打破近十年来基本不从国际市场购糖供应国内的局面。",
+  "source": "新浪财经",
+  "type": "供需动态",
+  "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfurph9843342.shtml",
+  "company": "",
+  "material_ids": [
+   "SR"
+  ],
+  "matched_keywords": [
+   "原糖",
+   "食糖"
+  ],
+  "relevance_score": 12
+ },
+ {
+  "id": "news_0cbeef8166b8406ba83c",
+  "date": "2026-12-29",
+  "published_at": "2026-12-29T11:44+08:00",
+  "fetched_at": "2026-12-29T18:34+08:00",
+  "title": "【现货】12月29日马来西亚棕榈油现货价格汇总",
+  "summary": "",
+  "source": "同花顺财经",
+  "type": "价格行情",
+  "url": "https://news.10jqka.com.cn/20261229/c683368916.shtml",
+  "company": "",
+  "material_ids": [
+   "P"
+  ],
+  "matched_keywords": [
+   "棕榈油"
+  ],
+  "relevance_score": 8
+ },
+ {
   "id": "news_d05f781ce4ef7f14af2b",
   "date": "2026-12-29",
   "published_at": "2026-12-29T09:17+08:00",
@@ -75,6 +190,25 @@
   ],
   "matched_keywords": [
    "郑糖"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_06032f7d1a941df45666",
+  "date": "2026-12-29",
+  "published_at": "2026-12-29T05:23+08:00",
+  "fetched_at": "2026-12-29T18:34+08:00",
+  "title": "【现货】12月28日全国生猪现货价格汇总",
+  "summary": "",
+  "source": "同花顺财经",
+  "type": "价格行情",
+  "url": "https://news.10jqka.com.cn/20261228/c683310407.shtml",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "生猪"
   ],
   "relevance_score": 8
  },
@@ -583,6 +717,63 @@
   "relevance_score": 12
  },
  {
+  "id": "news_76312aa0358630a2e656",
+  "date": "2026-12-26",
+  "published_at": "2026-12-26T14:20+08:00",
+  "fetched_at": "2026-12-29T18:34+08:00",
+  "title": "【现货】12月25日全国各地区白糖现货价格汇总",
+  "summary": "",
+  "source": "同花顺财经",
+  "type": "价格行情",
+  "url": "https://news.10jqka.com.cn/20261225/c683270325.shtml",
+  "company": "",
+  "material_ids": [
+   "SR"
+  ],
+  "matched_keywords": [
+   "白糖"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_519613cd5f41568fb6b0",
+  "date": "2026-12-26",
+  "published_at": "2026-12-26T14:17+08:00",
+  "fetched_at": "2026-12-29T18:34+08:00",
+  "title": "【现货】12月25日各地区棕榈油现货价格汇总",
+  "summary": "",
+  "source": "同花顺财经",
+  "type": "价格行情",
+  "url": "https://news.10jqka.com.cn/20261225/c683271363.shtml",
+  "company": "",
+  "material_ids": [
+   "P"
+  ],
+  "matched_keywords": [
+   "棕榈油"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_03e22ad900b52cceff56",
+  "date": "2026-12-26",
+  "published_at": "2026-12-26T10:29+08:00",
+  "fetched_at": "2026-12-29T18:34+08:00",
+  "title": "【现货】12月26日全国生猪现货价格汇总",
+  "summary": "",
+  "source": "同花顺财经",
+  "type": "价格行情",
+  "url": "https://news.10jqka.com.cn/20261226/c683300251.shtml",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "生猪"
+  ],
+  "relevance_score": 8
+ },
+ {
   "id": "news_18f8d2c4632ea3a1c236",
   "date": "2026-12-26",
   "published_at": "2026-12-26T09:30+08:00",
@@ -716,6 +907,25 @@
    "猪价"
   ],
   "relevance_score": 12
+ },
+ {
+  "id": "news_eea2b59d50a242faeac5",
+  "date": "2026-12-25",
+  "published_at": "2026-12-25T16:00+08:00",
+  "fetched_at": "2026-12-29T18:34+08:00",
+  "title": "【现货】12月23日国际市场PTA到岸价汇总",
+  "summary": "",
+  "source": "同花顺财经",
+  "type": "价格行情",
+  "url": "https://news.10jqka.com.cn/20261225/c683224128.shtml",
+  "company": "",
+  "material_ids": [
+   "TA"
+  ],
+  "matched_keywords": [
+   "pta"
+  ],
+  "relevance_score": 8
  },
  {
   "id": "news_6496dfb6515ae303a944",
@@ -9430,220 +9640,6 @@
   "source": "同花顺财经",
   "type": "价格行情",
   "url": "https://m.10jqka.com.cn/20261127/c682278714.shtml",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_8545dbdba73c30d0d007",
-  "date": "2026-11-27",
-  "published_at": "2026-11-27T08:29+08:00",
-  "fetched_at": "2026-11-27T16:56+08:00",
-  "title": "农产品 | 生猪:现货小幅回升 期货偏弱震荡",
-  "summary": "策略方面:长期来看,对猪价底部反转的可能性保持充分警惕,唯有当产能去化红利逐步显现,并通过多维度指标予以验证,譬如仔猪价格领先指数、期货期限结构及出栏均重等关键信号形成共振之时,方可考虑对既有判断框架进行系统性修正。短期来看,现货带动基差走强,需要关注持续性。",
-  "source": "正信期货",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611273941267555.html",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪",
-   "猪价",
-   "仔猪"
-  ],
-  "relevance_score": 12
- },
- {
-  "id": "news_c9d5d8af0207c52bfd3c",
-  "date": "2026-11-27",
-  "published_at": "2026-11-27T07:47+08:00",
-  "fetched_at": "2026-11-28T02:22+08:00",
-  "title": "猪价反复探底:巨亏与现金流承压之下 养猪业在经历什么?",
-  "summary": "",
-  "source": "东方财富",
-  "type": "价格行情",
-  "url": "https://emwap.eastmoney.com/a/202611263940777911.html",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "猪价"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_56f9f35f7490a9d62f63",
-  "date": "2026-11-27",
-  "published_at": "2026-11-27T01:43+08:00",
-  "fetched_at": "2026-11-28T02:22+08:00",
-  "title": "2026年猪价反弹,往年10月中下旬就出现的二次育肥补栏为何缺席?",
-  "summary": "",
-  "source": "腾讯新闻",
-  "type": "价格行情",
-  "url": "https://news.qq.com/rain/a/20261127A01L8J00",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "猪价"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_28190434b66b9b9d2dfb",
-  "date": "2026-11-27",
-  "published_at": "2026-11-27T00:45+08:00",
-  "fetched_at": "2026-11-28T02:22+08:00",
-  "title": "降温后需求边际回暖,猪价底部反弹",
-  "summary": "",
-  "source": "新浪财经",
-  "type": "价格行情",
-  "url": "https://finance.sina.cn/2026-11-21/detail-iniznnyc4986523.d.html",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "猪价"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_cd1cf54a7bbca23b79b9",
-  "date": "2026-11-26",
-  "published_at": "2026-11-26T20:32+08:00",
-  "fetched_at": "2026-11-26T23:37+08:00",
-  "title": "生猪产能去化进入深水区 产业链存量资产再配置加速",
-  "summary": "产能去化进入深水区 据中国养猪网的猪价系统数据,外三元生猪价格经历11月上旬猪价的十年历史新低后,在中下旬迎来小幅反弹。 11月21日,外三元生猪均价为9.37元/公斤,价格较前一日上涨0.01元/公斤,尽管短期回调,但猪价仍未走出谷底。",
-  "source": "经济参考网",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611263940813279.html",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪",
-   "猪价"
-  ],
-  "relevance_score": 12
- },
- {
-  "id": "news_81a3578f32f05161de8b",
-  "date": "2026-11-26",
-  "published_at": "2026-11-26T19:42+08:00",
-  "fetched_at": "2026-11-26T23:37+08:00",
-  "title": "猪价反复探底:巨亏与现金流承压之下 养猪业在经历什么?",
-  "summary": "农业农村部的数据显示,11月第三周全国生猪价格为每公斤9.95元,环比上涨1.4%,结束了10月份以来连续6周下降的走势。业内预计,2027年二季度前后供需关系将明显改善,猪价有望稳步、温和回升。 (文中刘悦平为化名)",
-  "source": "第一财经",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611263940777911.html",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "猪价",
-   "生猪"
-  ],
-  "relevance_score": 12
- },
- {
-  "id": "news_0dd7e3d8823470215c78",
-  "date": "2026-11-26",
-  "published_at": "2026-11-26T18:48+08:00",
-  "fetched_at": "2026-11-26T23:37+08:00",
-  "title": "11月第2周生猪定点屠宰企业生猪收购和白条肉出厂价格情况",
-  "summary": "据农业农村部监测,2026年11月9—15日,生猪定点屠宰企业生猪平均收购价格为10.64元/公斤,环比下降2.0%,同比下降20.4%。白条肉平均出厂价格为14.18元/公斤,环比下降1.7%,同比下降18.8%。",
-  "source": "农业农村部",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611263940733180.html",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪"
-  ],
-  "relevance_score": 12
- },
- {
-  "id": "news_e5e91476ffcb3bbb8b3b",
-  "date": "2026-11-26",
-  "published_at": "2026-11-26T18:27+08:00",
-  "fetched_at": "2026-11-27T02:32+08:00",
-  "title": "新华指数监测:永平核桃品类价格指数走势分化 鲜品走强、核桃仁干果持续偏弱",
-  "summary": "",
-  "source": "新浪财经",
-  "type": "价格行情",
-  "url": "https://finance.sina.com.cn/money/bond/2026-11-26/doc-inkaaiez1378043.shtml",
-  "company": "",
-  "material_ids": [
-   "WALNUT"
-  ],
-  "matched_keywords": [
-   "核桃仁",
-   "核桃"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_7a6cc6d4194c6efe4803",
-  "date": "2026-11-26",
-  "published_at": "2026-11-26T17:04+08:00",
-  "fetched_at": "2026-11-26T23:37+08:00",
-  "title": "当精准饲喂器跨过百万台关口:拉塞特如何用AI 改写生猪养殖的成本方程式",
-  "summary": "保持协议开放与OTA迭代,让数据真正服务于养殖现场,用智能化实现降本节粮,助力我国生猪产业走向更高水平的科学养殖。",
-  "source": "界面新闻",
-  "type": "供需动态",
-  "url": "https://finance.eastmoney.com/a/202611263940946447.html",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪"
-  ],
-  "relevance_score": 12
- },
- {
-  "id": "news_e78b8b2b561ff92605a1",
-  "date": "2026-11-26",
-  "published_at": "2026-11-26T16:38+08:00",
-  "fetched_at": "2026-11-26T23:37+08:00",
-  "title": "11月生猪交易均重提升,春节前大猪供应增多",
-  "summary": "",
-  "source": "新浪财经_金融信息服务商",
-  "type": "供需动态",
-  "url": "https://finance.sina.cn/futuremarket/qsyw/2026-11-26/detail-inizzwrh8153792.d.html",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_497ac1e29099285abac0",
-  "date": "2026-11-26",
-  "published_at": "2026-11-26T15:50+08:00",
-  "fetched_at": "2026-11-29T23:47+08:00",
-  "title": "【收评】生猪日内下跌0.58% 机构称生猪期现背离带动基差走强,维持谨慎看多观点",
-  "summary": "",
-  "source": "同花顺",
-  "type": "价格行情",
-  "url": "https://m.10jqka.com.cn/20261126/c682245026.shtml",
   "company": "",
   "material_ids": [
    "LH"
