@@ -1,5 +1,142 @@
 [
  {
+  "id": "news_0b8a5a256832db265d82",
+  "date": "2026-12-30",
+  "published_at": "2026-12-30T12:36+08:00",
+  "fetched_at": "2026-12-30T15:01+08:00",
+  "title": "纸浆期货跌至近六年低位!成品纸过剩压制价格,行情拐点何时出现?",
+  "summary": "文章来源:华夏时报本报(chinatimes.net.cn)记者叶青 北京报道近期纸浆期货价格持续下跌,12月29日纸浆2703合约盘面承压下行,单日下跌54元,跌幅1.06%...",
+  "source": "新浪财经",
+  "type": "价格行情",
+  "url": "https://finance.sina.com.cn/roll/2026-12-30/doc-inkfwunq1417127.shtml",
+  "company": "",
+  "material_ids": [
+   "SP"
+  ],
+  "matched_keywords": [
+   "纸浆"
+  ],
+  "relevance_score": 12
+ },
+ {
+  "id": "news_9236ee5358981ed40b4d",
+  "date": "2026-12-30",
+  "published_at": "2026-12-30T11:45+08:00",
+  "fetched_at": "2026-12-30T15:01+08:00",
+  "title": "【现货】12月30日马来西亚棕榈油现货价格汇总",
+  "summary": "",
+  "source": "同花顺财经",
+  "type": "价格行情",
+  "url": "https://news.10jqka.com.cn/20261230/c683416186.shtml",
+  "company": "",
+  "material_ids": [
+   "P"
+  ],
+  "matched_keywords": [
+   "棕榈油"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_f177ccd84ec262b476a6",
+  "date": "2026-12-30",
+  "published_at": "2026-12-30T09:07+08:00",
+  "fetched_at": "2026-12-30T15:01+08:00",
+  "title": "农产品 | 白糖:工业库存进入上升阶段 供应压力明显 价格或延续弱势震荡",
+  "summary": "国内豆粕端,国内豆粕供强需弱的基本面格局并未出现实质性扭转,整体供应保持宽松,内生基本面尚不具备走出趋势性大涨行情的基础。后续重点跟踪美豆对华出口销售的持续性,以及南美产区天气扰动带来的预期变化。 豆油 当前美豆盘面上方压力来自南美供给预期和担忧美豆出口需求。",
+  "source": "瑞达期货",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/a/202612303967654713.html",
+  "company": "",
+  "material_ids": [
+   "SR"
+  ],
+  "matched_keywords": [
+   "白糖"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_c0101f63a12ea1747d21",
+  "date": "2026-12-30",
+  "published_at": "2026-12-30T09:05+08:00",
+  "fetched_at": "2026-12-30T15:01+08:00",
+  "title": "农产品 | 生猪:压栏观望情绪存在 后续预计年前出栏增加后价格会回调",
+  "summary": "生猪:主力继续下挫,收盘8535,现货9.8。宰量高位回落,近期预计宰量幅度北降南稳增。冬至前4-6天进入备货高峰期,市场预期增幅不一,预计增幅7-20%之间。仔猪主流成交在110-130元/头,部分高价140-150元/头,但量级不大,积极性一般。",
+  "source": "东吴期货",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/a/202612303967633922.html",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "生猪",
+   "仔猪"
+  ],
+  "relevance_score": 12
+ },
+ {
+  "id": "news_a23f9577a230eae7c209",
+  "date": "2026-12-30",
+  "published_at": "2026-12-30T08:53+08:00",
+  "fetched_at": "2026-12-30T15:01+08:00",
+  "title": "【生猪季报】供给惯性压力未消 节前修复节后承压",
+  "summary": "",
+  "source": "搜狐网",
+  "type": "价格行情",
+  "url": "https://m.sohu.com/a/1121674795_122014422",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "生猪"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_ffdcb26decf4992a8af9",
+  "date": "2026-12-30",
+  "published_at": "2026-12-30T08:18+08:00",
+  "fetched_at": "2026-12-30T15:01+08:00",
+  "title": "生猪近月合约暂以反弹看待",
+  "summary": "在此期间,一是标肥价差收缩,暗示肥猪供应增加,但标猪、肥猪价格仍表现坚挺,当前维持在9.9元/公斤、10.55元/公斤的阶段性高位;二是白条猪价格自11.84元/公斤回升至13.68元/公斤,涨势仍未终结,暗示需求在回暖。",
+  "source": "期货日报",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/a/202612303967531543.html",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "生猪",
+   "猪价"
+  ],
+  "relevance_score": 12
+ },
+ {
+  "id": "news_1f3dfff6e580854d04c2",
+  "date": "2026-12-30",
+  "published_at": "2026-12-30T07:57+08:00",
+  "fetched_at": "2026-12-30T15:01+08:00",
+  "title": "芝加哥小麦期货涨1.91% 玉米涨1.77% 大豆涨0.52%",
+  "summary": "CBOT小麦期货涨1.91%,报5.4825美元/蒲式耳;CBOT玉米期货涨1.77%,报4.4525美元/蒲式耳;CBOT大豆期货涨0.52%,报12.6025美元/蒲式耳,豆粕期货涨0.86%,豆油期货涨0.51%。",
+  "source": "观点网",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/a/202612303967756120.html",
+  "company": "",
+  "material_ids": [
+   "C",
+   "A"
+  ],
+  "matched_keywords": [
+   "玉米",
+   "大豆"
+  ],
+  "relevance_score": 12
+ },
+ {
   "id": "news_64af37cc1bbab11b4766",
   "date": "2026-12-29",
   "published_at": "2026-12-29T19:41+08:00",
@@ -735,6 +872,25 @@
   "relevance_score": 8
  },
  {
+  "id": "news_da5c14774ab94ef7a721",
+  "date": "2026-12-26",
+  "published_at": "2026-12-26T16:59+08:00",
+  "fetched_at": "2026-12-29T18:34+08:00",
+  "title": "【现货】12月25日马来西亚棕榈油现货价格汇总",
+  "summary": "",
+  "source": "同花顺财经",
+  "type": "价格行情",
+  "url": "https://news.10jqka.com.cn/20261225/c683269746.shtml",
+  "company": "",
+  "material_ids": [
+   "P"
+  ],
+  "matched_keywords": [
+   "棕榈油"
+  ],
+  "relevance_score": 8
+ },
+ {
   "id": "news_b42e28dce93593711de5",
   "date": "2026-12-26",
   "published_at": "2026-12-26T15:04+08:00",
@@ -808,25 +964,6 @@
   ],
   "matched_keywords": [
    "白糖"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_519613cd5f41568fb6b0",
-  "date": "2026-12-26",
-  "published_at": "2026-12-26T14:17+08:00",
-  "fetched_at": "2026-12-29T18:34+08:00",
-  "title": "【现货】12月25日各地区棕榈油现货价格汇总",
-  "summary": "",
-  "source": "同花顺财经",
-  "type": "价格行情",
-  "url": "https://news.10jqka.com.cn/20261225/c683271363.shtml",
-  "company": "",
-  "material_ids": [
-   "P"
-  ],
-  "matched_keywords": [
-   "棕榈油"
   ],
   "relevance_score": 8
  },
@@ -9509,141 +9646,6 @@
   ],
   "matched_keywords": [
    "生猪"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_d36cf0be1ab86e562dfa",
-  "date": "2026-11-28",
-  "published_at": "2026-11-28T02:16+08:00",
-  "fetched_at": "2026-11-28T02:22+08:00",
-  "title": "林平发展拟投不超20亿元建年产30万吨化学机械木浆项目",
-  "summary": "在近日举行的业绩说明会上,林平发展在回应产能建设话题时表示,年产90万吨绿色环保智能制造新材料项目(二期)已于2026年3月建成并正式投产运行,为公司新增60万吨原纸产能;产线具备柔性生产能力,可结合市场价格走势、下游订单结构灵活切换生产瓦楞纸、箱板纸。",
-  "source": "证券时报",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611283942119865.html",
-  "company": "",
-  "material_ids": [
-   "SP"
-  ],
-  "matched_keywords": [
-   "木浆"
-  ],
-  "relevance_score": 7
- },
- {
-  "id": "news_b3849d3b6c9df03a760a",
-  "date": "2026-11-27",
-  "published_at": "2026-11-27T16:28+08:00",
-  "fetched_at": "2026-11-27T16:56+08:00",
-  "title": "长安期货梁安迪:外盘提振郑糖反弹,国内基本面或限制高度",
-  "summary": "一、2026/27榨季全球糖存在减产预期,供需格局或边际收紧 2026/27榨季,全球主要产糖国巴西、印度、欧盟和泰国均出现减产预期,而全球糖消费量或变动较小...",
-  "source": "新浪财经",
-  "type": "价格行情",
-  "url": "https://finance.sina.com.cn/money/future/2026-11-27/doc-inkaefwi3274082.shtml",
-  "company": "",
-  "material_ids": [
-   "SR"
-  ],
-  "matched_keywords": [
-   "郑糖"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_93fe803745a1d4ed0a6c",
-  "date": "2026-11-27",
-  "published_at": "2026-11-27T16:00+08:00",
-  "fetched_at": "2026-11-28T09:48+08:00",
-  "title": "PTA期货报价",
-  "summary": "",
-  "source": "东方财富",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/pta.html",
-  "company": "",
-  "material_ids": [
-   "TA"
-  ],
-  "matched_keywords": [
-   "pta"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_24340a44deeb9266eb0a",
-  "date": "2026-11-27",
-  "published_at": "2026-11-27T16:00+08:00",
-  "fetched_at": "2026-11-27T08:23+08:00",
-  "title": "行业追踪|农业生猪养殖市场(11月21日-11月27日):猪粮比价格环比略有下跌",
-  "summary": "",
-  "source": "同花顺",
-  "type": "价格行情",
-  "url": "https://m.10jqka.com.cn/20261127/c682307071.shtml",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_8326e4f77b42be408396",
-  "date": "2026-11-27",
-  "published_at": "2026-11-27T15:42+08:00",
-  "fetched_at": "2026-11-27T16:56+08:00",
-  "title": "玉米主力合约收跌0.09%",
-  "summary": "21财经11月27日电,盘后期货数据显示,大连商品交易所的玉米主力合约收跌0.09%,收盘报2164.0元/吨,日内资金流出1.26亿元。其他相关指标见下表:",
-  "source": "南方财经网",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611273941729994.html",
-  "company": "",
-  "material_ids": [
-   "C"
-  ],
-  "matched_keywords": [
-   "玉米"
-  ],
-  "relevance_score": 11
- },
- {
-  "id": "news_0cc2c76933e76126e6dd",
-  "date": "2026-11-27",
-  "published_at": "2026-11-27T15:42+08:00",
-  "fetched_at": "2026-11-27T16:56+08:00",
-  "title": "生猪主力合约收涨1.16%",
-  "summary": "21财经11月27日电,盘后期货数据显示,大连商品交易所的生猪主力合约收涨1.16%,收盘报9560.0元/吨,日内资金流入1.8亿元。其他相关指标见下表:",
-  "source": "南方财经网",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611273941730772.html",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪"
-  ],
-  "relevance_score": 11
- },
- {
-  "id": "news_460f4c51c379b5971783",
-  "date": "2026-11-27",
-  "published_at": "2026-11-27T15:28+08:00",
-  "fetched_at": "2026-11-27T16:56+08:00",
-  "title": "【收评】棕榈油日内上涨2.08% 机构称油脂反弹进入第二周,菜油领涨但持续性存疑",
-  "summary": "",
-  "source": "同花顺财经",
-  "type": "价格行情",
-  "url": "https://m.10jqka.com.cn/20261127/c682295920.shtml",
-  "company": "",
-  "material_ids": [
-   "P",
-   "OI"
-  ],
-  "matched_keywords": [
-   "棕榈油",
-   "菜油"
   ],
   "relevance_score": 8
  }
