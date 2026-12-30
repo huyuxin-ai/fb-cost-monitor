@@ -1024,6 +1024,25 @@
   "relevance_score": 8
  },
  {
+  "id": "news_9c6d0c227aecfd49218a",
+  "date": "2026-12-25",
+  "published_at": "2026-12-25T14:55+08:00",
+  "fetched_at": "2026-12-30T08:15+08:00",
+  "title": "【现货】12月25日各地区一级豆油现货价格汇总",
+  "summary": "",
+  "source": "同花顺财经",
+  "type": "价格行情",
+  "url": "https://news.10jqka.com.cn/20261225/c683269744.shtml",
+  "company": "",
+  "material_ids": [
+   "Y"
+  ],
+  "matched_keywords": [
+   "豆油"
+  ],
+  "relevance_score": 8
+ },
+ {
   "id": "news_1bd6ac3001e5051bed8e",
   "date": "2026-12-25",
   "published_at": "2026-12-25T13:38+08:00",
@@ -9625,25 +9644,6 @@
   "matched_keywords": [
    "棕榈油",
    "菜油"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_df47f8630b0c9976a43b",
-  "date": "2026-11-27",
-  "published_at": "2026-11-27T14:44+08:00",
-  "fetched_at": "2026-11-28T17:55+08:00",
-  "title": "棕榈油短期进入减产周期 期货盘面呈止跌反弹行情",
-  "summary": "",
-  "source": "新浪财经",
-  "type": "价格行情",
-  "url": "https://finance.sina.com.cn/money/future/fmnews/2026-11-27/doc-inkaefwk5538810.shtml",
-  "company": "",
-  "material_ids": [
-   "P"
-  ],
-  "matched_keywords": [
-   "棕榈油"
   ],
   "relevance_score": 8
  }
