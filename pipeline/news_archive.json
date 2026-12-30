@@ -1,5 +1,63 @@
 [
  {
+  "id": "news_f37940f0a049fad14224",
+  "date": "2026-12-30",
+  "published_at": "2026-12-30T15:43+08:00",
+  "fetched_at": "2026-12-30T23:28+08:00",
+  "title": "生猪主力合约收跌0.77%",
+  "summary": "21财经12月30日电,盘后期货数据显示,大连商品交易所的生猪主力合约收跌0.77%,收盘报8425.0元/吨,日内资金流出3.24亿元。其他相关指标见下表:",
+  "source": "21财经",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/a/202612303967976959.html",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "生猪"
+  ],
+  "relevance_score": 11
+ },
+ {
+  "id": "news_5d5810fcb80988988782",
+  "date": "2026-12-30",
+  "published_at": "2026-12-30T15:41+08:00",
+  "fetched_at": "2026-12-30T23:28+08:00",
+  "title": "玉米主力合约收跌0.37%",
+  "summary": "21财经12月30日电,盘后期货数据显示,大连商品交易所的玉米主力合约收跌0.37%,收盘报2128.0元/吨,日内资金流入8149.64万元。其他相关指标见下表:",
+  "source": "21财经",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/a/202612303967972776.html",
+  "company": "",
+  "material_ids": [
+   "C"
+  ],
+  "matched_keywords": [
+   "玉米"
+  ],
+  "relevance_score": 11
+ },
+ {
+  "id": "news_5ee356ae2f8c4e50ce26",
+  "date": "2026-12-30",
+  "published_at": "2026-12-30T14:07+08:00",
+  "fetched_at": "2026-12-30T23:28+08:00",
+  "title": "不养猪了只买卖,光明肉业子公司拟剥离亏损的生猪养殖业务,上市公司归母营业利润将减亏",
+  "summary": "财务影响方面,按照近期生猪价格测算,预计交易完成后的未来12个月,光明农牧剔除财务费用、长期资产减值损失后的合并营业利润较2026年同口径合并营业利润实现减亏约人民币6.0亿元至7.6亿元。",
+  "source": "深圳商报·读创",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/a/202612303967949093.html",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "生猪",
+   "猪价"
+  ],
+  "relevance_score": 12
+ },
+ {
   "id": "news_0b8a5a256832db265d82",
   "date": "2026-12-30",
   "published_at": "2026-12-30T12:36+08:00",
@@ -34,6 +92,25 @@
   ],
   "matched_keywords": [
    "棕榈油"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_a153f8d30852077ae4da",
+  "date": "2026-12-30",
+  "published_at": "2026-12-30T11:25+08:00",
+  "fetched_at": "2026-12-30T23:28+08:00",
+  "title": "光明肉业:子公司光明农牧将退出生猪养殖业务,原猪场将以4552万元/年的价格租给牛奶集团_公司新闻",
+  "summary": "",
+  "source": "证券之星",
+  "type": "价格行情",
+  "url": "https://stock.stockstar.com/IG2026123000019052.shtml",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "生猪"
   ],
   "relevance_score": 8
  },
@@ -563,6 +640,25 @@
   "relevance_score": 11
  },
  {
+  "id": "news_2a5947dc095826f0553e",
+  "date": "2026-12-28",
+  "published_at": "2026-12-28T13:08+08:00",
+  "fetched_at": "2026-12-28T16:47+08:00",
+  "title": "乳制品股走低,澳优跌3.5%,消费情绪差+原奶过剩",
+  "summary": "",
+  "source": "QQ News",
+  "type": "价格行情",
+  "url": "https://news.qq.com/rain/a/20261228A09QPN00",
+  "company": "",
+  "material_ids": [
+   "RAW_MILK"
+  ],
+  "matched_keywords": [
+   "原奶"
+  ],
+  "relevance_score": 8
+ },
+ {
   "id": "news_bb46271d2b912d8bbb83",
   "date": "2026-12-28",
   "published_at": "2026-12-28T11:48+08:00",
@@ -597,25 +693,6 @@
   ],
   "matched_keywords": [
    "棕榈油"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_360db70fe074a5363e7a",
-  "date": "2026-12-28",
-  "published_at": "2026-12-28T11:41+08:00",
-  "fetched_at": "2026-12-28T16:47+08:00",
-  "title": "港股异动丨乳制品股走低,澳优跌3.5%,消费情绪差+原奶过剩_公司报道_港股_证券之星",
-  "summary": "",
-  "source": "证券之星",
-  "type": "价格行情",
-  "url": "https://hk.stockstar.com/IG2026122800012059.shtml",
-  "company": "",
-  "material_ids": [
-   "RAW_MILK"
-  ],
-  "matched_keywords": [
-   "原奶"
   ],
   "relevance_score": 8
  },
@@ -9572,81 +9649,5 @@
    "生猪"
   ],
   "relevance_score": 12
- },
- {
-  "id": "news_242db469a1a59e240fac",
-  "date": "2026-11-28",
-  "published_at": "2026-11-28T13:01+08:00",
-  "fetched_at": "2026-11-29T14:20+08:00",
-  "title": "Omega-3浓缩物需求升温,全球脂质和脂肪酸市场预计2035年前持续扩张- 新闻和统计",
-  "summary": "",
-  "source": "IndexBox",
-  "type": "供需动态",
-  "url": "https://www.indexbox.io/zh-hans/blog/lipids-and-fatty-acids-market-forecast-to-expand-by-2035-driven-by-rising-demand-for-omega-3-concentrates/",
-  "company": "",
-  "material_ids": [
-   "FISHOIL"
-  ],
-  "matched_keywords": [
-   "omega-3"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_e30057e4f7444e424e30",
-  "date": "2026-11-28",
-  "published_at": "2026-11-28T09:30+08:00",
-  "fetched_at": "2026-11-28T09:48+08:00",
-  "title": "油价“180°大变”!11月28日调价后全国92,95号汽油价格,猪价“坐滑梯”,反转在即?",
-  "summary": "",
-  "source": "Sohu",
-  "type": "价格行情",
-  "url": "https://m.sohu.com/a/1107334144_120238851",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "猪价"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_91ad6f2879e0b2520181",
-  "date": "2026-11-28",
-  "published_at": "2026-11-28T07:10+08:00",
-  "fetched_at": "2026-11-28T09:48+08:00",
-  "title": "CBOT农产品期货主力合约收盘全线上涨,大豆期货涨1.61%",
-  "summary": "当地时间11月27日,芝加哥期货交易所(CBOT)农产品期货主力合约收盘全线上涨,大豆期货涨1.61%报1264.00美分/蒲式耳,玉米期货涨1.31%报462.50美分/蒲式耳,小麦期货涨0.60%报591.00美分/蒲式耳。",
-  "source": "每日经济新闻",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611283942149046.html",
-  "company": "",
-  "material_ids": [
-   "A"
-  ],
-  "matched_keywords": [
-   "大豆"
-  ],
-  "relevance_score": 12
- },
- {
-  "id": "news_37d2dd5a0f70b109de2a",
-  "date": "2026-11-28",
-  "published_at": "2026-11-28T03:17+08:00",
-  "fetched_at": "2026-11-28T09:48+08:00",
-  "title": "生猪上行抬高补栏成本 二次育肥积极性不足",
-  "summary": "",
-  "source": "新浪财经",
-  "type": "价格行情",
-  "url": "https://finance.sina.cn/futuremarket/qsyw/2026-11-27/detail-inkacvhp3295694.d.html",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪"
-  ],
-  "relevance_score": 8
  }
 ]

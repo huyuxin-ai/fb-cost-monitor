@@ -1,17 +1,17 @@
 {
- "updated_at": "2026-12-30T15:01+08:00",
+ "updated_at": "2026-12-30T23:28+08:00",
  "refresh_minutes": 30,
  "item_count": 200,
  "source_counts": {
   "21世纪经济报道": 1,
-  "21财经": 5,
+  "21财经": 7,
   "DairyNews.today": 1,
   "Dairynews.today": 1,
   "IndexBox": 4,
   "Lesprom Network": 1,
   "Moomoo": 1,
-  "QQ News": 3,
-  "Sohu": 6,
+  "QQ News": 4,
+  "Sohu": 4,
   "The Business Times": 1,
   "Vietnam.vn": 1,
   "haijingshe.com": 1,
@@ -41,7 +41,7 @@
   "国信期货": 1,
   "国家粮食和物资储备局": 5,
   "富途牛牛": 1,
-  "导油网": 2,
+  "导油网": 1,
   "川观新闻": 1,
   "弘业期货": 1,
   "微博": 1,
@@ -51,8 +51,8 @@
   "新浪财经": 26,
   "新湖期货": 1,
   "期货日报": 5,
-  "正信期货": 1,
   "每日经济新闻": 3,
+  "深圳商报·读创": 1,
   "混沌天成期货": 2,
   "澎湃新闻": 2,
   "瑞达期货": 3,
@@ -73,6 +73,64 @@
   "아시아경제": 1
  },
  "items": [
+  {
+   "id": "news_f37940f0a049fad14224",
+   "date": "2026-12-30",
+   "published_at": "2026-12-30T15:43+08:00",
+   "fetched_at": "2026-12-30T23:28+08:00",
+   "title": "生猪主力合约收跌0.77%",
+   "summary": "21财经12月30日电,盘后期货数据显示,大连商品交易所的生猪主力合约收跌0.77%,收盘报8425.0元/吨,日内资金流出3.24亿元。其他相关指标见下表:",
+   "source": "21财经",
+   "type": "价格行情",
+   "url": "https://finance.eastmoney.com/a/202612303967976959.html",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "生猪"
+   ],
+   "relevance_score": 11
+  },
+  {
+   "id": "news_5d5810fcb80988988782",
+   "date": "2026-12-30",
+   "published_at": "2026-12-30T15:41+08:00",
+   "fetched_at": "2026-12-30T23:28+08:00",
+   "title": "玉米主力合约收跌0.37%",
+   "summary": "21财经12月30日电,盘后期货数据显示,大连商品交易所的玉米主力合约收跌0.37%,收盘报2128.0元/吨,日内资金流入8149.64万元。其他相关指标见下表:",
+   "source": "21财经",
+   "type": "价格行情",
+   "url": "https://finance.eastmoney.com/a/202612303967972776.html",
+   "company": "",
+   "material_ids": [
+    "C"
+   ],
+   "matched_keywords": [
+    "玉米"
+   ],
+   "relevance_score": 11
+  },
+  {
+   "id": "news_5ee356ae2f8c4e50ce26",
+   "date": "2026-12-30",
+   "published_at": "2026-12-30T14:07+08:00",
+   "fetched_at": "2026-12-30T23:28+08:00",
+   "title": "不养猪了只买卖,光明肉业子公司拟剥离亏损的生猪养殖业务,上市公司归母营业利润将减亏",
+   "summary": "财务影响方面,按照近期生猪价格测算,预计交易完成后的未来12个月,光明农牧剔除财务费用、长期资产减值损失后的合并营业利润较2026年同口径合并营业利润实现减亏约人民币6.0亿元至7.6亿元。",
+   "source": "深圳商报·读创",
+   "type": "价格行情",
+   "url": "https://finance.eastmoney.com/a/202612303967949093.html",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "生猪",
+    "猪价"
+   ],
+   "relevance_score": 12
+  },
   {
    "id": "news_0b8a5a256832db265d82",
    "date": "2026-12-30",
@@ -108,6 +166,25 @@
    ],
    "matched_keywords": [
     "棕榈油"
+   ],
+   "relevance_score": 8
+  },
+  {
+   "id": "news_a153f8d30852077ae4da",
+   "date": "2026-12-30",
+   "published_at": "2026-12-30T11:25+08:00",
+   "fetched_at": "2026-12-30T23:28+08:00",
+   "title": "光明肉业:子公司光明农牧将退出生猪养殖业务,原猪场将以4552万元/年的价格租给牛奶集团_公司新闻",
+   "summary": "",
+   "source": "证券之星",
+   "type": "价格行情",
+   "url": "https://stock.stockstar.com/IG2026123000019052.shtml",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "生猪"
    ],
    "relevance_score": 8
   },
@@ -618,6 +695,25 @@
    "relevance_score": 11
   },
   {
+   "id": "news_2a5947dc095826f0553e",
+   "date": "2026-12-28",
+   "published_at": "2026-12-28T13:08+08:00",
+   "fetched_at": "2026-12-28T16:47+08:00",
+   "title": "乳制品股走低,澳优跌3.5%,消费情绪差+原奶过剩",
+   "summary": "",
+   "source": "QQ News",
+   "type": "价格行情",
+   "url": "https://news.qq.com/rain/a/20261228A09QPN00",
+   "company": "",
+   "material_ids": [
+    "RAW_MILK"
+   ],
+   "matched_keywords": [
+    "原奶"
+   ],
+   "relevance_score": 8
+  },
+  {
    "id": "news_bb46271d2b912d8bbb83",
    "date": "2026-12-28",
    "published_at": "2026-12-28T11:48+08:00",
@@ -652,25 +748,6 @@
    ],
    "matched_keywords": [
     "棕榈油"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_360db70fe074a5363e7a",
-   "date": "2026-12-28",
-   "published_at": "2026-12-28T11:41+08:00",
-   "fetched_at": "2026-12-28T16:47+08:00",
-   "title": "港股异动丨乳制品股走低,澳优跌3.5%,消费情绪差+原奶过剩_公司报道_港股_证券之星",
-   "summary": "",
-   "source": "证券之星",
-   "type": "价格行情",
-   "url": "https://hk.stockstar.com/IG2026122800012059.shtml",
-   "company": "",
-   "material_ids": [
-    "RAW_MILK"
-   ],
-   "matched_keywords": [
-    "原奶"
    ],
    "relevance_score": 8
   },
@@ -3860,84 +3937,6 @@
     "生猪"
    ],
    "relevance_score": 12
-  },
-  {
-   "id": "news_858031ee7c69dd6fcd56",
-   "date": "2026-12-16",
-   "published_at": "2026-12-16T08:28+08:00",
-   "fetched_at": "2026-12-16T10:32+08:00",
-   "title": "农产品 | 生猪:现货反弹受限 市场偏弱震荡",
-   "summary": "策略方面:长期来看,对猪价底部反转的可能性保持充分警惕,唯有当产能去化红利逐步显现,并通过多维度指标予以验证,譬如仔猪价格领先指数、期货期限结构及出栏均重等关键信号形成共振之时,方可考虑对既有判断框架进行系统性修正。短期来看,低温与腌腊季共振或存短线支撑,但反弹空间有限。",
-   "source": "正信期货",
-   "type": "价格行情",
-   "url": "https://finance.eastmoney.com/a/202612163956420463.html",
-   "company": "",
-   "material_ids": [
-    "LH"
-   ],
-   "matched_keywords": [
-    "生猪",
-    "猪价",
-    "仔猪"
-   ],
-   "relevance_score": 12
-  },
-  {
-   "id": "news_d24e25012ce7d9d0232d",
-   "date": "2026-12-16",
-   "published_at": "2026-12-16T06:22+08:00",
-   "fetched_at": "2026-12-16T22:01+08:00",
-   "title": "油价“断崖”下跌!12月16日调价后全国92,95号汽油价格,猪价“2连跌”,跌了不起?",
-   "summary": "",
-   "source": "Sohu",
-   "type": "价格行情",
-   "url": "https://m.sohu.com/a/1115236116_120238851",
-   "company": "",
-   "material_ids": [
-    "LH"
-   ],
-   "matched_keywords": [
-    "猪价"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_330cc9f21662282d691a",
-   "date": "2026-12-15",
-   "published_at": "2026-12-15T20:39+08:00",
-   "fetched_at": "2026-12-16T10:32+08:00",
-   "title": "每日猪讯12.15(反弹遇阻,支撑收窄,猪价窄幅偏弱运行。)",
-   "summary": "",
-   "source": "Sohu",
-   "type": "价格行情",
-   "url": "https://m.sohu.com/a/1115252968_122014422",
-   "company": "",
-   "material_ids": [
-    "LH"
-   ],
-   "matched_keywords": [
-    "猪价"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_8fc13243ff6eebfaa896",
-   "date": "2026-12-15",
-   "published_at": "2026-12-15T18:33+08:00",
-   "fetched_at": "2026-12-16T10:32+08:00",
-   "title": "豆油:南美产区天气良好,豆油承压回落",
-   "summary": "",
-   "source": "导油网",
-   "type": "价格行情",
-   "url": "https://www.oilcn.com/article/2026/12/12_99725.html",
-   "company": "",
-   "material_ids": [
-    "Y"
-   ],
-   "matched_keywords": [
-    "豆油"
-   ],
-   "relevance_score": 8
   }
  ]
 }
