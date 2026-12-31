@@ -1,5 +1,84 @@
 [
  {
+  "id": "news_41b9db4f2e43cf454a87",
+  "date": "2026-12-31",
+  "published_at": "2026-12-31T08:56+08:00",
+  "fetched_at": "2026-12-31T10:17+08:00",
+  "title": "农产品 | 猪价震荡磨底 短期难以构成反转的条件",
+  "summary": "生猪: (孔海兰,从业资格号:F3032578;交易咨询资格号:Z0013544) 周三,生猪近弱远强,猪价延续弱势表现。近期生猪1月合约领跌、3月合约跟跌,生猪期价与大豆、苹果、红枣等商品联动下行,猪价再度接近前低水平。",
+  "source": "光大期货",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/a/202612313968801342.html",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "猪价",
+   "生猪"
+  ],
+  "relevance_score": 12
+ },
+ {
+  "id": "news_425742757d10665c7885",
+  "date": "2026-12-31",
+  "published_at": "2026-12-31T08:40+08:00",
+  "fetched_at": "2026-12-31T10:17+08:00",
+  "title": "农产品 | 新季持丰产预期 郑糖延续窄幅震荡运行",
+  "summary": "国内方面,连粕05夜盘冲高回落,昨日沿海现货稳中有涨,涨幅整体小于盘面,全国豆粕基差收窄至331元/吨。现货成交由16.60万吨降至7.05万吨,最新提货量同步回落,节前补库力度减弱。油厂开机率降至五成附近,豆粕供应压力有所缓解,库存降幅或随提货同步收窄。",
+  "source": "正信期货",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/a/202612313968766263.html",
+  "company": "",
+  "material_ids": [
+   "SR"
+  ],
+  "matched_keywords": [
+   "郑糖"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_fee09901beb63ef52feb",
+  "date": "2026-12-31",
+  "published_at": "2026-12-31T08:37+08:00",
+  "fetched_at": "2026-12-31T10:17+08:00",
+  "title": "郑糖进入筑底阶段",
+  "summary": "同时,巴西玉米乙醇产能持续提升,将进一步挤压甘蔗乙醇的利润空间。部分糖厂还利用2026年下半年原糖价格反弹的机会,提前锁定了制糖收益。截至10月底,巴西中南部新季食糖出口定价比例已超过五成。",
+  "source": "期货日报",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/a/202612313968918428.html",
+  "company": "",
+  "material_ids": [
+   "SR"
+  ],
+  "matched_keywords": [
+   "郑糖",
+   "食糖",
+   "原糖"
+  ],
+  "relevance_score": 11
+ },
+ {
+  "id": "news_af39845661e57bd38e39",
+  "date": "2026-12-31",
+  "published_at": "2026-12-31T08:26+08:00",
+  "fetched_at": "2026-12-31T10:17+08:00",
+  "title": "豆一期现修复成为主线",
+  "summary": "11月19日,中储粮发布收购报价,不要求蛋白的净粮价格为4950元/吨,呼伦贝尔库点39%以上蛋白的收购价为5050元/吨,基差在11月中旬由贴水转为升水。 第三阶段为12月的现货补涨与期货破位行情。",
+  "source": "期货日报",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/a/202612313968762814.html",
+  "company": "",
+  "material_ids": [
+   "A"
+  ],
+  "matched_keywords": [
+   "豆一"
+  ],
+  "relevance_score": 7
+ },
+ {
   "id": "news_03eaf536c150678a5fc3",
   "date": "2026-12-31",
   "published_at": "2026-12-31T05:29+08:00",
@@ -9570,83 +9649,5 @@
    "猪价"
   ],
   "relevance_score": 8
- },
- {
-  "id": "news_7f5dc7d0eed3f95719fc",
-  "date": "2026-11-28",
-  "published_at": "2026-11-28T21:47+08:00",
-  "fetched_at": "2026-11-29T14:20+08:00",
-  "title": "产区分布决定议价能力,生猪产业进入成本比拼阶段",
-  "summary": "",
-  "source": "新浪财经",
-  "type": "供需动态",
-  "url": "https://cj.sina.cn/articles/view/6492826440/18300ab4800101na56",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_efbfac337553078f7cfc",
-  "date": "2026-11-28",
-  "published_at": "2026-11-28T20:59+08:00",
-  "fetched_at": "2026-11-28T09:48+08:00",
-  "title": "2026年11月28日国内生猪价格",
-  "summary": "",
-  "source": "新浪财经",
-  "type": "价格行情",
-  "url": "https://finance.sina.cn/2026-11-28/detail-inkahvme9291751.d.html",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪",
-   "猪价"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_9be10e52e2ab0f264ae7",
-  "date": "2026-11-28",
-  "published_at": "2026-11-28T20:48+08:00",
-  "fetched_at": "2026-11-29T02:01+08:00",
-  "title": "巴西浓缩乳清蛋白价格一年最高上涨120%,生产商扩大产能",
-  "summary": "",
-  "source": "Dairynews.today",
-  "type": "价格行情",
-  "url": "https://dairynews.today/cn/news/brazilian_whey_concentrate_prices_rise_up_to_120_as_producers_expand_capacity_5446041.html",
-  "company": "",
-  "material_ids": [
-   "WPC34",
-   "WPC80"
-  ],
-  "matched_keywords": [
-   "乳清蛋白"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_9ce0c7d1d50f21af5ec4",
-  "date": "2026-11-28",
-  "published_at": "2026-11-28T16:38+08:00",
-  "fetched_at": "2026-11-28T17:55+08:00",
-  "title": "泰国总理阿努廷:我给特朗普递了张手写便条,请“尊敬的总统先生”考虑对泰国香米和玉米免征关税;他仔细读了一会儿,收进了西装口袋",
-  "summary": "11月28日,泰国总理阿努廷在“与阿努廷总理对话”节目中表示,他在深圳出席亚太经合组织第三十三次领导人非正式会议期间,亲手将一张便条交给美国总统特朗普,请他考虑对泰国茉莉香米和玉米免征关税。 阿努廷回忆,特朗普展开便条,仔细读了一会儿,随后把它收进了西装口袋。",
-  "source": "东西问",
-  "type": "政策与供应",
-  "url": "https://finance.eastmoney.com/a/202611283942374085.html",
-  "company": "",
-  "material_ids": [
-   "C"
-  ],
-  "matched_keywords": [
-   "玉米"
-  ],
-  "relevance_score": 12
  }
 ]
