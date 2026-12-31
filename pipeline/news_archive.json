@@ -1005,15 +1005,15 @@
   "relevance_score": 8
  },
  {
-  "id": "news_f6a6d0a6d6a494ef52c5",
+  "id": "news_affe21d5f2d9335b9baf",
   "date": "2026-12-28",
   "published_at": "2026-12-28T10:02+08:00",
   "fetched_at": "2026-12-28T16:47+08:00",
-  "title": "新华指数监测:永平核桃延续反弹果仁干果价格指数上行- 中国金融信息网",
+  "title": "新华指数监测:永平核桃延续反弹 果仁干果价格指数上行",
   "summary": "",
-  "source": "中国金融信息网",
+  "source": "新浪财经",
   "type": "价格行情",
-  "url": "https://www.cnfin.com/zs-lb/detail/20261228/4514500_1.html",
+  "url": "https://finance.sina.com.cn/money/bond/2026-12-28/doc-inkfrzyq6097088.shtml",
   "company": "",
   "material_ids": [
    "WALNUT"
