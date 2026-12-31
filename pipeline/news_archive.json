@@ -1,5 +1,44 @@
 [
  {
+  "id": "news_e8051d3df1ba4124ad3a",
+  "date": "2026-12-31",
+  "published_at": "2026-12-31T19:39+08:00",
+  "fetched_at": "2027-01-01T00:36+08:00",
+  "title": "金融工具再优化助力乡村产业兴——南华期货广西贵港覃塘生猪“保险+期货”项目纪实_期市动态",
+  "summary": "",
+  "source": "中金在线",
+  "type": "价格行情",
+  "url": "http://futures.cnfol.com/qishidongtai/20261231/32458876.shtml",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "生猪"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_c40f389ee4ca02e470bf",
+  "date": "2026-12-31",
+  "published_at": "2026-12-31T18:54+08:00",
+  "fetched_at": "2027-01-01T00:36+08:00",
+  "title": "「新消费观察」奶价回暖打开新窗口,认养一头牛启动IPO辅导",
+  "summary": "过去几年,原奶价格低位运行、终端消费疲弱,养殖端成本高企一度是压在认养一头牛身上的大山。随着今年下半年牧业环境转向向好,高级乳业分析师宋亮在接受《华夏时报》记者采访时表示,认养一头牛选择在这个时点启动IPO辅导,踩在了行业周期与自身经营改善的双重节点上,这是最好的时机。",
+  "source": "华夏时报",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/a/202612313969338850.html",
+  "company": "",
+  "material_ids": [
+   "RAW_MILK"
+  ],
+  "matched_keywords": [
+   "奶价",
+   "原奶"
+  ],
+  "relevance_score": 12
+ },
+ {
   "id": "news_9ab444bfd917c268b9fd",
   "date": "2026-12-31",
   "published_at": "2026-12-31T16:39+08:00",
@@ -17,6 +56,25 @@
    "生猪"
   ],
   "relevance_score": 11
+ },
+ {
+  "id": "news_40f5fad12e10aeae9d85",
+  "date": "2026-12-31",
+  "published_at": "2026-12-31T16:23+08:00",
+  "fetched_at": "2027-01-01T00:36+08:00",
+  "title": "新华指数|永平核桃价格指数延续上行果仁干果齐涨、干果指数高于基期- 中国金融信息网",
+  "summary": "",
+  "source": "中国金融信息网",
+  "type": "价格行情",
+  "url": "https://www.cnfin.com/dz-lb/detail/20261231/4516463_1.html",
+  "company": "",
+  "material_ids": [
+   "WALNUT"
+  ],
+  "matched_keywords": [
+   "核桃"
+  ],
+  "relevance_score": 8
  },
  {
   "id": "news_d231bd8476dd49e24d19",
@@ -57,7 +115,7 @@
   "relevance_score": 12
  },
  {
-  "id": "news_1681314238df7470b0c4",
+  "id": "news_e9e40e9f6a9b8ba22b5f",
   "date": "2026-12-31",
   "published_at": "2026-12-31T12:09+08:00",
   "fetched_at": "2026-12-31T17:45+08:00",
@@ -65,7 +123,7 @@
   "summary": "",
   "source": "同花顺财经",
   "type": "价格行情",
-  "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1xcFM2QWVkb2lBcXlfcl95QjZ6Y21BbWZfX0t1RlRsQS1xdWlzaXlYelBrLUsxMzZvZ2RLSmdUZUtMLU5zc0NmWlBCYkFJcHEwdnRmbGFqMjQwUzNmRGxUMg?oc=5",
+  "url": "http://news.10jqka.com.cn/20261231/c683465170.shtml",
   "company": "",
   "material_ids": [
    "SR"
@@ -155,15 +213,15 @@
   "relevance_score": 7
  },
  {
-  "id": "news_1d7cd2eec21789bbb540",
+  "id": "news_d606d964229fc4127a4c",
   "date": "2026-12-31",
-  "published_at": "2026-12-31T05:30+08:00",
-  "fetched_at": "2026-12-31T17:45+08:00",
-  "title": "12月31日猪价:6连跌!猪价大降6.1%后,断崖下跌?",
+  "published_at": "2026-12-31T06:00+08:00",
+  "fetched_at": "2027-01-01T00:36+08:00",
+  "title": "油价“报复性”下跌!12月31日调价后92,95号汽油价格,猪价承压,“失控”下跌!",
   "summary": "",
   "source": "搜狐网",
   "type": "价格行情",
-  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWGhJalFyNUNkMGxSQi1fY25KUURyU0g1aUNFWmVhdnVodmFKTWQxWm05ZzF5TmczVTZ0QXMxZFRKejE0b0VLTkpXWU9SWkNFODF6YktveHRoNlhxT3EzTklLUG5iQlhIRFZDdUo1a0thRlpwdXRsek9LaWFvV0dTS05PQnFuZGhDLVJJRg?oc=5",
+  "url": "https://m.sohu.com/a/1122012657_120238851",
   "company": "",
   "material_ids": [
    "LH"
@@ -345,27 +403,6 @@
    "仔猪"
   ],
   "relevance_score": 12
- },
- {
-  "id": "news_c2dee4acf160efb1179f",
-  "date": "2026-12-30",
-  "published_at": "2026-12-30T09:04+08:00",
-  "fetched_at": "2026-12-31T17:45+08:00",
-  "title": "厄尔尼诺气候热度提升影响 豆粕棕榈油震荡偏强运行",
-  "summary": "",
-  "source": "新浪财经",
-  "type": "价格行情",
-  "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOSXk1a1A5SWFFOE9MRlJUcVQ1VHloSHZrenM0RlZCMnFlYjc5Tk52a1FnelM5TW8yR3VZR1Bac2hWV19HR2ppWEwyVGpKaWNfMlg2RUtGNFB5LV95TUhLZTBMOHhnRWh6dTYtYjZIeDJLejJjX3FVUDlnQ0Y4cUJpNEo5WGYtRXZRS0hPalFSZmduM0RYRXZIcGJWR0hxaEMwbVA1YzctdVB6TFlIdmhpS0JZLW1HOERMU29iWF9ZV0NIck51d3hVVjhFS1hzTG9mNFBsT1dVZlI4aUhrVC1HRGgxb2h5TWhfbUJvNjE4eFFhcWR4NmZWTGVBQ0tkcHphbFVVbW44RmR5YW50V19SQWp2dVd6Y2ZhVUhzQ3ZLaGJSUXM?oc=5",
-  "company": "",
-  "material_ids": [
-   "P",
-   "M"
-  ],
-  "matched_keywords": [
-   "棕榈油",
-   "豆粕"
-  ],
-  "relevance_score": 8
  },
  {
   "id": "news_a23f9577a230eae7c209",
@@ -1045,25 +1082,6 @@
    "玉米"
   ],
   "relevance_score": 12
- },
- {
-  "id": "news_487f0f53c7a3c76c7973",
-  "date": "2026-12-28",
-  "published_at": "2026-12-28T05:43+08:00",
-  "fetched_at": "2026-12-31T17:45+08:00",
-  "title": "12月28日猪价:3连跌!猪价大降3.6%后,“报复性”上涨?",
-  "summary": "",
-  "source": "搜狐网",
-  "type": "价格行情",
-  "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMmVFeFNiV1o5U2xfSWhBWlZlbW5TMnZIWTFCRjlWM1VlaGpLcjNSSUhaUFM5TWdDWlJKQ1U3SFZoa3lBS19rQ2Z4cVRpR1FRWm1CRUpkWEduRHFFeWRLd1VZbEtXSVQ4OW9RRE9YYl9OWXlueVhqa0NteW5OVmNBRnNSZDB1bmJQMWh5WA?oc=5",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "猪价"
-  ],
-  "relevance_score": 8
  },
  {
   "id": "news_77b017b144b3f6e7c140",
@@ -9627,25 +9645,6 @@
   ],
   "matched_keywords": [
    "涤纶短纤"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_1183a2c91ba93f989b83",
-  "date": "2026-11-29",
-  "published_at": "2026-11-29T21:33+08:00",
-  "fetched_at": "2026-11-29T23:47+08:00",
-  "title": "生意社:成本波动主导叠加供需偏弱 11月PTA价格跌幅超6%",
-  "summary": "",
-  "source": "新浪财经",
-  "type": "价格行情",
-  "url": "https://finance.sina.com.cn/money/future/nyzx/2026-11-29/doc-inkamkxy3968724.shtml",
-  "company": "",
-  "material_ids": [
-   "TA"
-  ],
-  "matched_keywords": [
-   "pta"
   ],
   "relevance_score": 8
  }
