@@ -1,5 +1,24 @@
 [
  {
+  "id": "news_8da8b09a59af29a84ad3",
+  "date": "2027-01-01",
+  "published_at": "2027-01-01T09:40+08:00",
+  "fetched_at": "2027-01-01T11:56+08:00",
+  "title": "种下“致富果” 育出好产业:鸣鸣很忙溯源临沧夏威夷果",
+  "summary": "依托产地规模化、就近加工减损,叠加量贩零食渠道直采,曾经百元一罐的高价坚果,如今以19.8元一斤的价格走入寻常家庭。这正是“世界名产老乡产”的生动写照,既带动一方百姓增收致富,也让消费者共享国产林果发展红利。",
+  "source": "南方都市报",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/a/202701013969813955.html",
+  "company": "",
+  "material_ids": [
+   "MACADAMIA"
+  ],
+  "matched_keywords": [
+   "夏威夷果"
+  ],
+  "relevance_score": 7
+ },
+ {
   "id": "news_6307b7711ab3adb8b9d1",
   "date": "2027-01-01",
   "published_at": "2027-01-01T01:38+08:00",
@@ -149,6 +168,44 @@
   ],
   "matched_keywords": [
    "白糖"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_025532ae4844293d1c56",
+  "date": "2026-12-31",
+  "published_at": "2026-12-31T11:49+08:00",
+  "fetched_at": "2027-01-01T11:56+08:00",
+  "title": "【现货】12月31日马来西亚棕榈油现货价格汇总",
+  "summary": "",
+  "source": "同花顺财经",
+  "type": "价格行情",
+  "url": "https://news.10jqka.com.cn/20261231/c683464529.shtml",
+  "company": "",
+  "material_ids": [
+   "P"
+  ],
+  "matched_keywords": [
+   "棕榈油"
+  ],
+  "relevance_score": 8
+ },
+ {
+  "id": "news_9c349f04a0612146ebec",
+  "date": "2026-12-31",
+  "published_at": "2026-12-31T10:04+08:00",
+  "fetched_at": "2027-01-01T11:56+08:00",
+  "title": "生意社2026年12月31日PTA行情观点:震荡",
+  "summary": "",
+  "source": "新浪财经",
+  "type": "价格行情",
+  "url": "https://finance.sina.com.cn/money/future/nyzx/2026-12-31/doc-inkfytcs1041589.shtml",
+  "company": "",
+  "material_ids": [
+   "TA"
+  ],
+  "matched_keywords": [
+   "pta"
   ],
   "relevance_score": 8
  },
@@ -9588,63 +9645,6 @@
   ],
   "matched_keywords": [
    "豆粕"
-  ],
-  "relevance_score": 12
- },
- {
-  "id": "news_18ea5f911d591b2b482c",
-  "date": "2026-11-30",
-  "published_at": "2026-11-30T08:46+08:00",
-  "fetched_at": "2026-11-30T11:59+08:00",
-  "title": "万向德农:子公司拟8770.71万元向控股股东出售玉米种子",
-  "summary": "公告称,近年来土地流转加速、规模化种植大户普及,叠加极端天气频发影响,国内玉米种植产业模式发生结构性变革,市场对耐密植、抗高温、抗干旱、高结实率的玉米种子需求大幅提升,行业品种迭代周期显著缩短。",
-  "source": "中国证券报·中证网",
-  "type": "政策与供应",
-  "url": "https://finance.eastmoney.com/a/202611303942603419.html",
-  "company": "",
-  "material_ids": [
-   "C"
-  ],
-  "matched_keywords": [
-   "玉米"
-  ],
-  "relevance_score": 11
- },
- {
-  "id": "news_41331ec9f41da8e4509b",
-  "date": "2026-11-30",
-  "published_at": "2026-11-30T08:03+08:00",
-  "fetched_at": "2026-11-30T11:59+08:00",
-  "title": "农林牧渔行业周报:猪价快速反弹后回落,关注冬至前腌腊需求能否消化新增供应_行业研究_研报",
-  "summary": "",
-  "source": "证券之星",
-  "type": "价格行情",
-  "url": "https://stock.stockstar.com/JC2026113000004744.shtml",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "猪价"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_ea5fc60b42da60be147c",
-  "date": "2026-11-30",
-  "published_at": "2026-11-30T00:25+08:00",
-  "fetched_at": "2026-11-30T06:33+08:00",
-  "title": "玉米价格持续承压 美国农民推动E15汽油全年销售",
-  "summary": "在玉米丰收导致农产品价格承压之际,种植户与炼油企业围绕美国燃料市场的争夺日趋激烈。 种植户呼吁立法者在年底前批准全年销售E15汽油。这种燃料含有15%的乙醇。 种植户认为,提高这种以玉米为原料的生物燃料消费量,或能为难以覆盖生产成本的农民提供一线生机。",
-  "source": "财联社",
-  "type": "价格行情",
-  "url": "https://finance.eastmoney.com/a/202611303942536062.html",
-  "company": "",
-  "material_ids": [
-   "C"
-  ],
-  "matched_keywords": [
-   "玉米"
   ],
   "relevance_score": 12
  }
