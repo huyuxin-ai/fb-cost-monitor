@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T20:23+08:00",
+ "updated_at": "2027-01-02T00:51+08:00",
  "refresh_minutes": 30,
  "item_count": 200,
  "source_counts": {
@@ -11,7 +11,7 @@
   "Moomoo": 1,
   "Olive Oil Times": 1,
   "QQ News": 4,
-  "Sohu": 4,
+  "Sohu": 3,
   "The Business Times": 1,
   "Vietnam.vn": 1,
   "haijingshe.com": 1,
@@ -40,14 +40,14 @@
   "同花顺": 4,
   "同花顺财经": 29,
   "国信期货": 1,
-  "国家粮食和物资储备局": 5,
+  "国家粮食和物资储备局": 4,
   "富途牛牛": 1,
   "导油网": 1,
   "川观新闻": 1,
   "弘业期货": 1,
-  "微博": 1,
+  "微博": 2,
   "手机网易网": 1,
-  "搜狐网": 11,
+  "搜狐网": 12,
   "新华财经": 3,
   "新浪财经": 28,
   "新湖期货": 1,
@@ -72,6 +72,25 @@
   "黄金网": 1
  },
  "items": [
+  {
+   "id": "news_e37fc5307dc9902105d3",
+   "date": "2027-01-01",
+   "published_at": "2027-01-01T18:51+08:00",
+   "fetched_at": "2027-01-02T00:51+08:00",
+   "title": "夏威夷果价格下降 实现夏威夷果自由",
+   "summary": "",
+   "source": "微博",
+   "type": "价格行情",
+   "url": "https://weibo.com/2/detail/5382622574283947",
+   "company": "",
+   "material_ids": [
+    "MACADAMIA"
+   ],
+   "matched_keywords": [
+    "夏威夷果"
+   ],
+   "relevance_score": 8
+  },
   {
    "id": "news_bbe5300870383e003b78",
    "date": "2027-01-01",
@@ -279,6 +298,25 @@
    ],
    "matched_keywords": [
     "pta"
+   ],
+   "relevance_score": 8
+  },
+  {
+   "id": "news_55ca24b4ce24e869f313",
+   "date": "2026-12-31",
+   "published_at": "2026-12-31T09:39+08:00",
+   "fetched_at": "2027-01-02T00:51+08:00",
+   "title": "奶价波动考验产业链协同能力",
+   "summary": "",
+   "source": "搜狐网",
+   "type": "供需动态",
+   "url": "https://m.sohu.com/a/1122193495_118081",
+   "company": "",
+   "material_ids": [
+    "RAW_MILK"
+   ],
+   "matched_keywords": [
+    "奶价"
    ],
    "relevance_score": 8
   },
@@ -3893,44 +3931,6 @@
    ],
    "matched_keywords": [
     "生猪"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_2ff28d2a99d87c0dc9c7",
-   "date": "2026-12-17",
-   "published_at": "2026-12-17T10:30+08:00",
-   "fetched_at": "2026-12-17T10:41+08:00",
-   "title": "本周我国棕榈油进口成本明显增加",
-   "summary": "本周我国进口马来西亚棕榈油CNF价格上涨,进口成本明显增加。12月16日,2、3月船期24度棕榈油进口CNF报价分别为1102美元/吨、1121美元/吨,较上周同期上涨46~47美元/吨;折合华南地区到港完税成本分别为8840元/吨、8970元/吨,均上涨410元/吨。",
-   "source": "国家粮食和物资储备局",
-   "type": "价格行情",
-   "url": "https://finance.eastmoney.com/a/202612173957772238.html",
-   "company": "",
-   "material_ids": [
-    "P"
-   ],
-   "matched_keywords": [
-    "棕榈油"
-   ],
-   "relevance_score": 12
-  },
-  {
-   "id": "news_8e56a25f9c1fb16cac4f",
-   "date": "2026-12-17",
-   "published_at": "2026-12-17T09:27+08:00",
-   "fetched_at": "2026-12-17T17:24+08:00",
-   "title": "突发!国家将对猪肉价格释放什么组合拳",
-   "summary": "",
-   "source": "Sohu",
-   "type": "价格行情",
-   "url": "https://m.sohu.com/a/1115935369_121977827",
-   "company": "",
-   "material_ids": [
-    "LH"
-   ],
-   "matched_keywords": [
-    "猪肉价格"
    ],
    "relevance_score": 8
   }
