@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-02T00:51+08:00",
+ "updated_at": "2027-01-02T04:17+08:00",
  "refresh_minutes": 30,
  "item_count": 200,
  "source_counts": {
@@ -38,7 +38,7 @@
   "南方都市报": 1,
   "发现报告": 1,
   "同花顺": 4,
-  "同花顺财经": 29,
+  "同花顺财经": 30,
   "国信期货": 1,
   "国家粮食和物资储备局": 4,
   "富途牛牛": 1,
@@ -65,7 +65,7 @@
   "腾讯新闻": 3,
   "英为财情 Investing.com": 2,
   "观点网": 3,
-  "证券之星": 10,
+  "证券之星": 9,
   "证券日报": 1,
   "财联社": 4,
   "财闻": 1,
@@ -436,6 +436,25 @@
     "玉米"
    ],
    "relevance_score": 12
+  },
+  {
+   "id": "news_690e0ab252e2f398bdd1",
+   "date": "2026-12-30",
+   "published_at": "2026-12-30T17:08+08:00",
+   "fetched_at": "2027-01-02T04:17+08:00",
+   "title": "【现货】12月30日全国生猪现货价格汇总",
+   "summary": "",
+   "source": "同花顺财经",
+   "type": "价格行情",
+   "url": "https://news.10jqka.com.cn/20261230/c683404237.shtml",
+   "company": "",
+   "material_ids": [
+    "LH"
+   ],
+   "matched_keywords": [
+    "生猪"
+   ],
+   "relevance_score": 8
   },
   {
    "id": "news_f37940f0a049fad14224",
@@ -3912,25 +3931,6 @@
    ],
    "matched_keywords": [
     "棕榈油"
-   ],
-   "relevance_score": 8
-  },
-  {
-   "id": "news_2e013d5aa85871a396a8",
-   "date": "2026-12-17",
-   "published_at": "2026-12-17T11:36+08:00",
-   "fetched_at": "2026-12-17T17:24+08:00",
-   "title": "期货午评:能化品全线大涨!原油涨超8%,红枣、生猪延续下跌_股市直击",
-   "summary": "",
-   "source": "证券之星",
-   "type": "价格行情",
-   "url": "https://stock.stockstar.com/KX2026121700015011.shtml",
-   "company": "",
-   "material_ids": [
-    "LH"
-   ],
-   "matched_keywords": [
-    "生猪"
    ],
    "relevance_score": 8
   }
