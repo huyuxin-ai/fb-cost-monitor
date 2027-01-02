@@ -1,5 +1,44 @@
 [
  {
+  "id": "news_685259c5c2b1ed432996",
+  "date": "2027-01-02",
+  "published_at": "2027-01-02T16:09+08:00",
+  "fetched_at": "2027-01-02T16:21+08:00",
+  "title": "2027年生猪供给有望收缩 猪价何时回升?",
+  "summary": "2027年玉米延续丰产、供需边际宽松,价格重心有望下移;豆粕受南美丰产压制但存天气与贸易政策扰动,叠加配方减量替代成熟,单一原料波动的传导或被钝化。行业完全成本预计下移意味着猪价存在继续下探的空间。企业降本将更多依赖PSY、成活率与料肉比挖潜力,成本分化将继续主导行业洗牌。",
+  "source": "澎湃新闻",
+  "type": "价格行情",
+  "url": "https://finance.eastmoney.com/a/202701023969980194.html",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "生猪",
+   "猪价"
+  ],
+  "relevance_score": 12
+ },
+ {
+  "id": "news_1640b679814dde9782c7",
+  "date": "2027-01-02",
+  "published_at": "2027-01-02T09:36+08:00",
+  "fetched_at": "2027-01-02T16:21+08:00",
+  "title": "【现货】1月2日全国生猪现货价格汇总",
+  "summary": "",
+  "source": "同花顺财经",
+  "type": "价格行情",
+  "url": "http://news.10jqka.com.cn/20270102/c683508562.shtml",
+  "company": "",
+  "material_ids": [
+   "LH"
+  ],
+  "matched_keywords": [
+   "生猪"
+  ],
+  "relevance_score": 8
+ },
+ {
   "id": "news_3fa4db60a5a1de6ca2ea",
   "date": "2027-01-02",
   "published_at": "2027-01-02T06:14+08:00",
@@ -9603,45 +9642,6 @@
   ],
   "matched_keywords": [
    "夏威夷果"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_97200c17ced19a64de1e",
-  "date": "2026-11-30",
-  "published_at": "2026-11-30T12:48+08:00",
-  "fetched_at": "2026-12-05T20:30+08:00",
-  "title": "【生猪价格回升生猪价格反弹至10元1公斤】据农业农村部监测,本周(1",
-  "summary": "",
-  "source": "凤凰网",
-  "type": "价格行情",
-  "url": "https://news.ifeng.com/c/8yTM3uDNKQU",
-  "company": "",
-  "material_ids": [
-   "LH"
-  ],
-  "matched_keywords": [
-   "生猪",
-   "猪价"
-  ],
-  "relevance_score": 8
- },
- {
-  "id": "news_478236220db51bb37621",
-  "date": "2026-11-30",
-  "published_at": "2026-11-30T11:46+08:00",
-  "fetched_at": "2026-11-30T11:59+08:00",
-  "title": "【现货】11月30日马来西亚棕榈油现货价格汇总",
-  "summary": "",
-  "source": "同花顺",
-  "type": "价格行情",
-  "url": "https://news.10jqka.com.cn/20261130/c682344486.shtml",
-  "company": "",
-  "material_ids": [
-   "P"
-  ],
-  "matched_keywords": [
-   "棕榈油"
   ],
   "relevance_score": 8
  }
